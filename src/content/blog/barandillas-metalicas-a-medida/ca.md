@@ -11,24 +11,23 @@ featured: true
 
 category: 'Baranes metàl·liques'
 tags:
-    - baranes metàl·liques
-    - interiorisme
-    - habitatges
-    - disseny
-    - barcelona
-    - maresme
+  - baranes metàl·liques
+  - interiorisme
+  - habitatges
+  - disseny
+  - barcelona
+  - maresme
 
 coverImage: './cover.webp'
 coverAlt: 'Barana metàl·lica exterior a l’escola de Sant Cugat'
 
 cta:
-    title: 'Sol·licita pressupost per a la teva barana metàl·lica a mida'
-    description: 'Explica’ns la teva idea i t’assessorarem sobre la millor solució per a casa teva, sense compromís.'
+  title: 'Sol·licita pressupost per a la teva barana metàl·lica a mida'
+  description: 'Explica’ns la teva idea i t’assessorarem sobre la millor solució per a casa teva, sense compromís.'
 
 seoTitle: 'Tendències en baranes metàl·liques 2026 | Solbot Ferros'
 noindex: false
 ---
-# Baranes metàl·liques a mida: normativa, seguretat i dissenys de tendència a Barcelona i el Maresme
 
 Quan parlem de **baranes**, la seguretat és sempre el primer. A les nostres llars viuen i ens visiten les persones que més estimem i, per això, una barana no ha de ser únicament un element estètic: ha d'oferir protecció, estabilitat i confiança durant molts anys.
 

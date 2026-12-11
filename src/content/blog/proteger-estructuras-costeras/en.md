@@ -29,8 +29,6 @@ seoTitle: 'How to Protect Metal Structures in Coastal Areas | Solbot Ferros'
 noindex: false
 ---
 
-# How to Protect Metal Structures in Coastal Areas Like the Maresme
-
 Living near the sea offers many advantages, but it also creates significant challenges for any metal element installed outdoors. If you live in the Maresme area or along the Barcelona coastline, you have probably seen how time affects railings, gates, pergolas, doors and other metal structures.
 
 The main cause is salt air. In this article, we explain what it is, why it accelerates corrosion, and what solutions are available to ensure your metal structures last for many years.

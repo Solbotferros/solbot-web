@@ -32,7 +32,7 @@ export const sectorsTranslations = {
         },
         agriculture: {
           title: 'Sector agrícola',
-          description: 'Vallados, puertas, reparaciones de maquinaria y piezas metálicas a medida.',
+          description: 'Vallados, puertas, cerramientos y piezas metálicas a medida.',
         },
       },
     },
@@ -70,7 +70,7 @@ export const sectorsTranslations = {
         },
         agriculture: {
           title: 'Sector agrícola',
-          description: 'Tanques, portes, reparació de maquinària i peces metàl·liques a mida.',
+          description: 'Tanques, portes, tancaments i peces metàl·liques a mida.',
         },
       },
     },
@@ -108,7 +108,7 @@ export const sectorsTranslations = {
         },
         agriculture: {
           title: 'Agricultural sector',
-          description: 'Fencing, gates, machinery repairs and custom metal parts.',
+          description: 'Fencing, gates, enclosures and custom metal parts.',
         },
       },
     },

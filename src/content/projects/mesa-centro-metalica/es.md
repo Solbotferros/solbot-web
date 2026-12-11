@@ -18,7 +18,7 @@ coverAlt: 'Mesa de centro metálica a medida con tablero de madera en salón de 
 
 gallery: []
 
-homePreview: true
+homePreview: false
 featured: true
 order: 4
 ---

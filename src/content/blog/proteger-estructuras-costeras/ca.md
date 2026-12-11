@@ -29,8 +29,6 @@ seoTitle: 'Com protegir estructures metàl·liques en zones costaneres | Solbot 
 noindex: false
 ---
 
-# Com protegir estructures metàl·liques en zones costaneres com el Maresme
-
 Viure a prop del mar té molts avantatges, però també implica reptes importants per a qualsevol element metàl·lic situat a l’exterior. Si vius al Maresme o al litoral de Barcelona, segurament has vist com el pas del temps afecta baranes, reixes, pèrgoles, portes i altres estructures metàl·liques.
 
 El principal responsable és el salnitre. En aquest article t’expliquem què és, per què accelera la corrosió i quines solucions existeixen perquè les teves estructures metàl·liques durin molts més anys.

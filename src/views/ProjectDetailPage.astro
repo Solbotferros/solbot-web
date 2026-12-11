@@ -75,9 +75,9 @@ const lightboxImages = await Promise.all(
     <section class="mx-auto max-w-6xl px-4 pt-16 pb-10 md:pt-24 md:pb-16">
       <header class="max-w-5xl">
         {
-          location && (
+          (location || service) && (
             <p class="text-primary mb-4 text-sm font-semibold tracking-[0.18em] uppercase">
-              {location?.name} · {service}
+              {[location?.name, service].filter(Boolean).join(' · ')}
             </p>
           )
         }
@@ -92,7 +92,7 @@ const lightboxImages = await Promise.all(
           {
             location && (
               <div>
-                <dt class="text-text-muted text-xs">Ubicación</dt>
+                <dt class="text-text-muted text-xs">{t('projects.details.location')}</dt>
                 <dd class="text-text mt-1 font-medium">{location?.name}</dd>
               </div>
             )
@@ -101,14 +101,14 @@ const lightboxImages = await Promise.all(
           {
             service && (
               <div>
-                <dt class="text-text-muted text-xs">Servicio</dt>
+                <dt class="text-text-muted text-xs">{t('projects.details.service')}</dt>
                 <dd class="text-text mt-1 font-medium">{service}</dd>
               </div>
             )
           }
 
           <div>
-            <dt class="text-text-muted text-xs">Sector</dt>
+            <dt class="text-text-muted text-xs">{t('projects.details.sector')}</dt>
             <dd class="text-text mt-1 font-medium">
               {sectorsTranslations.items[sector].title}
             </dd>

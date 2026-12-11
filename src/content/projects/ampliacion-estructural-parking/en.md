@@ -13,7 +13,7 @@ sector: 'architecture_and_renovations'
 service: 'Metal structures'
 serviceKeys: ['metal_structures', 'welding']
 
-cover: './cover.jpeg'
+cover: './cover.webp'
 coverAlt: 'Metal structure installed for the extension of a parking ramp'
 
 gallery: []

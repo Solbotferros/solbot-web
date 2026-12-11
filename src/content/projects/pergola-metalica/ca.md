@@ -1,13 +1,13 @@
 ---
-title: 'Pèrgola metàl·lica a mida per a pati exterior en habitatge de  Sant Fost de Campsentelles'
-description: 'Fabricació i instal·lació de pèrgola metàl·lica a mida per a pati exterior, amb estructura resistent i disseny funcional adaptat a un habitatge de  Sant Fost de Campsentelles.'
-localizedSlug: 'pergola-metallica-a-mida-pati-habitatge-maresme'
+title: 'Pèrgola metàl·lica a mida per a pati exterior en habitatge de Sant Fost de Campsentelles'
+description: 'Pèrgola metàl·lica a mida per al pati exterior d’un habitatge a Sant Fost de Campsentelles: estructura resistent i disseny funcional.'
+localizedSlug: 'pergola-metallica-a-mida-pati-habitatge-sant-fost'
 
 location:
   name: 'Sant Fost de Campsentelles'
   province: 'Barcelona'
-  area: 'Maresme'
-  slug: 'maresme'
+  area: 'Vallès Oriental'
+  slug: 'valles'
 
 sector: 'private_clients'
 service: 'Pèrgoles metàl·liques'
@@ -39,7 +39,7 @@ featured: true
 order: 2
 ---
 
-En aquest projecte vam realitzar la fabricació i instal·lació d’una pèrgola metàl·lica a mida per al pati exterior d’un habitatge al Maresme.
+En aquest projecte vam realitzar la fabricació i instal·lació d’una pèrgola metàl·lica a mida per al pati exterior d’un habitatge a Sant Fost de Campsentelles, al Vallès Oriental.
 
 L’objectiu era crear una zona d’ombra àmplia, resistent i funcional, aprofitant l’espai disponible del pati sense sobrecarregar visualment el conjunt. Per això, es va dissenyar una estructura metàl·lica recolzada sobre pilars verticals, amb una distribució pensada per aportar estabilitat i cobrir correctament la zona d’ús exterior.
 

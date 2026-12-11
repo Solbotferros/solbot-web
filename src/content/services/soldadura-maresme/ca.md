@@ -3,9 +3,9 @@ type: service-location
 serviceKey: welding
 locationKey: maresme
 
-title: 'Soldadura en el Maresme'
+title: 'Soldadura al Maresme'
 internalTitle: 'Soldadura Maresme'
-description: 'Trabajos de soldadura en el Maresme para reparaciones metálicas, refuerzos, mantenimiento de estructuras exteriores y fabricación de piezas metálicas a medida.'
+description: 'Treballs de soldadura al Maresme per a reparacions metàl·liques, reforços, manteniment d’estructures exteriors i fabricació de peces metàl·liques a mida.'
 localizedSlug: 'soldadura-maresme'
 
 featured: false
@@ -13,38 +13,38 @@ order: 21
 draft: false
 
 coverImage: '../soldadura/cover.webp'
-coverAlt: 'Soldador trabajando sobre una estructura metálica en taller'
+coverAlt: 'Soldador treballant sobre una estructura metàl·lica al taller'
 
-intro: 'En Solbot Ferros realizamos trabajos de soldadura en el Maresme para viviendas, comunidades, negocios, fincas y espacios exteriores. Intervenimos en reparaciones, refuerzos, modificaciones y fabricación de elementos metálicos a medida.'
+intro: 'A Solbot Ferros fem treballs de soldadura al Maresme per a habitatges, comunitats, negocis, finques i espais exteriors. Intervenim en reparacions, reforços, modificacions i fabricació d’elements metàl·lics a mida.'
 
 approach:
-  title: 'Soldadura preparada para entornos exteriores'
+  title: 'Soldadura preparada per a entorns exteriors'
   items:
-    - title: 'Revisión del metal'
-      description: 'Valoramos oxidación, desgaste, holguras y resistencia antes de decidir si conviene reparar, reforzar o sustituir.'
-    - title: 'Solución duradera'
-      description: 'Aplicamos criterios de resistencia, uso y acabado para que la reparación no sea solo puntual, sino funcional a medio y largo plazo.'
-    - title: 'Trabajo directo'
-      description: 'Gestionamos el proceso sin intermediarios, desde la valoración inicial hasta la reparación, fabricación o montaje final.'
+    - title: 'Revisió del metall'
+      description: 'Valorem l’oxidació, el desgast, les folgances i la resistència abans de decidir si convé reparar, reforçar o substituir.'
+    - title: 'Solució duradora'
+      description: 'Apliquem criteris de resistència, ús i acabat perquè la reparació no sigui només puntual, sinó funcional a mitjà i llarg termini.'
+    - title: 'Treball directe'
+      description: 'Gestionem el procés sense intermediaris, des de la valoració inicial fins a la reparació, fabricació o muntatge final.'
 
 localContext:
-  title: 'Soldadura para viviendas y exteriores en el Maresme'
-  description: 'En el Maresme muchas piezas metálicas trabajan en exterior y están expuestas a humedad, salitre y uso continuo. Por eso planteamos cada reparación valorando no solo la soldadura, sino también el estado del material y la protección posterior.'
+  title: 'Soldadura per a habitatges i exteriors al Maresme'
+  description: 'Al Maresme moltes peces metàl·liques treballen a l’exterior i estan exposades a la humitat, la salinitat i l’ús continu. Per això plantegem cada reparació valorant no només la soldadura, sinó també l’estat del material i la protecció posterior.'
   points:
-    - label: 'Entorno'
-      value: 'Viviendas, comunidades, terrazas, jardines, fincas y negocios.'
-    - label: 'Necesidades'
-      value: 'Óxido, desgaste, refuerzos, reparaciones y modificaciones a medida.'
+    - label: 'Entorn'
+      value: 'Habitatges, comunitats, terrasses, jardins, finques i negocis.'
+    - label: 'Necessitats'
+      value: 'Òxid, desgast, reforços, reparacions i modificacions a mida.'
 
 commonJobs:
-  - title: 'Reparación de rejas, puertas y barandillas'
-    description: 'Intervenimos en elementos metálicos exteriores deteriorados por uso, golpes, humedad u oxidación.'
-  - title: 'Refuerzos en estructuras existentes'
-    description: 'Reforzamos soportes, marcos, escaleras, cerramientos y estructuras auxiliares cuando han perdido rigidez o necesitan adaptarse.'
-  - title: 'Soldadura para jardines y exteriores'
-    description: 'Trabajamos en pérgolas, vallas, cerramientos, puertas de acceso y otros elementos metálicos habituales en viviendas del Maresme.'
-  - title: 'Fabricación de piezas de sustitución'
-    description: 'Cuando una reparación no es suficiente, fabricamos piezas nuevas a medida para recuperar seguridad y funcionalidad.'
+  - title: 'Reparació de reixes, portes i baranes'
+    description: 'Intervenim en elements metàl·lics exteriors deteriorats per l’ús, cops, humitat o oxidació.'
+  - title: 'Reforços en estructures existents'
+    description: 'Reforcem suports, marcs, escales, tancaments i estructures auxiliars quan han perdut rigidesa o s’han d’adaptar.'
+  - title: 'Soldadura per a jardins i exteriors'
+    description: 'Treballem en pèrgoles, tanques, tancaments, portes d’accés i altres elements metàl·lics habituals als habitatges del Maresme.'
+  - title: 'Fabricació de peces de substitució'
+    description: 'Quan una reparació no és suficient, fabriquem peces noves a mida per recuperar la seguretat i la funcionalitat.'
 
 relatedServices:
   - metalwork
@@ -57,43 +57,43 @@ relatedLocations:
   - mataro
 
 cta:
-  title: '¿Necesitas soldadura en el Maresme?'
-  description: 'Explícanos qué pieza necesitas reparar, reforzar o fabricar y te aconsejamos la mejor solución.'
+  title: 'Necessites soldadura al Maresme?'
+  description: 'Explica’ns quina peça has de reparar, reforçar o fabricar i t’aconsellem la millor solució.'
 
 faqs:
-  - question: '¿Reparáis estructuras metálicas oxidadas en el Maresme?'
-    answer: 'Sí. Revisamos el estado de la pieza y valoramos si conviene sanear, reforzar, sustituir una parte o fabricar un elemento nuevo.'
-  - question: '¿Trabajáis en viviendas particulares?'
-    answer: 'Sí. Realizamos trabajos de soldadura para viviendas, comunidades, jardines, accesos, terrazas y otros espacios exteriores.'
-  - question: '¿La soldadura puede hacerse directamente en la vivienda?'
-    answer: 'Depende del tipo de trabajo y de las condiciones de seguridad. Algunas reparaciones pueden hacerse in situ y otras requieren preparar o fabricar la pieza en taller.'
-  - question: '¿También hacéis acabados de protección?'
-    answer: 'Podemos orientar sobre imprimación, pintura, galvanizado u otros tratamientos según el uso de la pieza y su exposición exterior.'
+  - question: 'Repareu estructures metàl·liques oxidades al Maresme?'
+    answer: 'Sí. Revisem l’estat de la peça i valorem si convé sanejar, reforçar, substituir-ne una part o fabricar un element nou.'
+  - question: 'Treballeu en habitatges particulars?'
+    answer: 'Sí. Fem treballs de soldadura per a habitatges, comunitats, jardins, accessos, terrasses i altres espais exteriors.'
+  - question: 'La soldadura es pot fer directament a l’habitatge?'
+    answer: 'Depèn del tipus de treball i de les condicions de seguretat. Algunes reparacions es poden fer in situ i d’altres requereixen preparar o fabricar la peça al taller.'
+  - question: 'També feu acabats de protecció?'
+    answer: 'Us podem orientar sobre imprimació, pintura, galvanitzat o altres tractaments segons l’ús de la peça i la seva exposició a l’exterior.'
 
-seoTitle: 'Soldadura en el Maresme | Reparación y refuerzo de metal'
+seoTitle: 'Soldadura al Maresme | Reparació i reforç de metall'
 noindex: false
 ---
 
-## Soldadura para reparaciones metálicas en el Maresme
+## Soldadura per a reparacions metàl·liques al Maresme
 
-En Solbot Ferros realizamos trabajos de soldadura en el Maresme para reparar, reforzar o modificar elementos metálicos en viviendas, comunidades, negocios y espacios exteriores. Trabajamos con hierro y acero para resolver problemas de uso, desgaste, oxidación o adaptación de piezas existentes.
+A Solbot Ferros fem treballs de soldadura al Maresme per reparar, reforçar o modificar elements metàl·lics en habitatges, comunitats, negocis i espais exteriors. Treballem amb ferro i acer per resoldre problemes d’ús, desgast, oxidació o adaptació de peces existents.
 
-En esta zona es habitual encontrar rejas, barandillas, puertas, cerramientos, pérgolas o estructuras expuestas a humedad y salitre. Por eso no planteamos la soldadura como una intervención aislada: también valoramos el estado del material, la función de la pieza y la protección necesaria para alargar su vida útil.
+En aquesta zona és habitual trobar reixes, baranes, portes, tancaments, pèrgoles o estructures exposades a la humitat i la salinitat. Per això no plantegem la soldadura com una intervenció aïllada: també valorem l’estat del material, la funció de la peça i la protecció necessària per allargar-ne la vida útil.
 
-## Reparaciones por óxido, golpes o desgaste
+## Reparacions per òxid, cops o desgast
 
-Cuando un elemento metálico empieza a oxidarse, moverse o perder resistencia, conviene intervenir antes de que el daño avance. Podemos sanear la parte afectada, reforzar la pieza, sustituir un tramo deteriorado o fabricar una nueva solución a medida.
+Quan un element metàl·lic comença a oxidar-se, a moure’s o a perdre resistència, convé intervenir abans que el dany avanci. Podem sanejar la part afectada, reforçar la peça, substituir un tram deteriorat o fabricar una nova solució a mida.
 
-Cada caso se estudia según el nivel de deterioro y el uso real del elemento. No es lo mismo reparar una puerta de acceso que reforzar una barandilla exterior o modificar una estructura en una terraza.
+Cada cas s’estudia segons el nivell de deteriorament i l’ús real de l’element. No és el mateix reparar una porta d’accés que reforçar una barana exterior o modificar una estructura en una terrassa.
 
-## Soldadura para viviendas, jardines y comunidades
+## Soldadura per a habitatges, jardins i comunitats
 
-Trabajamos en elementos habituales de viviendas y comunidades del Maresme: rejas, vallas, barandillas, cerramientos, puertas metálicas, soportes, escaleras y estructuras auxiliares. También realizamos modificaciones cuando una pieza necesita adaptarse a un nuevo uso o a una reforma.
+Treballem en elements habituals d’habitatges i comunitats del Maresme: reixes, tanques, baranes, tancaments, portes metàl·liques, suports, escales i estructures auxiliars. També fem modificacions quan una peça s’ha d’adaptar a un nou ús o a una reforma.
 
-Cuando es necesario, tomamos medidas en obra, preparamos la pieza en taller y realizamos el montaje final para reducir tiempos de intervención y mejorar el acabado.
+Quan cal, prenem mides a l’obra, preparem la peça al taller i fem el muntatge final per reduir els temps d’intervenció i millorar l’acabat.
 
-## Servicio directo en el Maresme
+## Servei directe al Maresme
 
-Ofrecemos un trato directo desde la primera consulta. Si tienes una pieza metálica dañada, una estructura exterior con óxido o un elemento que quieres modificar, podemos ayudarte a valorar si conviene reparar, reforzar o fabricar una pieza nueva.
+Oferim un tracte directe des de la primera consulta. Si tens una peça metàl·lica malmesa, una estructura exterior amb òxid o un element que vols modificar, et podem ajudar a valorar si convé reparar, reforçar o fabricar una peça nova.
 
-Cuéntanos el caso y te orientaremos sobre la intervención más adecuada.
+Explica’ns el cas i t’orientarem sobre la intervenció més adequada.

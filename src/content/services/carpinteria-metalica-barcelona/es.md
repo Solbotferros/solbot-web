@@ -5,7 +5,7 @@ locationKey: barcelona
 
 title: 'Carpintería metálica en Barcelona'
 internalTitle: 'Carpintería metálica Barcelona'
-description: 'Carpintería metálica en Barcelona para rejas, barandillas, puertas, cerramientos, escaleras y elementos metálicos a medida para viviendas, comunidades y negocios.'
+description: 'Carpintería metálica en Barcelona: rejas, barandillas, puertas, cerramientos, escaleras y elementos metálicos a medida para viviendas, comunidades y negocios.'
 localizedSlug: 'carpinteria-metalica-barcelona'
 
 featured: false

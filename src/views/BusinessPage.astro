@@ -1,0 +1,291 @@
+---
+import Layout from '@layouts/Layout.astro';
+
+import ButtonLink from '@components/shared/ButtonLink.astro';
+import ContactCta from '@components/shared/ContactCta.astro';
+import FaqAccordion from '@components/shared/FaqAccordion.astro';
+import RelatedProjects from '@components/shared/RelatedProjects.astro';
+import SectionTitle from '@components/shared/SectionTitle.astro';
+
+import {
+  ArrowRight,
+  Building2,
+  Check,
+  Factory,
+  FileCheck2,
+  HardHat,
+  MessagesSquare,
+  PencilRuler,
+  Store,
+  Wrench,
+} from '@lucide/astro';
+import { Image } from 'astro:assets';
+import { getCollection } from 'astro:content';
+
+import heroImage from '@assets/business/refuerzo-estructural-rampa-parking.webp';
+
+import { ensureRouterReady } from '@lib/i18n/router';
+await ensureRouterReady();
+
+import type { translations } from '@lib/i18n/translations';
+import { useTranslatedPath, useTranslations, type Language } from '@lib/i18n/utils';
+
+const lang = Astro.currentLocale as Language;
+const { t, tn } = useTranslations(lang);
+const trPath = useTranslatedPath(lang);
+
+type ForBusinessSection = typeof translations.es.forBusiness;
+const page = tn<ForBusinessSection>('forBusiness');
+
+// Preguntas frecuentes para Google (FAQPage)
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  inLanguage: lang,
+  mainEntity: page.faq.items.map((item) => ({
+    '@type': 'Question',
+    name: item.question,
+    acceptedAnswer: { '@type': 'Answer', text: item.answer },
+  })),
+};
+
+// Enlaces de «Qué podemos hacer» a las páginas de trabajos especializados
+const specialtyServices = await getCollection(
+  'services',
+  (entry) => entry.data.type === 'service-specialty' && entry.id.endsWith(`/${lang}`),
+);
+const serviceLinks: Record<string, { href: string; label: string }> = Object.fromEntries(
+  specialtyServices.map((entry) => [
+    entry.id.split('/')[0],
+    {
+      href: trPath(`/servicios/${entry.data.localizedSlug}/`),
+      label: entry.data.internalTitle ?? entry.data.title,
+    },
+  ]),
+);
+
+// Projects that best represent work for sites, buildings and companies
+const featuredProjectSlugs = [
+  'rejas-y-barandillas-edificio',
+  'ampliacion-estructural-parking',
+  'muro-contencion-estructura',
+];
+
+const localeProjects = await getCollection('projects', (entry) => entry.id.endsWith(`/${lang}`));
+
+const relatedProjects = featuredProjectSlugs
+  .map((slug) => localeProjects.find((project) => project.id === `${slug}/${lang}`))
+  .filter((project) => project !== undefined);
+
+const audienceIcons = [HardHat, PencilRuler, Wrench, Building2, Factory, Store];
+const differentiatorIcons = [FileCheck2, MessagesSquare];
+
+const breadcrumbs = [{ label: t('nav.home'), href: trPath('/') }, { label: page.breadcrumb }];
+---
+
+<Layout title={page.meta.title} description={page.meta.description} breadcrumbs={breadcrumbs}>
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
+  </Fragment>
+  <div class="mt-10 space-y-24 md:mt-14 md:space-y-32">
+    <!-- Hero -->
+    <section class="mx-auto grid max-w-6xl items-center gap-10 px-8 lg:grid-cols-[1.1fr_0.9fr]">
+      <div>
+        <p class="text-primary mb-3 text-xs font-bold tracking-[0.25em] uppercase">
+          {page.hero.eyebrow}
+        </p>
+
+        <SectionTitle titleTag="h1" title={page.hero.title} subtitle={page.hero.subtitle} />
+
+        <ul class="mt-2 flex flex-wrap gap-2">
+          {
+            page.hero.highlights.map((highlight) => (
+              <li class="border-border bg-surface text-text inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-medium sm:text-sm">
+                <Check aria-hidden="true" class="text-primary size-4 shrink-0" />
+                {highlight}
+              </li>
+            ))
+          }
+        </ul>
+
+        <div class="mt-8 flex flex-wrap gap-3">
+          <ButtonLink href={`${trPath('/contacto')}?tipo=empresa`}
+            >{page.hero.primaryCta}</ButtonLink
+          >
+          <ButtonLink href={trPath('/proyectos')} variant="secondary">
+            {page.hero.secondaryCta}
+          </ButtonLink>
+        </div>
+      </div>
+
+      <!-- Vertical photo shown whole inside the horizontal frame, over a blurred copy of itself -->
+      <div class="relative aspect-4/3 overflow-hidden rounded-3xl bg-[#77716a]">
+        <Image
+          src={heroImage}
+          alt=""
+          aria-hidden="true"
+          class="absolute -top-[15%] -left-[15%] h-[130%] w-[130%] max-w-none object-cover blur-2xl brightness-[0.8]"
+          loading="eager"
+          widths={[400]}
+          sizes="400px"
+        />
+        <Image
+          src={heroImage}
+          alt={page.hero.imageAlt}
+          class="relative h-full w-full object-contain"
+          loading="eager"
+          widths={[480, 800, 1086]}
+          sizes="(min-width: 1024px) 360px, 75vw"
+        />
+      </div>
+    </section>
+
+    <!-- Differentiators -->
+    <section class="mx-auto max-w-6xl px-8">
+      <p class="text-primary mb-3 text-xs font-bold tracking-[0.25em] uppercase">
+        {page.differentiators.eyebrow}
+      </p>
+      <SectionTitle title={page.differentiators.title} />
+
+      <div class="mt-4 grid gap-6 lg:grid-cols-2">
+        {
+          page.differentiators.items.map((item, index) => {
+            const Icon = differentiatorIcons[index];
+            return (
+              <article class="border-primary/30 bg-surface-accent rounded-3xl border p-7 sm:p-9">
+                <div class="bg-primary text-on-primary flex size-12 items-center justify-center rounded-2xl">
+                  {Icon && <Icon aria-hidden="true" class="size-6" />}
+                </div>
+                <h3 class="text-text mt-6 text-2xl font-bold tracking-tight sm:text-3xl">
+                  {item.title}
+                </h3>
+                <p class="text-text-muted mt-4 text-base leading-7">{item.description}</p>
+                <ul class="mt-6 space-y-3">
+                  {item.points.map((point) => (
+                    <li class="text-text flex items-start gap-3 text-sm font-medium sm:text-base">
+                      <Check aria-hidden="true" class="text-primary mt-0.5 size-5 shrink-0" />
+                      <span>{point}</span>
+                    </li>
+                  ))}
+                </ul>
+              </article>
+            );
+          })
+        }
+      </div>
+    </section>
+
+    <!-- Who we work with -->
+    <section class="mx-auto max-w-6xl px-8">
+      <SectionTitle title={page.audiences.title} subtitle={page.audiences.subtitle} />
+
+      <div class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        {
+          page.audiences.items.map((item, index) => {
+            const Icon = audienceIcons[index];
+            return (
+              <article class="border-border bg-surface rounded-2xl border p-6">
+                <div class="bg-primary/10 text-primary flex size-11 items-center justify-center rounded-full">
+                  {Icon && <Icon aria-hidden="true" class="size-5" />}
+                </div>
+                <h3 class="text-text mt-4 text-lg font-semibold">{item.title}</h3>
+                <p class="text-text-muted mt-2 text-sm leading-6">{item.description}</p>
+              </article>
+            );
+          })
+        }
+      </div>
+    </section>
+
+    <!-- What we do -->
+    <section class="mx-auto max-w-6xl px-8">
+      <SectionTitle title={page.services.title} />
+
+      <div class="mt-6 grid gap-x-12 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
+        {
+          page.services.items.map((item) => (
+            <article class="border-primary/30 border-l-2 pl-5">
+              <h3 class="text-text text-base font-semibold">{item.title}</h3>
+              <p class="text-text-muted mt-2 text-sm leading-6">{item.description}</p>
+              {'link' in item && serviceLinks[item.link as string] && (
+                <a
+                  href={serviceLinks[item.link as string].href}
+                  class="text-primary hover:text-primary-hover mt-3 inline-flex items-center gap-1.5 text-sm font-semibold underline-offset-4 hover:underline"
+                >
+                  {serviceLinks[item.link as string].label}
+                  <ArrowRight aria-hidden="true" class="size-4" />
+                </a>
+              )}
+            </article>
+          ))
+        }
+      </div>
+    </section>
+
+    <!-- Why us -->
+    <section class="mx-auto grid max-w-6xl gap-12 px-8 md:grid-cols-[0.85fr_1.15fr] md:items-start">
+      <div class="md:sticky md:top-36">
+        <p class="text-primary mb-3 text-sm font-semibold tracking-wide uppercase">
+          {page.whyUs.eyebrow}
+        </p>
+        <SectionTitle title={page.whyUs.title} subtitle={page.whyUs.subtitle} />
+      </div>
+
+      <div class="space-y-8">
+        {
+          page.whyUs.items.map((item, index) => (
+            <article class="border-border grid gap-4 border-b pb-8 last:border-b-0 last:pb-0 sm:grid-cols-[3rem_1fr]">
+              <div class="bg-primary/10 text-primary flex size-10 items-center justify-center rounded-full text-sm leading-none font-bold">
+                {String(index + 1).padStart(2, '0')}
+              </div>
+              <div>
+                <h3 class="text-text text-xl font-semibold">{item.title}</h3>
+                <p class="text-text-muted mt-2 text-base leading-7">{item.description}</p>
+              </div>
+            </article>
+          ))
+        }
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section class="mx-auto max-w-6xl px-8">
+      <SectionTitle title={page.process.title} />
+
+      <ol class="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-5">
+        {
+          page.process.steps.map((step, index) => (
+            <li class="border-primary/20 border-t pt-5">
+              <span class="text-primary text-xs font-bold">
+                {String(index + 1).padStart(2, '0')}
+              </span>
+              <h3 class="text-text mt-3 text-base font-bold">{step.title}</h3>
+              <p class="text-text-muted mt-2 text-sm leading-relaxed">{step.description}</p>
+            </li>
+          ))
+        }
+      </ol>
+    </section>
+
+    <!-- Projects -->
+    <div>
+      <RelatedProjects
+        title={page.projects.title}
+        projects={relatedProjects}
+        viewAllHref={trPath('/proyectos')}
+        viewAllLabel={page.projects.viewAll}
+      />
+    </div>
+
+    <!-- FAQ + CTA -->
+    <div class="mx-auto max-w-6xl px-8 pb-8">
+      <FaqAccordion title={page.faq.title} items={[...page.faq.items]} />
+      <ContactCta
+        href={`${trPath('/contacto')}?tipo=empresa`}
+        eyebrow={page.hero.eyebrow}
+        title={page.cta.title}
+        description={page.cta.description}
+      />
+    </div>
+  </div>
+</Layout>

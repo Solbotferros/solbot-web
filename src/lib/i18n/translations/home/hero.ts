@@ -1,32 +1,35 @@
 export const heroTranslations = {
   es: {
     hero: {
-      eyebrow: 'Especialistas en carpintería metálica y soldadura',
+      eyebrow: 'Taller de herrería y soldadura para empresas y particulares',
       title: 'Estructuras metálicas a medida en Barcelona',
       description:
-        'Diseño, fabricación e instalación de estructuras metálicas, trabajos de soldadura y carpintería metálica para viviendas y negocios en Barcelona, Maresme y Vallès. Sin intermediarios, todo el proceso con Solbot Ferros.',
+        'Carpintería metálica, refuerzos estructurales, soldadura y trabajos en hierro y acero para constructoras, industria, negocios y particulares en Barcelona, Maresme y Vallès. Fabricamos en taller propio e instalamos sin intermediarios, con comunicación directa con el responsable de cada proyecto.',
       mainCTA: 'Pide tu presupuesto',
       secondaryCTA: 'Ver proyectos',
+      businessLink: '¿Eres una empresa? Así trabajamos con constructoras e industria',
     },
   },
   ca: {
     hero: {
-      eyebrow: 'Especialistes en fusteria metàl·lica i soldadura',
+      eyebrow: 'Taller de ferreria i soldadura per a empreses i particulars',
       title: 'Estructures metàl·liques a mida a Barcelona',
       description:
-        "Disseny, fabricació i instal·lació d'estructures metàl·liques, treballs de soldadura i fusteria metàl·lica per a habitatges i negocis a Barcelona, Maresme i Vallès. Sense intermediaris, tot el procés amb Solbot Ferros.",
+        'Fusteria metàl·lica, reforços estructurals, soldadura i treballs en ferro i acer per a constructores, indústria, negocis i particulars a Barcelona, el Maresme i el Vallès. Fabriquem al nostre taller i instal·lem sense intermediaris, amb comunicació directa amb el responsable de cada projecte.',
       mainCTA: 'Demana pressupost',
       secondaryCTA: 'Veure projectes',
+      businessLink: 'Ets una empresa? Així treballem amb constructores i indústria',
     },
   },
   en: {
     hero: {
-      eyebrow: 'Metalwork and welding specialists',
+      eyebrow: 'Welding and fabrication workshop for companies and private clients',
       title: 'Custom metal structures in Barcelona',
       description:
-        'Design, fabrication and installation of metal structures, welding services and metalwork for homes and businesses in Barcelona, Maresme and Vallès. No intermediaries — the entire process handled by Solbot Ferros.',
+        'Metalwork, structural reinforcement, welding and iron and steel work for construction companies, industry, businesses and private clients in Barcelona, the Maresme and the Vallès. We fabricate in our own workshop and install with no intermediaries, so you deal directly with the person in charge of each project.',
       mainCTA: 'Request a quote',
       secondaryCTA: 'View projects',
+      businessLink: 'Are you a company? See how we work with builders and industry',
     },
   },
 } as const;

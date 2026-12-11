@@ -12,7 +12,7 @@ export const homeTranslations = {
     home: {
       title: 'Herrería y estructuras metálicas a medida en Barcelona',
       description:
-        'Fabricación e instalación de estructuras metálicas, puertas, rejas, barandillas y mobiliario a medida para viviendas, negocios e industria en Barcelona, Maresme y Vallès.',
+        'Estructuras metálicas, refuerzos, puertas, rejas, barandillas y mobiliario a medida para empresas, industria y viviendas en Barcelona, Maresme y Vallès.',
 
       ...heroTranslations.es,
       ...blogTranslations.es,
@@ -29,7 +29,7 @@ export const homeTranslations = {
     home: {
       title: 'Ferreria i estructures metàl·liques a mida a Barcelona',
       description:
-        "Fabricació i instal·lació d'estructures metàl·liques, portes, reixes, baranes i mobiliari a mida per a habitatges, negocis i indústria a Barcelona, Maresme i Vallès.",
+        'Estructures metàl·liques, reforços, portes, reixes, baranes i mobiliari a mida per a empreses, indústria i habitatges a Barcelona, Maresme i Vallès.',
 
       ...heroTranslations.ca,
       ...blogTranslations.ca,
@@ -46,7 +46,7 @@ export const homeTranslations = {
     home: {
       title: 'Custom metalwork and metal structures in Barcelona',
       description:
-        'Design, fabrication and installation of metal structures, gates, railings and bespoke furniture for homes, businesses and industry in Barcelona, Maresme and Vallès.',
+        'Custom metal structures, reinforcement, gates, railings and furniture for companies, industry and homes in Barcelona, the Maresme and the Vallès.',
 
       ...heroTranslations.en,
       ...blogTranslations.en,

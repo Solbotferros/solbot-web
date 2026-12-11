@@ -18,7 +18,7 @@ coverAlt: 'Taula de centre metàl·lica a mida amb sobre de fusta en el saló d�
 
 gallery: []
 
-homePreview: true
+homePreview: false
 featured: true
 order: 4
 ---

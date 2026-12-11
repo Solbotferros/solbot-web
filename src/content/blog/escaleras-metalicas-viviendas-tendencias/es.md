@@ -28,8 +28,6 @@ seoTitle: 'Tendencias en escaleras metálicas para viviendas | Solbot Ferros'
 noindex: false
 ---
 
-# Tendencias en escaleras metálicas para viviendas
-
 Las escaleras metálicas han dejado de ser un elemento puramente funcional. En los últimos años se han convertido en una de las piezas que más carácter aportan al interior de una vivienda, y cada vez más propietarios —tanto en reformas como en obra nueva— las eligen no solo por su resistencia, sino por lo que aportan visualmente al espacio.
 
 En este artículo te contamos qué tendencias están marcando el diseño de escaleras metálicas a medida, qué combinaciones de materiales funcionan mejor y qué deberías tener en cuenta si estás pensando en instalar una en tu vivienda en Barcelona, el Maresme o el Vallès.

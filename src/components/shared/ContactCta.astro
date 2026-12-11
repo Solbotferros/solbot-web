@@ -14,12 +14,14 @@ const { t: trUI } = useTranslations(lang);
 const trPath = useTranslatedPath(lang);
 
 interface Props {
+  eyebrow?: string;
   title?: string;
   description?: string;
   href?: string;
 }
 
 const {
+  eyebrow = trUI('contactCta.eyebrow'),
   title = trUI('contactCta.title'),
   description = trUI('contactCta.description'),
   href = trPath('/contacto'),
@@ -35,7 +37,7 @@ const whatsappLink = formatWhatsappLink(businessInfo.phone);
   class="border-border bg-surface-accent mx-auto mt-16 max-w-6xl rounded-2xl border p-6 sm:p-8"
 >
   <p class="text-text-muted text-sm font-medium">
-    {trUI('contactCta.eyebrow')}
+    {eyebrow}
   </p>
 
   <h2 class="text-text mt-2 text-2xl font-semibold tracking-tight">

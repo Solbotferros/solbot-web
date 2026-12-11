@@ -7,7 +7,7 @@ import {
   getPhoneDisplay,
   getPhoneHref,
 } from '@lib/business/utils';
-import { useTranslations, type Language } from '@lib/i18n/utils';
+import { useTranslatedPath, useTranslations, type Language } from '@lib/i18n/utils';
 
 interface Props {
   title?: string;
@@ -16,11 +16,12 @@ interface Props {
 }
 
 const { t } = useTranslations(Astro.currentLocale as Language);
+const trPath = useTranslatedPath(Astro.currentLocale as Language);
 
 const {
   title = '¿Necesitas ayuda con tu proyecto?',
   description = 'Explícanos qué necesitas, medidas aproximadas y localidad. Te orientamos sin compromiso.',
-  href = `/${Astro.currentLocale}/contacto`,
+  href = trPath('/contacto'),
 } = Astro.props;
 
 const phoneHref = getPhoneHref(businessInfo.phone);

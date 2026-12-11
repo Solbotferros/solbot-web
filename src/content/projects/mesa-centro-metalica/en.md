@@ -18,7 +18,7 @@ coverAlt: 'Custom metal coffee table with a wooden top in a home living room'
 
 gallery: []
 
-homePreview: true
+homePreview: false
 featured: true
 order: 4
 ---

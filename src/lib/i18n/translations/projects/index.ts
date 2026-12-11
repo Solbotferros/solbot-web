@@ -12,6 +12,7 @@ export const projectsTranslations = {
       relatedProjects: 'Más trabajos similares',
       viewAll: 'Ver todos los proyectos',
       gallery: 'Galería del proyecto',
+      details: { location: 'Ubicación', service: 'Servicio', sector: 'Sector' },
       relatedServicesEyebrow: 'Servicios relacionados',
       relatedServicesTitle: 'Servicios aplicados en este proyecto',
       relatedServicesDescription:
@@ -31,6 +32,7 @@ export const projectsTranslations = {
       relatedProjects: 'Més treballs similars',
       viewAll: 'Veure tots els projectes',
       gallery: 'Galeria del projecte',
+      details: { location: 'Ubicació', service: 'Servei', sector: 'Sector' },
       relatedServicesEyebrow: 'Serveis relacionats',
       relatedServicesTitle: 'Serveis aplicats en aquest projecte',
       relatedServicesDescription:
@@ -50,6 +52,7 @@ export const projectsTranslations = {
       relatedProjects: 'More similar projects',
       viewAll: 'View all projects',
       gallery: 'Project gallery',
+      details: { location: 'Location', service: 'Service', sector: 'Sector' },
       relatedServicesEyebrow: 'Related services',
       relatedServicesTitle: 'Services applied in this project',
       relatedServicesDescription:

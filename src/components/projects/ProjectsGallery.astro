@@ -46,7 +46,7 @@ const regular = projects.filter((p) => !p.data.featured);
 
             <div class="md:col-span-5">
               <p class="text-primary mb-3 text-xs font-semibold tracking-wide uppercase">
-                {project.data.location?.name ?? project.data.location} · {project.data.service}
+                {[project.data.location?.name, project.data.service].filter(Boolean).join(' · ')}
               </p>
 
               <h3 class="text-3xl leading-tight font-semibold">
@@ -90,8 +90,9 @@ const regular = projects.filter((p) => !p.data.featured);
 
                   <div class="absolute bottom-0 p-5 text-white">
                     <p class="mb-2 text-[0.65rem] font-semibold tracking-wide uppercase opacity-80">
-                      {project.data.location?.name ?? project.data.location} ·{' '}
-                      {project.data.service}
+                      {[project.data.location?.name, project.data.service]
+                        .filter(Boolean)
+                        .join(' · ')}
                     </p>
 
                     <h3 class="text-lg leading-tight font-semibold">{project.data.title}</h3>

@@ -29,8 +29,6 @@ seoTitle: 'Cómo proteger estructuras metálicas en zonas costeras | Solbot Ferr
 noindex: false
 ---
 
-# Cómo proteger estructuras metálicas en zonas costeras como el Maresme
-
 Vivir cerca del mar tiene muchas ventajas, pero también implica retos importantes para cualquier elemento metálico situado en el exterior. Si resides en el Maresme o en el litoral de Barcelona, seguramente habrás visto cómo el paso del tiempo afecta a barandillas, rejas, pérgolas, puertas y otras estructuras metálicas.
 
 El principal responsable es el salitre. En este artículo te explicamos qué es, por qué acelera la corrosión y qué soluciones existen para que tus estructuras metálicas duren muchos más años.

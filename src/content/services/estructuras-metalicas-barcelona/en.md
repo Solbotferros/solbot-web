@@ -5,7 +5,7 @@ locationKey: barcelona
 
 title: 'Metal structures in Barcelona'
 internalTitle: 'Estructuras metálicas Barcelona'
-description: 'Design, fabrication and installation of metal structures in Barcelona for homes, residential communities, commercial premises, renovations and professional projects.'
+description: 'Design, fabrication and installation of metal structures in Barcelona for homes, communities, commercial premises, renovations and professional projects.'
 localizedSlug: 'metal-structures-barcelona'
 
 featured: false
