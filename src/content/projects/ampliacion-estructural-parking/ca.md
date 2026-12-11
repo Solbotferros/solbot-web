@@ -13,7 +13,7 @@ sector: 'architecture_and_renovations'
 service: 'Estructures metàl·liques'
 serviceKeys: ['metal_structures', 'welding']
 
-cover: './cover.jpeg'
+cover: './cover.webp'
 coverAlt: 'Estructura metàl·lica instal·lada per a l’ampliació d’una rampa de pàrquing'
 
 gallery: []
