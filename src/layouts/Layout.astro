@@ -2,6 +2,7 @@
 import Footer from '@components/layout/Footer.astro';
 import Header from '@components/layout/header/Header.astro';
 import businessInfo from '@lib/business/info';
+import { analyticsConfig } from '@lib/analytics/config';
 
 import '@styles/global.css';
 
@@ -260,6 +261,23 @@ const localeToOgLocale = (locale: Language) => `${locale}_${localeRegions[locale
 
     <slot name="head" />
 
+    <!-- Cookieless audience measurement (Umami, EU). Production builds only. -->
+    {
+      import.meta.env.PROD && analyticsConfig.enabled && (
+        <script
+          is:inline
+          defer
+          src={analyticsConfig.scriptSrc}
+          data-website-id={analyticsConfig.websiteId}
+          data-host-url={analyticsConfig.hostUrl}
+          data-domains={analyticsConfig.domains}
+          data-exclude-search="true"
+          data-exclude-hash="true"
+          data-do-not-track="true"
+        />
+      )
+    }
+
     <!-- SCRIPT TEMA -->
     <script is:inline>
       (() => {
@@ -283,6 +301,30 @@ const localeToOgLocale = (locale: Language) => `${locale}_${localeRegions[locale
       <slot />
     </main>
     <Footer />
+
+    <script>
+      // Anonymous contact-intent events (no personal data is sent).
+      const contactPaths = /^\/(es\/contacto|ca\/contacte|en\/contact)\/?(\?|$)/;
+
+      document.addEventListener('click', (event) => {
+        const link = (event.target as HTMLElement | null)?.closest<HTMLAnchorElement>('a[href]');
+        if (!link) return;
+
+        const href = link.getAttribute('href') ?? '';
+        let eventName: string | null = null;
+
+        if (href.startsWith('https://wa.me')) eventName = 'Clic WhatsApp';
+        else if (href.startsWith('tel:')) eventName = 'Clic teléfono';
+        else if (href.startsWith('mailto:')) eventName = 'Clic email';
+        else if (contactPaths.test(href)) eventName = 'Clic pedir presupuesto';
+
+        if (eventName) {
+          (window as Window & { umami?: { track: (name: string) => void } }).umami?.track(
+            eventName,
+          );
+        }
+      });
+    </script>
   </body>
 </html>
 

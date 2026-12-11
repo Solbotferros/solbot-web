@@ -935,6 +935,21 @@ const ALLOWED_IMAGE_EXTENSIONS = [
         throw new Error(result?.error ?? 'Contact request failed');
       }
 
+      // Anonymous conversion event: only client type, business type and service
+      const submittedClientType = formData.get('client_type')?.toString() ?? '';
+      const submittedCompanyType = formData.get('company_type')?.toString() ?? '';
+      const submittedService = formData.get('service')?.toString() ?? '';
+
+      (
+        window as Window & {
+          umami?: { track: (name: string, data?: Record<string, string>) => void };
+        }
+      ).umami?.track('Formulario enviado', {
+        tipo_cliente: submittedClientType,
+        ...(submittedCompanyType ? { tipo_empresa: submittedCompanyType } : {}),
+        servicio: submittedService,
+      });
+
       contactForm.reset();
 
       selectedFiles = [];
