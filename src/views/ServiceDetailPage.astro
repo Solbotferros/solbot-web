@@ -2,6 +2,7 @@
 import CommonJobsList from '@components/services/CommonJobsList.astro';
 import LocalServiceContext from '@components/services/LocalServiceContext.astro';
 import ServiceApproach from '@components/services/ServiceApproach.astro';
+import ServiceBusinessBlock from '@components/services/ServiceBusinessBlock.astro';
 import ServiceContactAside from '@components/services/ServiceContactAside.astro';
 import ServiceDetailHero from '@components/services/ServiceDetailHero.astro';
 import ServiceNavigationLinks from '@components/services/ServiceNavigationLinks.astro';
@@ -178,6 +179,8 @@ const breadcrumbs = [
           <div class="prose prose-content-text max-w-none">
             <Content />
           </div>
+
+          <ServiceBusinessBlock serviceKey={service.data.serviceKey} projects={allProjects} />
 
           <CommonJobsList
             title={service.data.type === 'service-location' && locationLabel
