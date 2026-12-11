@@ -8,6 +8,7 @@ import RelatedProjects from '@components/shared/RelatedProjects.astro';
 import SectionTitle from '@components/shared/SectionTitle.astro';
 
 import {
+  ArrowRight,
   Building2,
   Check,
   Factory,
@@ -35,6 +36,21 @@ const trPath = useTranslatedPath(lang);
 
 type ForBusinessSection = typeof translations.es.forBusiness;
 const page = tn<ForBusinessSection>('forBusiness');
+
+// Enlaces de «Qué podemos hacer» a las páginas de trabajos especializados
+const specialtyServices = await getCollection(
+  'services',
+  (entry) => entry.data.type === 'service-specialty' && entry.id.endsWith(`/${lang}`),
+);
+const serviceLinks: Record<string, { href: string; label: string }> = Object.fromEntries(
+  specialtyServices.map((entry) => [
+    entry.id.split('/')[0],
+    {
+      href: trPath(`/servicios/${entry.data.localizedSlug}/`),
+      label: entry.data.internalTitle ?? entry.data.title,
+    },
+  ]),
+);
 
 // Projects that best represent work for sites, buildings and companies
 const featuredProjectSlugs = [
@@ -176,6 +192,15 @@ const breadcrumbs = [{ label: t('nav.home'), href: trPath('/') }, { label: page.
             <article class="border-primary/30 border-l-2 pl-5">
               <h3 class="text-text text-base font-semibold">{item.title}</h3>
               <p class="text-text-muted mt-2 text-sm leading-6">{item.description}</p>
+              {'link' in item && serviceLinks[item.link as string] && (
+                <a
+                  href={serviceLinks[item.link as string].href}
+                  class="text-primary hover:text-primary-hover mt-3 inline-flex items-center gap-1.5 text-sm font-semibold underline-offset-4 hover:underline"
+                >
+                  {serviceLinks[item.link as string].label}
+                  <ArrowRight aria-hidden="true" class="size-4" />
+                </a>
+              )}
             </article>
           ))
         }

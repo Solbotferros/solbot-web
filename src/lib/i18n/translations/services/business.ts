@@ -2,7 +2,13 @@
 // Los ejemplos enlazan a proyectos reales por su carpeta en src/content/projects.
 // Norma: nunca nombrar a clientes.
 
-type ServiceKey = 'metalwork' | 'metal_structures' | 'welding' | 'metal_furniture';
+type ServiceKey =
+  | 'metalwork'
+  | 'metal_structures'
+  | 'welding'
+  | 'metal_furniture'
+  | 'industrial_bases'
+  | 'structural_reinforcement';
 
 interface ServiceBusinessCopy {
   eyebrow: string;
@@ -76,6 +82,32 @@ export const serviceBusinessTranslations: Record<'es' | 'ca' | 'en', ServiceBusi
         ],
         exampleProjects: ['soportes-metalicos-instalacion-gas', 'ampliacion-estructural-parking'],
       },
+      industrial_bases: {
+        eyebrow: 'Para empresas e industria',
+        title: 'Un taller de confianza para vuestras instalaciones',
+        description:
+          'Trabajamos para instaladoras, ingenierías, industria y constructoras. Fabricamos con vuestras medidas y en el plazo acordado, con la documentación necesaria para entrar en obra o en planta.',
+        jobs: [
+          'Instaladoras de gas y otras instalaciones',
+          'Industria y naves',
+          'Ingenierías y oficinas técnicas',
+          'Constructoras',
+        ],
+        exampleProjects: [],
+      },
+      structural_reinforcement: {
+        eyebrow: 'Para constructoras y empresas',
+        title: 'Refuerzos para constructoras, reformistas y fincas',
+        description:
+          'Damos apoyo en obra a constructoras y empresas de reformas, con la documentación necesaria para entrar en obra y trato directo con quien hace el trabajo.',
+        jobs: [
+          'Constructoras y empresas de reformas',
+          'Administradores de fincas y comunidades',
+          'Arquitectos e ingenierías',
+          'Industria y naves industriales',
+        ],
+        exampleProjects: [],
+      },
       metal_furniture: {
         eyebrow: 'Para empresas y negocios',
         title: 'Mobiliario metálico para negocios y hostelería',
@@ -142,6 +174,32 @@ export const serviceBusinessTranslations: Record<'es' | 'ca' | 'en', ServiceBusi
         ],
         exampleProjects: ['soportes-metalicos-instalacion-gas', 'ampliacion-estructural-parking'],
       },
+      industrial_bases: {
+        eyebrow: 'Per a empreses i indústria',
+        title: 'Un taller de confiança per a les vostres instal·lacions',
+        description:
+          'Treballem per a instal·ladores, enginyeries, indústria i constructores. Fabriquem amb les vostres mides i en el termini acordat, amb la documentació necessària per entrar a l’obra o a la planta.',
+        jobs: [
+          'Instal·ladores de gas i altres instal·lacions',
+          'Indústria i naus',
+          'Enginyeries i oficines tècniques',
+          'Constructores',
+        ],
+        exampleProjects: [],
+      },
+      structural_reinforcement: {
+        eyebrow: 'Per a constructores i empreses',
+        title: 'Reforços per a constructores, empreses de reformes i finques',
+        description:
+          'Donem suport a l’obra a constructores i empreses de reformes, amb la documentació necessària per entrar a l’obra i tracte directe amb qui fa la feina.',
+        jobs: [
+          'Constructores i empreses de reformes',
+          'Administradors de finques i comunitats',
+          'Arquitectes i enginyeries',
+          'Indústria i naus industrials',
+        ],
+        exampleProjects: [],
+      },
       metal_furniture: {
         eyebrow: 'Per a empreses i negocis',
         title: 'Mobiliari metàl·lic per a negocis i hostaleria',
@@ -207,6 +265,32 @@ export const serviceBusinessTranslations: Record<'es' | 'ca' | 'en', ServiceBusi
           'Modifications to existing metal elements',
         ],
         exampleProjects: ['soportes-metalicos-instalacion-gas', 'ampliacion-estructural-parking'],
+      },
+      industrial_bases: {
+        eyebrow: 'For companies and industry',
+        title: 'A reliable workshop for your installations',
+        description:
+          'We work for installers, engineering firms, industry and construction companies. We fabricate to your measurements and on the agreed deadline, with the documentation needed to access the site or plant.',
+        jobs: [
+          'Gas and other installation companies',
+          'Industry and warehouses',
+          'Engineering and technical offices',
+          'Construction companies',
+        ],
+        exampleProjects: [],
+      },
+      structural_reinforcement: {
+        eyebrow: 'For construction companies and businesses',
+        title: 'Reinforcement for builders, renovators and property managers',
+        description:
+          'We support construction and renovation companies on site, with the documentation needed to access the site and direct contact with the people doing the work.',
+        jobs: [
+          'Construction and renovation companies',
+          'Property managers and residential communities',
+          'Architects and engineering firms',
+          'Industry and industrial warehouses',
+        ],
+        exampleProjects: [],
       },
       metal_furniture: {
         eyebrow: 'For companies and businesses',

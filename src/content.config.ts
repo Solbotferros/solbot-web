@@ -110,7 +110,13 @@ const services = defineCollection({
   schema: ({ image }) =>
     z
       .object({
-        type: z.enum(['service', 'service-location']),
+        type: z.enum(['service', 'service-location', 'service-specialty']),
+
+        // Páginas de trabajos concretos (p. ej. bancadas, refuerzos) colgadas de un servicio
+        specialtyKey: z.enum(['industrial_bases', 'structural_reinforcement']).optional(),
+
+        // Proyectos (carpeta en src/content/projects) que se muestran primero en la página
+        featuredProjects: z.array(z.string()).default([]),
 
         serviceKey: z.enum(['welding', 'metal_structures', 'metalwork', 'metal_furniture']),
 
@@ -199,6 +205,14 @@ const services = defineCollection({
             code: z.ZodIssueCode.custom,
             path: ['locationKey'],
             message: 'locationKey is required when type is service-location',
+          });
+        }
+
+        if (data.type === 'service-specialty' && !data.specialtyKey) {
+          ctx.addIssue({
+            code: z.ZodIssueCode.custom,
+            path: ['specialtyKey'],
+            message: 'specialtyKey is required when type is service-specialty',
           });
         }
 

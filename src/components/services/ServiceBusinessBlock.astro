@@ -9,17 +9,17 @@ import { ArrowRight, Check, Factory } from '@lucide/astro';
 import type { CollectionEntry } from 'astro:content';
 
 interface Props {
-  serviceKey: string;
+  copyKey: string;
   projects: CollectionEntry<'projects'>[];
   class?: string;
 }
 
-const { serviceKey, projects, class: className = '' } = Astro.props;
+const { copyKey, projects, class: className = '' } = Astro.props;
 
 const lang = Astro.currentLocale as Language;
 const trPath = useTranslatedPath(lang);
 const copyLang = serviceBusinessTranslations[lang as 'es' | 'ca' | 'en'];
-const copy = copyLang?.byService[serviceKey as keyof typeof copyLang.byService];
+const copy = copyLang?.byService[copyKey as keyof typeof copyLang.byService];
 
 if (!copy) {
   return;

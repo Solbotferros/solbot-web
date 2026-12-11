@@ -79,8 +79,21 @@ const relatedProjects = allProjects
     (a, b) =>
       b.score - a.score || Number(b.project.data.featured) - Number(a.project.data.featured),
   )
-  .slice(0, 3)
   .map(({ project }) => project);
+
+// Proyectos elegidos a mano en la página (featuredProjects) van primero
+const pinnedProjects = service.data.featuredProjects
+  .map((folder) => allProjects.find((project) => project.id === `${folder}/${lang}`))
+  .filter((project): project is CollectionEntry<'projects'> => Boolean(project));
+
+// En las páginas de trabajos especializados solo salen los proyectos elegidos
+const relatedProjectsToShow =
+  service.data.type === 'service-specialty' && pinnedProjects.length > 0
+    ? pinnedProjects.slice(0, 3)
+    : [
+        ...pinnedProjects,
+        ...relatedProjects.filter((project) => !pinnedProjects.includes(project)),
+      ].slice(0, 3);
 
 const allServices = await getCollection('services', (entry) =>
   entry.id.endsWith(`/${Astro.currentLocale}`),
@@ -131,9 +144,25 @@ const faqSchema =
       }
     : null;
 
+const parentService =
+  service.data.type === 'service-specialty'
+    ? allServices.find(
+        (entry) =>
+          entry.data.type === 'service' && entry.data.serviceKey === service.data.serviceKey,
+      )
+    : undefined;
+
 const breadcrumbs = [
   { label: t('nav.home'), href: trPath('/') },
   { label: t('nav.services'), href: trPath('/servicios/') },
+  ...(parentService
+    ? [
+        {
+          label: parentService.data.title,
+          href: trPath(`/servicios/${parentService.data.localizedSlug}/`),
+        },
+      ]
+    : []),
   { label: title },
 ];
 ---
@@ -180,7 +209,10 @@ const breadcrumbs = [
             <Content />
           </div>
 
-          <ServiceBusinessBlock serviceKey={service.data.serviceKey} projects={allProjects} />
+          <ServiceBusinessBlock
+            copyKey={service.data.specialtyKey ?? service.data.serviceKey}
+            projects={allProjects}
+          />
 
           <CommonJobsList
             title={service.data.type === 'service-location' && locationLabel
@@ -209,7 +241,7 @@ const breadcrumbs = [
     <div id="service-related-projects" class="linked-section">
       <RelatedProjects
         title={t('services.relatedProjects')}
-        projects={relatedProjects}
+        projects={relatedProjectsToShow}
         viewAllHref={trPath(`/projects/`)}
         viewAllLabel={t('services.allProjects')}
       />

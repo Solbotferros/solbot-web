@@ -102,11 +102,13 @@ export const forBusinessTranslations = {
           },
           {
             title: 'Estructuras y refuerzos',
+            link: 'refuerzos-estructurales',
             description:
               'Vigas, pilares, refuerzos de forjados y muros, ampliaciones y estructuras auxiliares.',
           },
           {
             title: 'Soportes para instalaciones',
+            link: 'bancadas-soportes-metalicos',
             description:
               'Soportes y bancadas para tuberías, máquinas y equipos, fabricados a la medida de cada instalación.',
           },
@@ -342,11 +344,13 @@ export const forBusinessTranslations = {
           },
           {
             title: 'Estructures i reforços',
+            link: 'refuerzos-estructurales',
             description:
               'Bigues, pilars, reforços de forjats i murs, ampliacions i estructures auxiliars.',
           },
           {
             title: 'Suports per a instal·lacions',
+            link: 'bancadas-soportes-metalicos',
             description:
               'Suports i bancades per a canonades, màquines i equips, fabricats a la mida de cada instal·lació.',
           },
@@ -582,11 +586,13 @@ export const forBusinessTranslations = {
           },
           {
             title: 'Structures and reinforcements',
+            link: 'refuerzos-estructurales',
             description:
               'Beams, columns, floor and wall reinforcements, extensions and auxiliary structures.',
           },
           {
             title: 'Supports for installations',
+            link: 'bancadas-soportes-metalicos',
             description:
               'Supports and bases for pipes, machines and equipment, made to fit each installation.',
           },
