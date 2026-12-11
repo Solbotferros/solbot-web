@@ -7,6 +7,7 @@ export const commonRouteSegments: RouteSegments = {
     projects: 'proyectos',
     services: 'servicios',
     contact: 'contacto',
+    business: 'empresas',
   },
   ca: {
     legal: 'legal',
@@ -14,6 +15,7 @@ export const commonRouteSegments: RouteSegments = {
     projects: 'projectes',
     services: 'serveis',
     contact: 'contacte',
+    business: 'empreses',
   },
   en: {
     legal: 'legal',
@@ -21,5 +23,6 @@ export const commonRouteSegments: RouteSegments = {
     projects: 'projects',
     services: 'services',
     contact: 'contact',
+    business: 'business',
   },
 };

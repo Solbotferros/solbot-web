@@ -34,6 +34,10 @@ export async function buildNavigation(locale: Language): Promise<NavigationItem[
       href: trPath('/proyectos'),
     },
     {
+      key: 'business',
+      href: trPath('/empresas'),
+    },
+    {
       key: 'blog',
       href: trPath('/blog'),
     },

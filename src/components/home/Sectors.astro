@@ -1,11 +1,13 @@
 ---
+import InlineLink from '@components/shared/InlineLink.astro';
 import SectionTitle from '@components/shared/SectionTitle.astro';
 import { sectors, type SectorContent } from '@lib/business/sectors';
 import { translations } from '@lib/i18n/translations';
-import { useTranslations, type Language } from '@lib/i18n/utils';
+import { useTranslatedPath, useTranslations, type Language } from '@lib/i18n/utils';
 import { sectorIcons } from '@lib/ui/icons';
 
-const { tn } = useTranslations(Astro.currentLocale as Language);
+const { tn, t } = useTranslations(Astro.currentLocale as Language);
+const trPath = useTranslatedPath(Astro.currentLocale as Language);
 
 type SectorsSection = typeof translations.es.home.sectors;
 
@@ -38,4 +40,11 @@ const section = tn<SectorsSection>('home.sectors');
       })
     }
   </div>
+
+  <p
+    class="border-border text-text-muted mt-12 flex flex-wrap items-center gap-x-2 gap-y-1 border-t pt-8 text-sm sm:text-base"
+  >
+    <span class="text-text font-semibold">{t('forBusiness.homeLink.text')}</span>
+    <InlineLink href={trPath('/empresas')}>{t('forBusiness.homeLink.link')}</InlineLink>
+  </p>
 </section>

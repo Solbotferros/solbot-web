@@ -25,6 +25,9 @@ import { footerTranslations } from './footer';
 // Header translations
 import { headerTranslations } from './header';
 
+// For businesses page translations
+import { forBusinessTranslations } from './forBusiness';
+
 export const translations = {
   es: {
     ...commonTranslations.es,
@@ -36,6 +39,7 @@ export const translations = {
     ...navigationTranslations.es,
     ...footerTranslations.es,
     ...headerTranslations.es,
+    ...forBusinessTranslations.es,
   },
   ca: {
     ...commonTranslations.ca,
@@ -47,6 +51,7 @@ export const translations = {
     ...navigationTranslations.ca,
     ...footerTranslations.ca,
     ...headerTranslations.ca,
+    ...forBusinessTranslations.ca,
   },
   en: {
     ...commonTranslations.en,
@@ -58,5 +63,6 @@ export const translations = {
     ...navigationTranslations.en,
     ...footerTranslations.en,
     ...headerTranslations.en,
+    ...forBusinessTranslations.en,
   },
 } as const;
