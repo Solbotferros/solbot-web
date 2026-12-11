@@ -7,7 +7,7 @@ location:
   name: 'Cerdanyola del Vallès'
   province: 'Barcelona'
   area: 'Vallès Occidental'
-  slug: 'cerdanyola-del-valles'
+  slug: 'valles'
 
 sector: 'private_clients'
 service: 'Escaleras metálicas'

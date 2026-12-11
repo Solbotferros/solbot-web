@@ -7,7 +7,7 @@ location:
   name: 'Granollers'
   province: 'Barcelona'
   area: 'Vallès Oriental'
-  slug: 'granollers'
+  slug: 'valles'
 
 sector: 'private_clients'
 service: 'Tancaments metàl·lics'

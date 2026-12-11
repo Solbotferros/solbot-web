@@ -1,3 +1,11 @@
+# Pérgola de Sant Fost: antes con «maresme» en la URL (Sant Fost está en el Vallès Oriental)
+/es/proyectos/pergola-metalica-a-medida-patio-vivienda-maresme /es/proyectos/pergola-metalica-a-medida-patio-vivienda-sant-fost/ 301
+/es/proyectos/pergola-metalica-a-medida-patio-vivienda-maresme/ /es/proyectos/pergola-metalica-a-medida-patio-vivienda-sant-fost/ 301
+/ca/projectes/pergola-metallica-a-mida-pati-habitatge-maresme /ca/projectes/pergola-metallica-a-mida-pati-habitatge-sant-fost/ 301
+/ca/projectes/pergola-metallica-a-mida-pati-habitatge-maresme/ /ca/projectes/pergola-metallica-a-mida-pati-habitatge-sant-fost/ 301
+/en/projects/custom-metal-pergola-outdoor-patio-home-maresme /en/projects/custom-metal-pergola-outdoor-patio-home-sant-fost/ 301
+/en/projects/custom-metal-pergola-outdoor-patio-home-maresme/ /en/projects/custom-metal-pergola-outdoor-patio-home-sant-fost/ 301
+
 # Language-based redirects (and default to Spanish)
 /  /es  302!  Language=es
 /  /en  302!  Language=en

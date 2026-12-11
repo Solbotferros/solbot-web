@@ -1,13 +1,13 @@
 ---
 title: 'Custom metal pergola for an outdoor patio in a home in  Sant Fost de Campsentelles'
 description: 'Fabrication and installation of a custom metal pergola for an outdoor patio, with a resistant structure and functional design adapted to a home in Sant Fost de Campsentelles.'
-localizedSlug: 'custom-metal-pergola-outdoor-patio-home-maresme'
+localizedSlug: 'custom-metal-pergola-outdoor-patio-home-sant-fost'
 
 location:
   name: 'Sant Fost de Campsentelles'
   province: 'Barcelona'
-  area: 'Maresme'
-  slug: 'maresme'
+  area: 'Vallès Oriental'
+  slug: 'valles'
 
 sector: 'private_clients'
 service: 'Metal pergolas'
@@ -39,7 +39,7 @@ featured: true
 order: 2
 ---
 
-In this project, we carried out the fabrication and installation of a custom metal pergola for the outdoor patio of a home in the Maresme.
+In this project, we carried out the fabrication and installation of a custom metal pergola for the outdoor patio of a home in Sant Fost de Campsentelles, in the Vallès Oriental.
 
 The aim was to create a wide, resistant and functional shaded area, making good use of the available patio space without visually overloading the surroundings. For this reason, a metal structure supported by vertical posts was designed, with a layout intended to provide stability and properly cover the outdoor living area.
 

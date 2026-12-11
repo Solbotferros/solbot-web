@@ -7,7 +7,7 @@ location:
   name: 'Sant Cugat del Vallès'
   province: 'Barcelona'
   area: 'Vallès Occidental'
-  slug: 'sant-cugat-del-valles'
+  slug: 'valles'
 
 sector: 'architecture_and_renovations'
 service: 'Barandillas metálicas'
