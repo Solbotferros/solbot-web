@@ -28,8 +28,6 @@ seoTitle: 'Tendències en escales metàl·liques per a habitatges | Solbot Ferro
 noindex: false
 ---
 
-# Tendències en escales metàl·liques per a habitatges
-
 Les escales metàl·liques han deixat de ser un element purament funcional. En els últims anys s’han convertit en una de les peces que més caràcter aporten a l’interior d’un habitatge, i cada vegada més propietaris —tant en reformes com en obra nova— les trien no només per la seva resistència, sinó també pel que aporten visualment a l’espai.
 
 En aquest article t’expliquem quines tendències estan marcant el disseny d’escales metàl·liques a mida, quines combinacions de materials funcionen millor i què hauries de tenir en compte si estàs pensant a instal·lar-ne una al teu habitatge a Barcelona, el Maresme o el Vallès.

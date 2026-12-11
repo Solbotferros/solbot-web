@@ -37,6 +37,18 @@ const trPath = useTranslatedPath(lang);
 type ForBusinessSection = typeof translations.es.forBusiness;
 const page = tn<ForBusinessSection>('forBusiness');
 
+// Preguntas frecuentes para Google (FAQPage)
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  inLanguage: lang,
+  mainEntity: page.faq.items.map((item) => ({
+    '@type': 'Question',
+    name: item.question,
+    acceptedAnswer: { '@type': 'Answer', text: item.answer },
+  })),
+};
+
 // Enlaces de «Qué podemos hacer» a las páginas de trabajos especializados
 const specialtyServices = await getCollection(
   'services',
@@ -72,6 +84,9 @@ const breadcrumbs = [{ label: t('nav.home'), href: trPath('/') }, { label: page.
 ---
 
 <Layout title={page.meta.title} description={page.meta.description} breadcrumbs={breadcrumbs}>
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
+  </Fragment>
   <div class="mt-10 space-y-24 md:mt-14 md:space-y-32">
     <!-- Hero -->
     <section class="mx-auto grid max-w-6xl items-center gap-10 px-8 lg:grid-cols-[1.1fr_0.9fr]">

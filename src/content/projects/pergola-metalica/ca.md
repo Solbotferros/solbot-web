@@ -1,6 +1,6 @@
 ---
-title: 'Pèrgola metàl·lica a mida per a pati exterior en habitatge de  Sant Fost de Campsentelles'
-description: 'Fabricació i instal·lació de pèrgola metàl·lica a mida per a pati exterior, amb estructura resistent i disseny funcional adaptat a un habitatge de  Sant Fost de Campsentelles.'
+title: 'Pèrgola metàl·lica a mida per a pati exterior en habitatge de Sant Fost de Campsentelles'
+description: 'Pèrgola metàl·lica a mida per al pati exterior d’un habitatge a Sant Fost de Campsentelles: estructura resistent i disseny funcional.'
 localizedSlug: 'pergola-metallica-a-mida-pati-habitatge-sant-fost'
 
 location:

@@ -29,8 +29,6 @@ seoTitle: 'Barandillas | Solbot Ferros'
 noindex: false
 ---
 
-# Barandillas metálicas a medida: normativa, seguridad y diseños en tendencia en Barcelona y el Maresme
-
 Cuando hablamos de **barandillas**, la seguridad es siempre lo primero. En nuestras casas viven y nos visitan las personas que más queremos y, por eso, una barandilla no debe ser únicamente un elemento estético: tiene que ofrecer protección, estabilidad y confianza durante muchos años.
 
 En **Solbot Ferros** creemos que una casa sin seguridad no puede ser un hogar. Por eso, cuando fabricamos e instalamos cada **barandilla metálica a medida en Barcelona y el Maresme**, estudiamos tanto el diseño como las características del espacio, el sistema de fijación, los materiales y el acabado final.

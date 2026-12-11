@@ -29,8 +29,6 @@ seoTitle: 'Tipus de reixes per a finestres i com triar la millor opció | Solbot
 noindex: false
 ---
 
-# Tipus de reixes per a finestres: materials, estils i com triar la més adequada
-
 Si estàs pensant a instal·lar reixes a casa, és normal que et sorgeixin dubtes. És millor una reixa fixa o practicable? Quin material ofereix més seguretat? Quin acabat resisteix millor el pas del temps?
 
 En aquesta guia t’expliquem de manera clara els principals tipus de reixes per a finestres, les seves diferències i quins aspectes hauries de tenir en compte abans d’encarregar una reixa a mida a Barcelona, el Maresme o el Vallès.

@@ -1,6 +1,6 @@
 ---
 title: 'Fabricación de soportes y bancadas metálicas para una instalación de gas industrial'
-description: 'Fabricación en taller de soportes y bancadas de acero para una instalación de gas: perfiles soldados, placas de anclaje, acabado pintado y entrega por fases a la empresa instaladora.'
+description: 'Fabricación en taller de soportes y bancadas de acero para una instalación de gas: perfiles soldados, placas de anclaje, acabado pintado y entrega por fases.'
 localizedSlug: 'soportes-bancadas-metalicas-instalacion-gas-industrial'
 
 location:

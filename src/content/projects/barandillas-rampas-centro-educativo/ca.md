@@ -1,6 +1,6 @@
 ---
 title: "Baranes metàl·liques per a les rampes d'accés de l'European International School of Barcelona"
-description: "Fabricació i instal·lació de baranes d'acer amb malla metàl·lica per a les rampes d'accés de l'European International School of Barcelona, a Sant Cugat del Vallès."
+description: 'Baranes metàl·liques a mida per a les rampes d’accés de l’European International School of Barcelona, a Sant Cugat del Vallès.'
 localizedSlug: 'baranes-metalliques-rampes-centre-educatiu-sant-cugat'
 
 location:

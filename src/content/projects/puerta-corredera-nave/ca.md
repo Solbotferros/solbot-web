@@ -1,6 +1,6 @@
 ---
 title: 'Porta corredissa metàl·lica a mida per a nau a Vilassar de Mar'
-description: "Fabricació i instal·lació d'una porta corredissa de grans dimensions, amb bastidor d'acer i revestiment de xapa grecada, per a la nau d'una empresa a Vilassar de Mar."
+description: 'Fabricació i instal·lació d’una porta corredissa de grans dimensions, amb bastidor d’acer i xapa grecada, per a una nau a Vilassar de Mar.'
 localizedSlug: 'porta-corredissa-metallica-a-mida-nau'
 
 location:

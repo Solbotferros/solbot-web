@@ -12,12 +12,27 @@ const lang = Astro.currentLocale as Language;
 const projects = await getCollection('projects', (entry) => getEntryLang(entry) === lang);
 
 projects.sort((a, b) => a.data.order - b.data.order);
+
+const meta = {
+  es: {
+    title: 'Proyectos de herrería y estructuras metálicas',
+    description:
+      'Trabajos realizados de carpintería metálica, estructuras, refuerzos, escaleras, barandillas y soluciones metálicas a medida para empresas y particulares.',
+  },
+  ca: {
+    title: 'Projectes de ferreria i estructures metàl·liques',
+    description:
+      'Treballs realitzats de fusteria metàl·lica, estructures, reforços, escales, baranes i solucions metàl·liques a mida per a empreses i particulars.',
+  },
+  en: {
+    title: 'Metalwork and steel structure projects',
+    description:
+      'Completed metalwork, structures, reinforcement, stairs, railings and custom metal solutions for companies and private clients.',
+  },
+}[lang];
 ---
 
-<Layout
-  title="Proyectos de herrería y estructuras metálicas"
-  description="Trabajos realizados de carpintería metálica, estructuras, escaleras, barandillas y soluciones metálicas a medida."
->
+<Layout title={meta.title} description={meta.description}>
   <ProjectsHero />
   <ProjectsGallery projects={projects} />
 </Layout>

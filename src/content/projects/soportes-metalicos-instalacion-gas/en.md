@@ -1,6 +1,6 @@
 ---
 title: 'Fabrication of steel supports and frames for an industrial gas installation'
-description: 'Workshop fabrication of steel supports and equipment frames for a gas installation: welded profiles, base plates, painted finish and phased delivery to the installation contractor.'
+description: 'Workshop fabrication of steel supports and bases for a gas installation: welded sections, base plates, painted finish and phased delivery.'
 localizedSlug: 'steel-supports-frames-industrial-gas-installation'
 
 location:

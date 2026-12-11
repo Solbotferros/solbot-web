@@ -1,6 +1,6 @@
 ---
 title: 'Fabricació de suports i bancades metàl·liques per a una instal·lació de gas industrial'
-description: "Fabricació al taller de suports i bancades d'acer per a una instal·lació de gas: perfils soldats, plaques d'ancoratge, acabat pintat i lliurament per fases a l'empresa instal·ladora."
+description: 'Fabricació al taller de suports i bancades d’acer per a una instal·lació de gas: perfils soldats, plaques d’ancoratge, acabat pintat i lliurament per fases.'
 localizedSlug: 'suports-bancades-metalliques-installacio-gas-industrial'
 
 location:

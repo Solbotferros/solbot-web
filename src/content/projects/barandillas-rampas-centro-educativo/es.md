@@ -1,6 +1,6 @@
 ---
 title: 'Barandillas metálicas para las rampas de acceso del European International School of Barcelona'
-description: 'Fabricación e instalación de barandillas de acero con malla metálica para las rampas de acceso del European International School of Barcelona, en Sant Cugat del Vallès.'
+description: 'Barandillas metálicas a medida para las rampas de acceso del European International School of Barcelona, en Sant Cugat del Vallès.'
 localizedSlug: 'barandillas-metalicas-rampas-centro-educativo-sant-cugat'
 
 location:

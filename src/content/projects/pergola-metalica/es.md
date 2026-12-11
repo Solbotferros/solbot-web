@@ -1,6 +1,6 @@
 ---
-title: 'Pérgola metálica a medida para patio exterior en vivienda Sant Fost de Campsentelles'
-description: 'Fabricación e instalación de pérgola metálica a medida para patio exterior, con estructura resistente y diseño funcional adaptado a una vivienda de Sant Fost de Campsentelles.'
+title: 'Pérgola metálica a medida para patio exterior en vivienda de Sant Fost de Campsentelles'
+description: 'Pérgola metálica a medida para el patio exterior de una vivienda en Sant Fost de Campsentelles: estructura resistente y diseño funcional.'
 localizedSlug: 'pergola-metalica-a-medida-patio-vivienda-sant-fost'
 
 location:

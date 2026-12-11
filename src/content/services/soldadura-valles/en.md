@@ -5,7 +5,7 @@ locationKey: valles
 
 title: 'Welding in the Vallès'
 internalTitle: 'Soldadura Vallès'
-description: 'Workshop and on-site welding in the Vallès for industry, construction companies and installers: structural welding, reinforcement, supports and repairs of metal structures.'
+description: 'Workshop and on-site welding in the Vallès for industry, builders and installers: structural welding, reinforcement, supports and repairs.'
 localizedSlug: 'welding-valles'
 
 featured: false

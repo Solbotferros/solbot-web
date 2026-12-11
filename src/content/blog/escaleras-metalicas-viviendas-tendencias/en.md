@@ -28,8 +28,6 @@ seoTitle: 'Metal staircase trends for homes | Solbot Ferros'
 noindex: false
 ---
 
-# Metal staircase trends for homes
-
 Metal staircases are no longer just a purely functional element. In recent years, they have become one of the features that adds the most character to a home’s interior, and more and more homeowners —both in renovations and new builds— choose them not only for their strength, but also for what they bring visually to the space.
 
 In this article, we explain which trends are shaping the design of custom metal staircases, which material combinations work best, and what you should consider if you are thinking about installing one in your home in Barcelona, the Maresme, or the Vallès.

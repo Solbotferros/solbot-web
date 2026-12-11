@@ -1,6 +1,6 @@
 ---
 title: 'Puerta corredera metálica a medida para nave en Vilassar de Mar'
-description: 'Fabricación e instalación de una puerta corredera de grandes dimensiones, con bastidor de acero y revestimiento de chapa grecada, para la nave de una empresa en Vilassar de Mar.'
+description: 'Fabricación e instalación de una puerta corredera de grandes dimensiones, con bastidor de acero y chapa grecada, para una nave en Vilassar de Mar.'
 localizedSlug: 'puerta-corredera-metalica-a-medida-nave'
 
 location:

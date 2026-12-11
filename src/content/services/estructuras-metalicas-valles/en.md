@@ -5,7 +5,7 @@ locationKey: valles
 
 title: 'Metal structures in the Vallès'
 internalTitle: 'Estructuras metálicas Vallès'
-description: 'Fabrication and installation of metal structures in the Vallès for industrial warehouses, construction companies, renovations and installations: reinforcement, beams, columns, bases and supports.'
+description: 'Metal structures in the Vallès for warehouses, builders and installations: reinforcement, beams, columns, bases and supports, with on-site installation.'
 localizedSlug: 'metal-structures-valles'
 
 featured: false

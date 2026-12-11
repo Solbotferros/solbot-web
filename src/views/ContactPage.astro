@@ -5,14 +5,35 @@ import ContactForm from '@components/contact/ContactForm.astro';
 import ContactHero from '@components/contact/ContactHero.astro';
 import ContactInfo from '@components/contact/ContactInfo.astro';
 
+import type { Language } from '@lib/i18n/types';
 import { ensureRouterReady } from '@lib/i18n/router';
 await ensureRouterReady();
+
+const lang = Astro.currentLocale as Language;
+
+const meta = {
+  es: {
+    title: 'Contacto y presupuestos',
+    description:
+      'Pide presupuesto para trabajos de carpintería metálica, estructuras metálicas y soldadura en Barcelona, Maresme y Vallès.',
+  },
+  ca: {
+    title: 'Contacte i pressupostos',
+    description:
+      'Demana pressupost per a treballs de fusteria metàl·lica, estructures metàl·liques i soldadura a Barcelona, el Maresme i el Vallès.',
+  },
+  en: {
+    title: 'Contact and quotes',
+    description:
+      'Request a quote for metalwork, metal structures and welding in Barcelona, the Maresme and the Vallès.',
+  },
+}[lang] ?? {
+  title: 'Contacto y presupuestos',
+  description: '',
+};
 ---
 
-<Layout
-  title="Contacto y presupuestos"
-  description="Pide presupuesto para trabajos de carpintería metálica, estructuras metálicas y soldadura en Barcelona, Maresme y Vallès."
->
+<Layout title={meta.title} description={meta.description}>
   <section class="md:space-y-6 lg:space-y-12">
     <div class="mx-auto max-w-6xl">
       <ContactHero />

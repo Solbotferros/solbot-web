@@ -8,7 +8,7 @@ order: 24
 draft: false
 title: 'Refuerzos estructurales metálicos: vigas, pilares y ampliaciones'
 internalTitle: 'Refuerzos estructurales metálicos'
-description: 'Refuerzos estructurales para constructoras, empresas de reformas, arquitectos y administradores de fincas: vigas y pilares metálicos, soldadura de pilares en la cimentación y ampliaciones en Barcelona, Maresme y Vallès.'
+description: 'Refuerzos estructurales metálicos para constructoras, reformas y fincas: vigas, pilares, soldadura en la cimentación y ampliaciones en Barcelona y el Vallès.'
 coverImage: './cover.webp'
 coverAlt: 'Vigas metálicas de refuerzo instaladas bajo un techo de vigas de madera en una vivienda de Cabrils'
 approach:

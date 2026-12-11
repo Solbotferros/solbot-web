@@ -1,6 +1,6 @@
 ---
-title: 'Custom metal pergola for an outdoor patio in a home in  Sant Fost de Campsentelles'
-description: 'Fabrication and installation of a custom metal pergola for an outdoor patio, with a resistant structure and functional design adapted to a home in Sant Fost de Campsentelles.'
+title: 'Custom metal pergola for an outdoor patio in a home in Sant Fost de Campsentelles'
+description: 'Custom metal pergola for the outdoor patio of a home in Sant Fost de Campsentelles: sturdy structure and functional design.'
 localizedSlug: 'custom-metal-pergola-outdoor-patio-home-sant-fost'
 
 location:

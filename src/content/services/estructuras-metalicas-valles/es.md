@@ -5,7 +5,7 @@ locationKey: valles
 
 title: 'Estructuras metálicas en el Vallès'
 internalTitle: 'Estructuras metálicas Vallès'
-description: 'Fabricación y montaje de estructuras metálicas en el Vallès para naves industriales, constructoras, reformas e instalaciones: refuerzos, vigas, pilares, bancadas y soportes.'
+description: 'Estructuras metálicas en el Vallès para naves, constructoras e instalaciones: refuerzos, vigas, pilares, bancadas y soportes. Taller propio y montaje.'
 localizedSlug: 'estructuras-metalicas-valles'
 
 featured: false

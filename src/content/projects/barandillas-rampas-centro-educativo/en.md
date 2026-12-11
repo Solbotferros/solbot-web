@@ -1,6 +1,6 @@
 ---
 title: 'Steel railings for the access ramps of the European International School of Barcelona'
-description: 'Fabrication and installation of steel railings with metal mesh infill for the access ramps of the European International School of Barcelona in Sant Cugat del Vallès.'
+description: 'Custom steel railings for the access ramps of the European International School of Barcelona, in Sant Cugat del Vallès.'
 localizedSlug: 'steel-railings-access-ramps-school-sant-cugat'
 
 location:

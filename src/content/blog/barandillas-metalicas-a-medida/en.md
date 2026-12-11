@@ -29,8 +29,6 @@ seoTitle: 'Metal railing trends for homes | Solbot Ferros'
 noindex: false
 ---
 
-# Custom metal railings: regulations, safety and trending designs in Barcelona and Maresme
-
 When we talk about **railings**, safety always comes first. The people we care about most live in and visit our homes and, for that reason, a railing should not simply be an aesthetic element: it must provide protection, stability and peace of mind for many years.
 
 At **Solbot Ferros**, we believe that a house without safety cannot truly be a home. That is why, when we manufacture and install each **custom metal railing in Barcelona and Maresme**, we consider both the design and the characteristics of the space, the fixing system, the materials and the final finish.

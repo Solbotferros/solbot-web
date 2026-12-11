@@ -5,7 +5,7 @@ locationKey: valles
 
 title: 'Soldadura al Vallès'
 internalTitle: 'Soldadura Vallès'
-description: 'Soldadura al taller i a l’obra al Vallès per a indústria, constructores i instal·ladores: soldadura estructural, reforços, suports i reparacions d’estructures metàl·liques.'
+description: 'Soldadura al taller i a l’obra al Vallès per a indústria, constructores i instal·ladores: soldadura estructural, reforços, suports i reparacions.'
 localizedSlug: 'soldadura-valles'
 
 featured: false

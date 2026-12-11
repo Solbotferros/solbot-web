@@ -4,6 +4,8 @@ export interface Props {
   title?: string;
   subtitle?: string;
   titleTag?: 'h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6';
+  // Tamaño visual de otro nivel (p. ej. un h1 que se ve como h2)
+  titleSize?: 'h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6';
   align?: 'left' | 'center' | 'right';
   class?: string;
   classTitle?: string;
@@ -18,6 +20,7 @@ const {
   subtitle,
   align,
   titleTag = 'h2',
+  titleSize,
   class: className = '',
   classTitle = '',
   classSubtitle = '',
@@ -43,7 +46,7 @@ const TitleTag = titleTag;
 
 <div id={id} class={`mb-8 ${align ? alignClasses[align] : ''} ${className}`}>
   <TitleTag
-    class={`${titleSizeClasses[titleTag]} font-bold leading-tight text-balance ${classTitle}`}
+    class={`${titleSizeClasses[titleSize ?? titleTag]} font-bold leading-tight text-balance ${classTitle}`}
   >
     {title || <slot name="title" />}
   </TitleTag>
