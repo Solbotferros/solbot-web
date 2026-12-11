@@ -78,7 +78,9 @@ const breadcrumbs = [{ label: t('nav.home'), href: trPath('/') }, { label: page.
         </ul>
 
         <div class="mt-8 flex flex-wrap gap-3">
-          <ButtonLink href={trPath('/contacto')}>{page.hero.primaryCta}</ButtonLink>
+          <ButtonLink href={`${trPath('/contacto')}?tipo=empresa`}
+            >{page.hero.primaryCta}</ButtonLink
+          >
           <ButtonLink href={trPath('/proyectos')} variant="secondary">
             {page.hero.secondaryCta}
           </ButtonLink>
@@ -239,6 +241,7 @@ const breadcrumbs = [{ label: t('nav.home'), href: trPath('/') }, { label: page.
     <div class="mx-auto max-w-6xl px-8 pb-8">
       <FaqAccordion title={page.faq.title} items={[...page.faq.items]} />
       <ContactCta
+        href={`${trPath('/contacto')}?tipo=empresa`}
         eyebrow={page.hero.eyebrow}
         title={page.cta.title}
         description={page.cta.description}

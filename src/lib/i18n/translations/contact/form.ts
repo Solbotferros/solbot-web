@@ -9,6 +9,38 @@ export const formTranslations = {
       requiredFieldsNote: 'Campos obligatorios',
 
       fields: {
+        clientType: {
+          label: '¿Eres particular o empresa?',
+          private: 'Particular',
+          business: 'Empresa',
+        },
+        companyType: {
+          label: 'Tipo de empresa',
+          placeholder: 'Selecciona una opción',
+          otherLabel: 'Indica el tipo de empresa',
+          otherPlaceholder: 'Ej. empresa de mantenimiento',
+          options: [
+            { value: 'Constructora / reformas', label: 'Constructora o empresa de reformas' },
+            { value: 'Industria / nave', label: 'Industria o nave industrial' },
+            {
+              value: 'Administrador de fincas / comunidad',
+              label: 'Administrador de fincas o comunidad',
+            },
+            { value: 'Instalador', label: 'Instalador (gas, clima, electricidad…)' },
+            { value: 'Arquitectura / ingeniería', label: 'Arquitectura o ingeniería' },
+            { value: 'Colegio / centro educativo', label: 'Colegio o centro educativo' },
+            {
+              value: 'Residencia / centro sociosanitario',
+              label: 'Residencia o centro sociosanitario',
+            },
+            { value: 'Hostelería / comercio', label: 'Hostelería o comercio' },
+            { value: 'Otro', label: 'Otro' },
+          ],
+        },
+        company: {
+          label: 'Nombre de la empresa',
+          placeholder: 'Ej. Construcciones García, S.L.',
+        },
         name: {
           label: 'Nombre',
         },
@@ -141,6 +173,38 @@ export const formTranslations = {
       requiredFieldsNote: 'Camps obligatoris',
 
       fields: {
+        clientType: {
+          label: 'Ets particular o empresa?',
+          private: 'Particular',
+          business: 'Empresa',
+        },
+        companyType: {
+          label: "Tipus d'empresa",
+          placeholder: 'Selecciona una opció',
+          otherLabel: "Indica el tipus d'empresa",
+          otherPlaceholder: 'Ex. empresa de manteniment',
+          options: [
+            { value: 'Constructora / reformas', label: 'Constructora o empresa de reformes' },
+            { value: 'Industria / nave', label: 'Indústria o nau industrial' },
+            {
+              value: 'Administrador de fincas / comunidad',
+              label: 'Administrador de finques o comunitat',
+            },
+            { value: 'Instalador', label: 'Instal·lador (gas, clima, electricitat…)' },
+            { value: 'Arquitectura / ingeniería', label: 'Arquitectura o enginyeria' },
+            { value: 'Colegio / centro educativo', label: 'Escola o centre educatiu' },
+            {
+              value: 'Residencia / centro sociosanitario',
+              label: 'Residència o centre sociosanitari',
+            },
+            { value: 'Hostelería / comercio', label: 'Hostaleria o comerç' },
+            { value: 'Otro', label: 'Altres' },
+          ],
+        },
+        company: {
+          label: "Nom de l'empresa",
+          placeholder: 'Ex. Construccions Garcia, S.L.',
+        },
         name: {
           label: 'Nom',
         },
@@ -273,6 +337,41 @@ export const formTranslations = {
       requiredFieldsNote: 'Required fields',
 
       fields: {
+        clientType: {
+          label: 'Are you a private customer or a business?',
+          private: 'Private customer',
+          business: 'Business',
+        },
+        companyType: {
+          label: 'Type of business',
+          placeholder: 'Select an option',
+          otherLabel: 'Tell us your type of business',
+          otherPlaceholder: 'e.g. maintenance company',
+          options: [
+            {
+              value: 'Constructora / reformas',
+              label: 'Building contractor or renovation company',
+            },
+            { value: 'Industria / nave', label: 'Industry or warehouse' },
+            {
+              value: 'Administrador de fincas / comunidad',
+              label: "Property manager or owners' association",
+            },
+            { value: 'Instalador', label: 'Installer (gas, HVAC, electrical…)' },
+            { value: 'Arquitectura / ingeniería', label: 'Architecture or engineering' },
+            { value: 'Colegio / centro educativo', label: 'School or educational centre' },
+            {
+              value: 'Residencia / centro sociosanitario',
+              label: 'Care home or healthcare centre',
+            },
+            { value: 'Hostelería / comercio', label: 'Hospitality or retail' },
+            { value: 'Otro', label: 'Other' },
+          ],
+        },
+        company: {
+          label: 'Company name',
+          placeholder: 'e.g. Garcia Construction Ltd.',
+        },
         name: {
           label: 'Name',
         },

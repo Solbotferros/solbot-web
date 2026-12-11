@@ -54,6 +54,8 @@ const getContentType = (file: File) => {
 
 const MAX_FIELD_LENGTHS = {
   name: 100,
+  company: 150,
+  companyType: 100,
   location: 150,
   phone: 40,
   email: 150,
@@ -116,6 +118,29 @@ export const POST: APIRoute = async ({ request }) => {
 
   const message = formData.get('message')?.toString().trim() ?? '';
 
+  const clientType = formData.get('client_type')?.toString() ?? '';
+
+  if (clientType !== 'Particular' && clientType !== 'Empresa') {
+    return Response.json({ error: 'Missing client type' }, { status: 400 });
+  }
+
+  const isBusiness = clientType === 'Empresa';
+  const company = isBusiness ? (formData.get('company')?.toString().trim() ?? '') : '';
+
+  if (isBusiness && !company) {
+    return Response.json({ error: 'Missing company' }, { status: 400 });
+  }
+
+  const selectedCompanyType = isBusiness
+    ? (formData.get('company_type')?.toString().trim() ?? '')
+    : '';
+  const customCompanyType = formData.get('company_type_other')?.toString().trim() ?? '';
+  const companyType = selectedCompanyType === 'Otro' ? customCompanyType : selectedCompanyType;
+
+  if (isBusiness && !companyType) {
+    return Response.json({ error: 'Missing company type' }, { status: 400 });
+  }
+
   if (!name || !location || !phone || !message) {
     return Response.json({ error: 'Missing required fields' }, { status: 400 });
   }
@@ -140,6 +165,8 @@ export const POST: APIRoute = async ({ request }) => {
 
   if (
     name.length > MAX_FIELD_LENGTHS.name ||
+    company.length > MAX_FIELD_LENGTHS.company ||
+    companyType.length > MAX_FIELD_LENGTHS.companyType ||
     location.length > MAX_FIELD_LENGTHS.location ||
     phone.length > MAX_FIELD_LENGTHS.phone ||
     email.length > MAX_FIELD_LENGTHS.email ||
@@ -190,6 +217,7 @@ Nueva solicitud de presupuesto desde la web
 Fecha:
 ${submittedAt}
 
+Tipo de cliente: ${clientType}${isBusiness ? `\nEmpresa: ${company}\nTipo de empresa: ${companyType}` : ''}
 Nombre: ${name}
 Ubicación: ${location}
 Teléfono: ${phone}
@@ -231,7 +259,9 @@ ${accessConditions.length ? accessConditions.map((x) => `- ${x}`).join('\n') : '
   const { error } = await resend.emails.send({
     from: contactFromEmail,
     to: [contactToEmail],
-    subject: `[Web] ${service} - ${name}`,
+    subject: isBusiness
+      ? `[Web Empresa] ${companyType} · ${company} - ${service} (${name})`
+      : `[Web Particular] ${service} - ${name}`,
     text: emailMessage,
     replyTo: email || undefined,
     attachments,
