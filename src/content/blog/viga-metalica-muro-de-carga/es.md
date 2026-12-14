@@ -1,7 +1,7 @@
 ---
 title: 'Viga metálica para quitar un muro de carga'
 localizedSlug: 'viga-metalica-quitar-muro-de-carga'
-description: 'Cómo se coloca una viga metálica para abrir un muro de carga: perfiles, apoyos, puesta en carga y coordinación en obra. Para reformistas y constructoras.'
+description: 'Quitar un muro de carga y poner una viga metálica: qué viga se pone, apoyos, permisos y de qué depende el precio. Guía para reformistas y constructoras.'
 
 pubDate: '2026-12-14'
 updatedDate: '2026-12-14'
@@ -27,7 +27,7 @@ cta:
   title: '¿Necesitáis subcontratar el suministro y montaje de una viga metálica?'
   description: 'Enviadnos el plano o el detalle estructural, las mediciones disponibles, la ubicación de la obra y las condiciones de acceso. Revisamos el alcance y la logística para preparar el presupuesto, y nos coordinamos directamente con el responsable del proyecto, sin intermediarios.'
 
-seoTitle: 'Viga metálica para quitar un muro de carga | Solbot Ferros'
+seoTitle: 'Quitar un muro de carga y poner viga metálica | Solbot Ferros'
 noindex: false
 ---
 

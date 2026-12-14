@@ -1,7 +1,7 @@
 ---
 title: 'Steel beam to remove a load-bearing wall'
 localizedSlug: 'steel-beam-remove-load-bearing-wall'
-description: 'How a steel beam is installed to open a load-bearing wall: sections, bearings, load transfer and site coordination. For renovation companies and contractors.'
+description: 'Removing a load-bearing wall and fitting a steel beam: which beam to use, supports, permits and what drives the price. A guide for renovators and contractors.'
 
 pubDate: '2026-12-14'
 updatedDate: '2026-12-14'
@@ -27,7 +27,7 @@ cta:
   title: 'Need to subcontract the supply and installation of a steel beam?'
   description: 'Send us the drawing or structural detail, the available measurements, the site location and the access conditions. We review the scope and logistics to prepare the quote, and we coordinate directly with the project manager, with no middlemen.'
 
-seoTitle: 'Steel beam to remove a load-bearing wall | Solbot Ferros'
+seoTitle: 'Remove a load-bearing wall with a steel beam | Solbot Ferros'
 noindex: false
 ---
 
