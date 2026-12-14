@@ -24,7 +24,7 @@ cta:
   title: 'Demana pressupost per a la teva escala metàl·lica a mida'
   description: 'Explica’ns la teva idea i t’assessorem amb la millor solució per al teu habitatge, sense compromís.'
 
-seoTitle: 'Tendències en escales metàl·liques | Solbot Ferros'
+seoTitle: "Disseny d'escales de ferro: tendències | Solbot Ferros"
 noindex: false
 ---
 

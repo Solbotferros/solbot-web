@@ -24,7 +24,7 @@ cta:
   title: 'Pide presupuesto para tu escalera metálica a medida'
   description: 'Cuéntanos tu idea y te asesoramos con la mejor solución para tu vivienda, sin compromiso.'
 
-seoTitle: 'Tendencias en escaleras metálicas | Solbot Ferros'
+seoTitle: 'Escaleras metálicas de interior: tendencias | Solbot Ferros'
 noindex: false
 ---
 

@@ -25,7 +25,7 @@ cta:
   title: 'Sol·licita pressupost per a la teva barana metàl·lica a mida'
   description: 'Explica’ns la teva idea i t’assessorarem sobre la millor solució per a casa teva, sense compromís.'
 
-seoTitle: 'Baranes metàl·liques a mida a Barcelona | Solbot Ferros'
+seoTitle: 'Baranes metàl·liques: alçada, CTE i dissenys | Solbot Ferros'
 noindex: false
 ---
 

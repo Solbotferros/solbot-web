@@ -25,7 +25,7 @@ cta:
   title: 'Solicita presupuesto para tu barandilla metálica a medida'
   description: 'Cuéntanos tu idea y te asesoraremos sobre la mejor solución para tu vivienda, sin compromiso.'
 
-seoTitle: 'Barandillas metálicas a medida en Barcelona | Solbot Ferros'
+seoTitle: 'Barandillas metálicas: altura, CTE y diseños | Solbot Ferros'
 noindex: false
 ---
 
