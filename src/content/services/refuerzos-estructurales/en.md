@@ -49,12 +49,12 @@ faqs:
   - question: 'Do you weld on site?'
     answer: 'Yes. We fabricate as much as possible in the workshop and weld on site whatever has to be joined to the existing structure or the foundations.'
   - question: 'Do you work for construction and renovation companies?'
-    answer: 'Yes. Our site safety and contractor coordination documentation is up to date, we have public liability insurance and you deal directly with the workshop manager.'
+    answer: 'Yes. Our site safety and contractor coordination documentation is up to date, we have public liability insurance and you deal directly with the person in charge of each project.'
   - question: 'Do you work in houses?'
     answer: 'Yes. Usually through the renovation company, architect or property manager in charge of the work, although we also work directly for private clients.'
   - question: 'Which areas do you cover?'
     answer: 'Barcelona, the Maresme and the Vallès. For large projects we consider travelling further.'
-seoTitle: 'Structural steel reinforcement and beams in Barcelona | Solbot Ferros'
+seoTitle: 'Structural steel reinforcement in Barcelona | Solbot Ferros'
 noindex: false
 ---
 

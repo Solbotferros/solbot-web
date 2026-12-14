@@ -70,7 +70,7 @@ faqs:
   - question: 'Podeu reparar una reixa o barana deteriorada?'
     answer: 'Sí. Revisem l’estat de l’element i valorem si convé reparar, reforçar, substituir una part o fabricar una peça nova.'
 
-seoTitle: 'Fusteria metàl·lica al Maresme | Exterior i a mida'
+seoTitle: 'Fusteria metàl·lica a mida al Maresme | Solbot Ferros'
 noindex: false
 ---
 

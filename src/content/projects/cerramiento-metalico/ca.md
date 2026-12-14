@@ -27,6 +27,7 @@ gallery: []
 homePreview: false
 featured: false
 order: 8
+seoTitle: 'Tancament metàl·lic a mida a Granollers | Solbot Ferros'
 ---
 
 En aquest projecte vam realitzar la fabricació i instal·lació d’un tancament metàl·lic a mida per a un espai destinat a animals a Granollers.

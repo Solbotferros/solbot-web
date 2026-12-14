@@ -25,6 +25,7 @@ gallery:
 homePreview: false
 featured: true
 order: 2
+seoTitle: 'Sliding warehouse door in Vilassar de Mar | Solbot Ferros'
 ---
 
 For a company in Vilassar de Mar that needed to close off the entrance to its warehouse, we fabricated and installed a large custom steel sliding door.

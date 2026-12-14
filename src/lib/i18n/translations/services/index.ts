@@ -10,7 +10,7 @@ export const servicesTranslations = {
       relatedProjects: 'Trabajos de este tipo realizados',
       allProjects: 'Ver todos los proyectos',
       meta: {
-        title: 'Servicios de carpintería metálica y soldadura en Barcelona',
+        title: 'Carpintería metálica y soldadura en Barcelona',
         description:
           'Servicios de carpintería metálica, soldadura, estructuras metálicas y trabajos en hierro a medida en Barcelona, Maresme y Vallès.',
       },
@@ -46,7 +46,7 @@ export const servicesTranslations = {
       relatedProjects: "Projectes d'aquest tipus realitzats",
       allProjects: 'Veure tots els projectes',
       meta: {
-        title: 'Serveis de serralleria metàl·lica i soldadura a Barcelona',
+        title: 'Serralleria metàl·lica i soldadura a Barcelona',
         description:
           'Serveis de serralleria metàl·lica, soldadura, estructures metàl·liques i treballs en ferro a mida a Barcelona, Maresme i Vallès.',
       },

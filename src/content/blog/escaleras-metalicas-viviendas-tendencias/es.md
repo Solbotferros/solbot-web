@@ -1,7 +1,7 @@
 ---
 title: 'Tendencias en escaleras metálicas para viviendas'
 localizedSlug: 'escaleras-metalicas-viviendas-tendencias'
-description: 'Descubre qué diseños, acabados y combinaciones de materiales están marcando tendencia en escaleras metálicas a medida.'
+description: 'Diseños, acabados y materiales que marcan tendencia en escaleras metálicas de interior a medida, y qué tener claro antes de encargar la tuya.'
 
 pubDate: '2026-04-21'
 updatedDate: '2026-04-22'
@@ -24,13 +24,18 @@ cta:
   title: 'Pide presupuesto para tu escalera metálica a medida'
   description: 'Cuéntanos tu idea y te asesoramos con la mejor solución para tu vivienda, sin compromiso.'
 
-seoTitle: 'Tendencias en escaleras metálicas para viviendas | Solbot Ferros'
+seoTitle: 'Escaleras metálicas de interior: tendencias | Solbot Ferros'
 noindex: false
 ---
 
 Las escaleras metálicas han dejado de ser un elemento puramente funcional. En los últimos años se han convertido en una de las piezas que más carácter aportan al interior de una vivienda, y cada vez más propietarios —tanto en reformas como en obra nueva— las eligen no solo por su resistencia, sino por lo que aportan visualmente al espacio.
 
 En este artículo te contamos qué tendencias están marcando el diseño de escaleras metálicas a medida, qué combinaciones de materiales funcionan mejor y qué deberías tener en cuenta si estás pensando en instalar una en tu vivienda en Barcelona, el Maresme o el Vallès.
+
+<div class="not-prose border-border bg-surface-accent my-8 flex flex-col gap-4 rounded-2xl border p-5 sm:flex-row sm:items-center sm:justify-between">
+  <p class="text-text m-0 leading-7 font-medium">¿Pensando en una escalera metálica a medida? La fabricamos e instalamos en Barcelona, el Maresme y el Vallès.</p>
+  <a href="/es/contacto" class="bg-primary hover:bg-primary-hover text-on-primary inline-flex h-11 shrink-0 items-center justify-center rounded-full px-5 text-sm font-semibold no-underline hover:no-underline" data-umami-event="blog-escaleras-presupuesto">Pide presupuesto</a>
+</div>
 
 ---
 

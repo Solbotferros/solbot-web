@@ -1,7 +1,7 @@
 ---
 title: 'Com protegir estructures metàl·liques en zones costaneres com el Maresme'
 localizedSlug: 'protegir-estructures-metalliques-zones-costaneres-maresme'
-description: 'Descobreix com evitar la corrosió en reixes, baranes, pèrgoles i altres estructures metàl·liques exposades al salnitre i a l’ambient marí.'
+description: 'Com evitar l’òxid i la corrosió en reixes, baranes, pèrgoles i altres estructures metàl·liques exposades al salnitre i a l’ambient marí.'
 
 pubDate: '2026-05-12'
 updatedDate: '2026-05-12'
@@ -25,13 +25,18 @@ cta:
   title: 'Protegeix les teves estructures metàl·liques del salnitre'
   description: 'T’assessorem sobre galvanitzat, lacat i tractaments anticorrosió perquè les teves estructures durin molts anys.'
 
-seoTitle: 'Com protegir estructures metàl·liques en zones costaneres | Solbot Ferros'
+seoTitle: 'Estructures metàl·liques vora el mar: òxid i corrosió | Solbot Ferros'
 noindex: false
 ---
 
 Viure a prop del mar té molts avantatges, però també implica reptes importants per a qualsevol element metàl·lic situat a l’exterior. Si vius al Maresme o al litoral de Barcelona, segurament has vist com el pas del temps afecta baranes, reixes, pèrgoles, portes i altres estructures metàl·liques.
 
 El principal responsable és el salnitre. En aquest article t’expliquem què és, per què accelera la corrosió i quines solucions existeixen perquè les teves estructures metàl·liques durin molts més anys.
+
+<div class="not-prose border-border bg-surface-accent my-8 flex flex-col gap-4 rounded-2xl border p-5 sm:flex-row sm:items-center sm:justify-between">
+  <p class="text-text m-0 leading-7 font-medium">Estructura metàl·lica rovellada a prop del mar? La reparem o en fabriquem una de nova al Maresme, Barcelona i el Vallès.</p>
+  <a href="/ca/contacte" class="bg-primary hover:bg-primary-hover text-on-primary inline-flex h-11 shrink-0 items-center justify-center rounded-full px-5 text-sm font-semibold no-underline hover:no-underline" data-umami-event="blog-costa-presupuesto">Demana pressupost</a>
+</div>
 
 ---
 
@@ -119,6 +124,6 @@ Amb un bon disseny, tractaments anticorrosió adequats i un manteniment bàsic, 
 
 ## Protecció d’estructures metàl·liques al Maresme, Barcelona i el Vallès
 
-A Solbot Ferros, amb taller a Vilassar de Mar, fabriquem i mantenim estructures metàl·liques dissenyades específicament per resistir l’ambient costaner.
+A Solbot Ferros, amb taller a Vilassar de Mar, fabriquem i mantenim [estructures metàl·liques al Maresme](/ca/serveis/estructures-metalliques-maresme/) dissenyades específicament per resistir l’ambient costaner.
 
 Si tens una estructura metàl·lica exposada al salnitre o estàs pensant a instal·lar-ne una de nova, t’ajudem a trobar la solució més adequada.

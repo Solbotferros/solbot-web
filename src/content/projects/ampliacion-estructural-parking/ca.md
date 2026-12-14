@@ -27,6 +27,7 @@ gallery: []
 homePreview: false
 featured: false
 order: 9
+seoTitle: 'Ampliació de rampa de pàrquing a Badalona | Solbot Ferros'
 ---
 
 En aquest projecte vam realitzar la instal·lació d’una estructura metàl·lica per a l’ampliació d’una rampa de pàrquing a Badalona.

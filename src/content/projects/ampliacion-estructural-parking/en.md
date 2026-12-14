@@ -27,6 +27,7 @@ gallery: []
 homePreview: false
 featured: false
 order: 9
+seoTitle: 'Parking ramp steel extension in Badalona | Solbot Ferros'
 ---
 
 In this project, we carried out the installation of a metal structure for the extension of a parking ramp in Badalona.

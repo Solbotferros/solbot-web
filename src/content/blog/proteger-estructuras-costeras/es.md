@@ -1,7 +1,7 @@
 ---
 title: 'Cómo proteger estructuras metálicas en zonas costeras como el Maresme'
 localizedSlug: 'proteger-estructuras-metalicas-zonas-costeras-maresme'
-description: 'Descubre cómo evitar la corrosión en rejas, barandillas, pérgolas y otras estructuras metálicas expuestas al salitre y al ambiente marino.'
+description: 'Cómo evitar el óxido y la corrosión en rejas, barandillas, pérgolas y otras estructuras metálicas expuestas al salitre y al ambiente marino.'
 
 pubDate: '2026-05-12'
 updatedDate: '2026-05-12'
@@ -25,13 +25,18 @@ cta:
   title: 'Protege tus estructuras metálicas del salitre'
   description: 'Te asesoramos sobre galvanizado, lacado y tratamientos anticorrosión para que tus estructuras duren muchos años.'
 
-seoTitle: 'Cómo proteger estructuras metálicas en zonas costeras | Solbot Ferros'
+seoTitle: 'Estructuras metálicas junto al mar: óxido y corrosión | Solbot Ferros'
 noindex: false
 ---
 
 Vivir cerca del mar tiene muchas ventajas, pero también implica retos importantes para cualquier elemento metálico situado en el exterior. Si resides en el Maresme o en el litoral de Barcelona, seguramente habrás visto cómo el paso del tiempo afecta a barandillas, rejas, pérgolas, puertas y otras estructuras metálicas.
 
 El principal responsable es el salitre. En este artículo te explicamos qué es, por qué acelera la corrosión y qué soluciones existen para que tus estructuras metálicas duren muchos más años.
+
+<div class="not-prose border-border bg-surface-accent my-8 flex flex-col gap-4 rounded-2xl border p-5 sm:flex-row sm:items-center sm:justify-between">
+  <p class="text-text m-0 leading-7 font-medium">¿Estructura metálica oxidada cerca del mar? La reparamos o fabricamos una nueva en el Maresme, Barcelona y el Vallès.</p>
+  <a href="/es/contacto" class="bg-primary hover:bg-primary-hover text-on-primary inline-flex h-11 shrink-0 items-center justify-center rounded-full px-5 text-sm font-semibold no-underline hover:no-underline" data-umami-event="blog-costa-presupuesto">Pide presupuesto</a>
+</div>
 
 ---
 
@@ -160,6 +165,6 @@ Trabajamos con:
 - Lacados al horno
 - Reparación y restauración de estructuras oxidadas
 
-Ofrecemos nuestros servicios en el Maresme, Barcelona y Vallès, asesorando a particulares, comunidades, arquitectos y empresas para garantizar estructuras resistentes y duraderas.
+Ofrecemos nuestros servicios de [estructuras metálicas en el Maresme](/es/servicios/estructuras-metalicas-maresme/), Barcelona y Vallès, asesorando a particulares, comunidades, arquitectos y empresas para garantizar estructuras resistentes y duraderas.
 
 Si tienes una estructura metálica expuesta al salitre o estás pensando en instalar una nueva, podemos ayudarte a elegir la solución más adecuada para tu caso.

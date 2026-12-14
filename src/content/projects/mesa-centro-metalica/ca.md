@@ -21,6 +21,7 @@ gallery: []
 homePreview: false
 featured: true
 order: 4
+seoTitle: 'Taula de centre metàl·lica a mida al Masnou | Solbot Ferros'
 ---
 
 En aquest projecte vam realitzar la fabricació d’una taula de centre metàl·lica a mida per a un habitatge al Masnou.

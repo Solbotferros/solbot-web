@@ -27,6 +27,7 @@ gallery: []
 homePreview: false
 featured: false
 order: 8
+seoTitle: 'Custom metal enclosure in Granollers | Solbot Ferros'
 ---
 
 In this project, we carried out the fabrication and installation of a custom metal enclosure for an animal area in Granollers.

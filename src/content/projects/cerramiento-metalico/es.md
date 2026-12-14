@@ -27,6 +27,7 @@ gallery: []
 homePreview: false
 featured: false
 order: 8
+seoTitle: 'Cerramiento metálico a medida en Granollers | Solbot Ferros'
 ---
 
 En este proyecto realizamos la fabricación e instalación de un cerramiento metálico a medida para un espacio destinado a animales en Granollers.

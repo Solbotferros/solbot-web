@@ -11,7 +11,7 @@ draft: false
 title: 'Welding Services'
 internalTitle: 'Soldadura'
 
-description: Structural welding, metal repairs and replacement of rusted elements.
+description: 'Structural, on-site and workshop welding in Barcelona: metal repairs, reinforcements and replacement of rusted elements for businesses and homeowners.'
 
 coverImage: './cover.webp'
 coverAlt: 'Worker performing welding tasks in a metal workshop'

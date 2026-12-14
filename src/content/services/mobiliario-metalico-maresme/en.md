@@ -5,7 +5,7 @@ locationKey: maresme
 
 title: 'Metal furniture in the Maresme'
 internalTitle: 'Mobiliario metálico Maresme'
-description: 'Custom metal furniture fabrication in the Maresme for homes, gardens, terraces, businesses, hospitality and outdoor spaces.'
+description: 'Custom metal furniture in the Maresme for businesses, terraces, gardens and homes. We work with designers and interior designers, from idea to finished piece.'
 localizedSlug: 'metal-furniture-maresme'
 
 featured: false
@@ -34,7 +34,7 @@ localContext:
     - label: 'Spaces'
       value: 'Homes, gardens, terraces, restaurants, businesses and outdoor areas.'
     - label: 'Pieces'
-      value: 'Tables, benches, shelves, supports, bars, structures and custom furniture.'
+      value: 'Tables, benches, shelves, supports, stools, structures and custom furniture.'
 
 commonJobs:
   - title: 'Metal tables and benches'
@@ -42,7 +42,7 @@ commonJobs:
   - title: 'Shelving and storage solutions'
     description: 'We create functional metal pieces to organise indoor spaces, garages, workshops, premises or auxiliary areas.'
   - title: 'Furniture for terraces and hospitality'
-    description: 'We design bars, supports, tables and metal structures for restaurants, cafés and outdoor spaces.'
+    description: 'We design tables, stools, supports and metal structures for restaurants, cafés and outdoor spaces.'
   - title: 'Special custom pieces'
     description: 'We fabricate personalised elements when the space requires a specific, durable solution.'
 
@@ -70,8 +70,10 @@ faqs:
     answer: 'Yes. We fabricate custom metal furniture according to dimensions, use, finish and installation conditions.'
   - question: 'Do you work for restaurants or businesses?'
     answer: 'Yes. We build metal furniture for hospitality, shops, offices, workshops and other professional spaces.'
+  - question: 'Do you work with interior designers and designers?'
+    answer: 'Yes. We build from your drawings or develop the piece with you, taking care of proportions, joints and finish.'
 
-seoTitle: 'Metal furniture in the Maresme | Indoor and outdoor'
+seoTitle: 'Custom metal furniture in the Maresme | Solbot Ferros'
 noindex: false
 ---
 
@@ -79,7 +81,7 @@ noindex: false
 
 At Solbot Ferros, we fabricate metal furniture in the Maresme for homes, gardens, terraces, restaurants, businesses and personalised projects. We create custom iron and steel pieces designed to withstand daily use and adapt to the style of each space.
 
-Metal furniture is especially useful when looking for a strong, stable and durable piece: tables, benches, shelves, bars, supports, decorative structures or special furniture.
+Metal furniture is especially useful when looking for a strong, stable and durable piece: tables, benches, shelves, stools, supports, decorative structures or special furniture.
 
 ## Metal furniture for terraces, gardens and outdoor spaces
 
@@ -89,12 +91,20 @@ We fabricate metal furniture for terraces, gardens, patios, porches, pool areas,
 
 ## Solutions for homes, businesses and hospitality
 
-We also work on indoor furniture: tables, shelves, benches, supports, bars, auxiliary structures and personalised metal pieces. Each element is planned according to its use, the available measurements and the desired finish.
+We also work on indoor furniture: tables, shelves, benches, supports, stools, auxiliary structures and personalised metal pieces. Each element is planned according to its use, the available measurements and the desired finish.
 
 In restaurants, shops and businesses, furniture must be functional, strong and consistent with the image of the space.
 
+## Metal furniture for businesses
+
+We make metal furniture for hospitality, shops, offices and professional spaces: tables, stools, counters, display units, shelving and dividers. We also produce pieces in series for chains and franchises, with the same finish in every location.
+
+## We work with designers and interior designers
+
+We design it with you or with your interior designer. We work with interior designers, designers, architects and design studios: we build from your drawings or develop the piece together, so the furniture stays true to the design and stands up to daily use.
+
 ## Direct fabrication and durable finishes
 
-We manage the process from the idea and measurements to final fabrication. We can advise on paint, protective treatments and combinations with other materials.
+We manage the process from the idea and measurements to final fabrication. We can advise on finishes, protective treatments and combinations with other materials.
 
 If you need custom metal furniture in the Maresme, we can help you design a functional, durable and well-integrated piece.

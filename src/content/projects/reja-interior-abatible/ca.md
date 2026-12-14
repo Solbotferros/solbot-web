@@ -21,6 +21,7 @@ gallery: []
 homePreview: false
 featured: false
 order: 10
+seoTitle: 'Reixa abatible a mida a Vilassar de Mar | Solbot Ferros'
 ---
 
 En aquest projecte vam realitzar la instal·lació d’una reixa metàl·lica abatible a mida per a una finestra situada a l’interior d’un habitatge a Vilassar de Mar.

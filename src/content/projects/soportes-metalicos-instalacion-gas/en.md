@@ -29,6 +29,7 @@ gallery:
 homePreview: true
 featured: true
 order: 0
+seoTitle: 'Steel supports for a gas installation | Solbot Ferros'
 ---
 
 For this project we fabricated a set of steel supports and equipment frames for an industrial gas installation in our workshop in Vilassar de Mar. We worked as a subcontractor to the installation company, which was responsible for installing the system.

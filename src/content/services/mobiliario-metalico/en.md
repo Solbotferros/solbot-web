@@ -43,7 +43,7 @@ cta:
   title: 'Need custom metal furniture?'
   description: Tell us what kind of piece you need and we will help you define dimensions, materials and finishes.
 
-seoTitle: 'Custom Metal Furniture in Barcelona | Solbot Ferros'
+seoTitle: 'Custom metal furniture and design pieces | Solbot Ferros'
 
 noindex: false
 ---
@@ -60,11 +60,15 @@ Metal furniture allows the creation of durable pieces with clean lines and a hig
 
 Each piece is designed according to the available space, intended use, structural requirements and desired finish.
 
-## Furniture for hospitality and commercial spaces
+## Metal furniture for businesses, hospitality and retail
 
-We also work with bars, restaurants, terraces, retail spaces and professional environments. We fabricate counters, tables, stools, shelving, partitions and custom metal signage.
+We also work with bars, restaurants, terraces, retail spaces and professional environments. We fabricate counters, tables, stools, shelving, partitions and custom metal signage. We also make tables, stools, counters and display units, and pieces in series for chains and franchises with the same finish in every location.
 
 These elements must combine durability, ease of maintenance and visual consistency with the identity of the business.
+
+## We work with designers and interior designers
+
+We design it with you or with your interior designer. We work with interior designers, designers, architects and design studios: we build from your drawings or develop the piece together, so the furniture stays true to the design and stands up to daily use.
 
 ## Service in Barcelona, Maresme and Vallès
 

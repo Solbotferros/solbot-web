@@ -1,7 +1,7 @@
 ---
 title: 'Biga metàl·lica per treure un mur de càrrega'
 localizedSlug: 'biga-metallica-treure-mur-de-carrega'
-description: 'Com es col·loca una biga metàl·lica per obrir un mur de càrrega: perfils, recolzaments, posada en càrrega i coordinació a l’obra. Per a reformistes i constructores.'
+description: 'Treure un mur de càrrega i posar una biga metàl·lica: quina biga es posa, recolzaments, permisos i de què depèn el preu. Guia per a reformistes i constructores.'
 
 pubDate: '2026-12-14'
 updatedDate: '2026-12-14'
@@ -27,7 +27,7 @@ cta:
   title: 'Necessiteu subcontractar el subministrament i muntatge d’una biga metàl·lica?'
   description: 'Envieu-nos el plànol o el detall estructural, els amidaments disponibles, la ubicació de l’obra i les condicions d’accés. Revisem l’abast i la logística per preparar el pressupost, i ens coordinem directament amb el responsable del projecte, sense intermediaris.'
 
-seoTitle: 'Biga metàl·lica per treure un mur de càrrega | Solbot Ferros'
+seoTitle: 'Treure un mur de càrrega i posar biga metàl·lica | Solbot Ferros'
 noindex: false
 ---
 
@@ -55,6 +55,11 @@ En molts edificis l’obertura és possible, però depèn de l’estructura exis
 9. [De què depèn el preu](#de-què-depèn-el-preu-de-posar-una-biga-metàllica-en-un-mur-de-càrrega)
 10. [Preguntes freqüents](#preguntes-freqüents)
 11. [Col·locació de bigues a Barcelona, el Maresme i el Vallès](#collocació-de-bigues-metàlliques-a-barcelona-el-maresme-i-el-vallès)
+
+<div class="not-prose border-border bg-surface-accent my-8 flex flex-col gap-4 rounded-2xl border p-5 sm:flex-row sm:items-center sm:justify-between">
+  <p class="text-text m-0 leading-7 font-medium">Sou empresa de reformes o constructora? Subministrem i instal·lem bigues metàl·liques a Barcelona, el Maresme i el Vallès.</p>
+  <a href="/ca/contacte?tipo=empresa" class="bg-primary hover:bg-primary-hover text-on-primary inline-flex h-11 shrink-0 items-center justify-center rounded-full px-5 text-sm font-semibold no-underline hover:no-underline" data-umami-event="blog-viga-presupuesto">Demaneu pressupost</a>
+</div>
 
 ## Primer: segur que és un mur de càrrega?
 

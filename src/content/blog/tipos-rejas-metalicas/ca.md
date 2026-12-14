@@ -1,7 +1,7 @@
 ---
 title: 'Tipus de reixes per a finestres: materials, estils i com triar la més adequada'
 localizedSlug: 'tipus-reixes-finestres-materials-estils'
-description: 'Descobreix els principals tipus de reixes per a finestres, els seus materials i acabats, i què has de tenir en compte per triar l’opció més segura i duradora.'
+description: 'Fixa o abatible? Ferro massís o tub buit? T’expliquem els tipus de reixes per a finestres i què has de mirar abans de comprar-les o encarregar-les a mida.'
 
 pubDate: '2026-05-15'
 updatedDate: '2026-05-15'
@@ -25,13 +25,18 @@ cta:
   title: 'Demana pressupost per a les teves reixes a mida'
   description: 'Fabriquem reixes fixes i practicables en ferro massís amb acabats duradors i dissenys personalitzats.'
 
-seoTitle: 'Tipus de reixes per a finestres i com triar la millor opció | Solbot Ferros'
+seoTitle: 'Tipus de reixes per a finestres i com triar | Solbot Ferros'
 noindex: false
 ---
 
 Si estàs pensant a instal·lar reixes a casa, és normal que et sorgeixin dubtes. És millor una reixa fixa o practicable? Quin material ofereix més seguretat? Quin acabat resisteix millor el pas del temps?
 
 En aquesta guia t’expliquem de manera clara els principals tipus de reixes per a finestres, les seves diferències i quins aspectes hauries de tenir en compte abans d’encarregar una reixa a mida a Barcelona, el Maresme o el Vallès.
+
+<div class="not-prose border-border bg-surface-accent my-8 flex flex-col gap-4 rounded-2xl border p-5 sm:flex-row sm:items-center sm:justify-between">
+  <p class="text-text m-0 leading-7 font-medium">Necessites reixes a mida? Les fabriquem i instal·lem a Barcelona, el Maresme i el Vallès.</p>
+  <a href="/ca/contacte" class="bg-primary hover:bg-primary-hover text-on-primary inline-flex h-11 shrink-0 items-center justify-center rounded-full px-5 text-sm font-semibold no-underline hover:no-underline" data-umami-event="blog-rejas-presupuesto">Demana pressupost</a>
+</div>
 
 ---
 
@@ -48,6 +53,8 @@ Són especialment recomanables per a:
 - Patis interiors.
 - Locals comercials.
 
+Un exemple són les [baranes i reixes que vam instal·lar en un edifici de Badalona](/ca/projectes/baranes-reixes-metalliques-edifici-badalona/).
+
 ### Reixes practicables: seguretat amb possibilitat d’obertura
 
 Incorporen frontisses i pany, permetent obrir-les des de l’interior.
@@ -58,9 +65,11 @@ Són adequades quan:
 - Cal accedir a l’exterior.
 - La normativa així ho exigeix.
 
+Pots veure la [reixa abatible a mida que vam instal·lar en una finestra interior de Vilassar de Mar](/ca/projectes/reixa-abatible-metallica-finestra-vilassar/).
+
 ### Reixes decoratives: seguretat i disseny
 
-El ferro permet crear dissenys clàssics, moderns o totalment personalitzats, aportant personalitat a la façana.
+El ferro permet crear dissenys clàssics, moderns o totalment personalitzats, aportant personalitat a la façana, com aquesta [reixa de disseny a mida per a una façana a Barcelona](/ca/projectes/reixa-metallica-disseny-facana-barcelona/).
 
 ### Reixes per a portes i accessos
 
@@ -122,6 +131,6 @@ La millor opció dependrà de:
 
 ## Reixes a mida a Barcelona, Maresme i Vallès
 
-A Solbot Ferros fabriquem reixes metàl·liques a mida des del nostre taller de Vilassar de Mar.
+A Solbot Ferros fabriquem reixes metàl·liques a mida des del nostre taller de Vilassar de Mar, dins del nostre servei de [fusteria metàl·lica](/ca/serveis/fusteria-metal-lica/), a [Barcelona](/ca/serveis/fusteria-metallica-barcelona/), el [Maresme](/ca/serveis/fusteria-metallica-maresme/) i el [Vallès](/ca/serveis/fusteria-metallica-valles/).
 
 Treballem amb ferro massís, acabats galvanitzats i lacats, i dissenys totalment personalitzats per oferir solucions segures, duradores i estèticament impecables.

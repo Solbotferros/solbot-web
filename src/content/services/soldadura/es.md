@@ -11,7 +11,7 @@ draft: false
 title: 'Servicios de soldadura'
 internalTitle: 'Soldadura'
 
-description: Soldadura estructural, reparaciones metálicas y sustitución de elementos oxidados.
+description: 'Soldadura estructural, en obra y en taller en Barcelona: reparaciones metálicas, refuerzos y sustitución de elementos oxidados para empresas y particulares.'
 
 coverImage: './cover.webp'
 coverAlt: 'Operario realizando trabajos de soldadura en taller metálico'

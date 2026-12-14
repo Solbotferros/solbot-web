@@ -70,7 +70,7 @@ faqs:
   - question: 'Do you also provide protective finishes?'
     answer: 'We can advise on primer, paint, galvanising or other treatments depending on the use of the piece and its outdoor exposure.'
 
-seoTitle: 'Welding in the Maresme | Metal repair and reinforcement'
+seoTitle: 'Welding and metal repair in the Maresme | Solbot Ferros'
 noindex: false
 ---
 

@@ -23,6 +23,7 @@ gallery:
 homePreview: true
 featured: true
 order: 5
+seoTitle: 'Reixa de disseny per a façana a Barcelona | Solbot Ferros'
 ---
 
 En aquest projecte vam realitzar la fabricació i instal·lació d’una reixa metàl·lica a mida per a una façana a Barcelona.

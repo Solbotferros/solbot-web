@@ -25,6 +25,7 @@ gallery:
 homePreview: false
 featured: true
 order: 1
+seoTitle: 'Baranes per a rampes d’una escola a Sant Cugat | Solbot Ferros'
 ---
 
 En aquest projecte vam fabricar i instal·lar les baranes metàl·liques de les rampes d'accés de l'European International School of Barcelona, a Sant Cugat del Vallès: la rampa que porta fins a l'entrada principal i la que baixa cap a la zona d'aparcament.

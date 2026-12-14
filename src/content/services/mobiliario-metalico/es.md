@@ -43,7 +43,7 @@ cta:
   title: '¿Quieres fabricar mobiliario metálico a medida?'
   description: Cuéntanos qué pieza necesitas y te ayudamos a definir materiales, medidas y acabado.
 
-seoTitle: 'Mobiliario metálico a medida en Barcelona | Solbot Ferros'
+seoTitle: 'Mobiliario y muebles metálicos a medida | Solbot Ferros'
 
 noindex: false
 ---
@@ -52,7 +52,7 @@ noindex: false
 
 En Solbot Ferros fabricamos mobiliario metálico a medida para interiores, exteriores, negocios, viviendas y espacios de hostelería. Creamos piezas funcionales, resistentes y adaptadas al estilo de cada proyecto.
 
-Trabajamos con hierro, acero y combinaciones con madera para fabricar mesas, estanterías, separadores de ambiente, barras, taburetes, bancos, barbacoas, maceteros, buzones y cartelería metálica para negocios.
+Trabajamos con hierro, acero y combinaciones con madera para fabricar mesas, estanterías, separadores de ambiente, taburetes, bancos, barbacoas, maceteros, buzones y cartelería metálica para negocios.
 
 ## Muebles metálicos de diseño
 
@@ -60,11 +60,15 @@ El mobiliario metálico permite crear piezas duraderas, con líneas limpias y gr
 
 Cada pieza se diseña según el espacio disponible, el uso previsto, la carga que debe soportar y el acabado final deseado.
 
-## Mobiliario para hostelería y comercios
+## Muebles metálicos para empresas, hostelería y comercios
 
-También trabajamos para bares, restaurantes, terrazas, comercios y espacios profesionales. Fabricamos barras, mesas, taburetes, estanterías metálicas, separadores de ambiente y cartelería metálica corporativa.
+También trabajamos para bares, restaurantes, terrazas, comercios y espacios profesionales. Fabricamos mesas, taburetes, mostradores, expositores, estanterías metálicas, separadores de ambiente y cartelería metálica corporativa. También hacemos mesas, taburetes, mostradores y expositores, y piezas en serie para cadenas y franquicias con el mismo acabado en todos los locales.
 
 Estas piezas deben combinar resistencia, facilidad de uso, mantenimiento sencillo y una estética coherente con la imagen del negocio.
+
+## Trabajamos con diseñadores e interioristas
+
+Lo diseñamos contigo o con tu interiorista. Colaboramos con interioristas, diseñadores, arquitectos y estudios de diseño: fabricamos a partir de vuestros planos o desarrollamos la pieza juntos para que el mueble sea fiel al diseño y aguante el uso diario.
 
 ## Servicio en Barcelona, Maresme y Vallès
 

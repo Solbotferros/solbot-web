@@ -27,6 +27,7 @@ gallery:
 homePreview: true
 featured: true
 order: 1
+seoTitle: 'Escalera metálica interior en Cerdanyola | Solbot Ferros'
 ---
 
 En este proyecto realizamos el diseño, fabricación e instalación de una escalera metálica interior a medida para una vivienda en Barcelona.

@@ -69,7 +69,7 @@ faqs:
   - question: '¿También fabricáis piezas metálicas nuevas?'
     answer: 'Sí. Además de reparaciones, fabricamos elementos metálicos a medida según medidas, uso previsto, acabado y condiciones de instalación.'
 
-seoTitle: 'Soldadura en Barcelona | Reparaciones metálicas y trabajos a medida'
+seoTitle: 'Soldadura en Barcelona: reparación y a medida | Solbot Ferros'
 noindex: false
 ---
 

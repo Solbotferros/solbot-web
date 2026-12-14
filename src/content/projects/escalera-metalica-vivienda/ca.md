@@ -27,6 +27,7 @@ gallery:
 homePreview: true
 featured: true
 order: 1
+seoTitle: 'Escala metàl·lica interior a Cerdanyola | Solbot Ferros'
 ---
 
 En aquest projecte vam realitzar el disseny, la fabricació i la instal·lació d’una escala metàl·lica interior a mida per a un habitatge a Barcelona.

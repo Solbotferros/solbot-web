@@ -73,7 +73,7 @@ faqs:
   - question: 'Us desplaceu al Vallès?'
     answer: 'Sí. El Vallès és una de les nostres zones de treball habituals, juntament amb el Maresme i Barcelona.'
 
-seoTitle: 'Fusteria metàl·lica al Vallès | Portes, baranes i tancaments'
+seoTitle: 'Fusteria metàl·lica a mida al Vallès | Solbot Ferros'
 noindex: false
 ---
 
@@ -81,7 +81,7 @@ noindex: false
 
 A Solbot Ferros fabriquem i instal·lem fusteria metàl·lica al Vallès: portes per a naus, baranes, reixes, escales, tanques i tancaments. Treballem en ferro i acer, al nostre taller de Vilassar de Mar, i muntem amb el mateix equip.
 
-Treballem per a constructores, administradors de finques, centres educatius, indústria i particulars, sempre amb tracte directe amb el cap de taller.
+Treballem per a constructores, administradors de finques, centres educatius, indústria i particulars, sempre amb comunicació directa amb el responsable de cada projecte.
 
 ## Alguns treballs al Vallès
 

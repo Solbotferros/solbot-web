@@ -5,7 +5,7 @@ locationKey: barcelona
 
 title: 'Metal structures in Barcelona'
 internalTitle: 'Estructuras metálicas Barcelona'
-description: 'Design, fabrication and installation of metal structures in Barcelona for homes, communities, commercial premises, renovations and professional projects.'
+description: 'Fabrication, installation and repair of metal structures in Barcelona for businesses, communities, commercial premises, warehouses and renovations.'
 localizedSlug: 'metal-structures-barcelona'
 
 featured: false
@@ -67,8 +67,10 @@ faqs:
     answer: 'Yes. We assess the condition and function of the structure to propose a suitable reinforcement solution.'
   - question: 'Is the installation carried out on site?'
     answer: 'Usually, we fabricate or prepare the structure in the workshop and carry out the final installation on site to reduce time and improve the finish.'
+  - question: 'Do you repair existing metal structures?'
+    answer: 'Yes. We repair and reinforce beams, columns, staircases, supports and structures in warehouses and commercial premises.'
 
-seoTitle: 'Metal structures in Barcelona | Fabrication and installation'
+seoTitle: 'Custom metal structures in Barcelona | Solbot Ferros'
 noindex: false
 ---
 
@@ -89,6 +91,10 @@ When the intervention requires it, we coordinate workshop fabrication with on-si
 We also build auxiliary structures, staircases, platforms, supports, frames, enclosures and metal elements for residential communities, commercial premises and technical spaces.
 
 In Barcelona, where many interventions take place in occupied buildings or operating premises, we pay special attention to planning, clean installation and access coordination.
+
+## Metal structure repair in Barcelona
+
+We repair and reinforce metal structures damaged by rust, impacts, overloading or age: beams, columns, staircases, mezzanines, supports and structures in warehouses and commercial premises. We check the condition of the structure, replace or reinforce what is needed and, where required, work to the instructions of the engineer or site supervisor.
 
 ## Custom metal structures
 

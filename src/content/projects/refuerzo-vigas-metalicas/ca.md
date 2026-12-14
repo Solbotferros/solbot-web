@@ -21,6 +21,7 @@ gallery: []
 homePreview: false
 featured: false
 order: 6
+seoTitle: 'Reforç amb bigues metàl·liques a Cabrils | Solbot Ferros'
 ---
 
 En aquest projecte vam realitzar la instal·lació de bigues metàl·liques per al reforç estructural d’un habitatge a Cabrils.

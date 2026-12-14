@@ -66,13 +66,13 @@ faqs:
   - question: '¿Soldáis en obra?'
     answer: 'Sí. Hacemos soldadura en obra y en nuestro taller, según lo que pida cada trabajo.'
   - question: '¿Trabajáis para industria y constructoras?'
-    answer: 'Sí. Tenemos la documentación CAE y PRL al día, seguro de responsabilidad civil y trato directo con el jefe de taller.'
+    answer: 'Sí. Tenemos la documentación CAE y PRL al día, seguro de responsabilidad civil y comunicación directa con el responsable de cada proyecto.'
   - question: '¿Con qué materiales trabajáis?'
     answer: 'Con hierro y acero. No trabajamos aluminio ni acero inoxidable.'
   - question: '¿Os desplazáis al Vallès?'
     answer: 'Sí. El Vallès es una de nuestras zonas de trabajo habituales, junto con el Maresme y Barcelona.'
 
-seoTitle: 'Soldadura en el Vallès | Soldadura en obra y estructural'
+seoTitle: 'Soldadura en obra y estructural en el Vallès | Solbot Ferros'
 noindex: false
 ---
 

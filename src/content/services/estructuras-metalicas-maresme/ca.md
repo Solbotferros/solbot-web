@@ -70,7 +70,7 @@ faqs:
   - question: 'Treballeu en comunitats o finques?'
     answer: 'Sí. Realitzem estructures metàl·liques per a comunitats, habitatges, finques, accessos i zones exteriors compartides.'
 
-seoTitle: 'Estructures metàl·liques al Maresme | Exterior i a mida'
+seoTitle: 'Estructures metàl·liques a mida al Maresme | Solbot Ferros'
 noindex: false
 ---
 

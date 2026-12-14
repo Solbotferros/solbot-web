@@ -5,7 +5,7 @@ locationKey: barcelona
 
 title: 'Mobiliario metálico en Barcelona'
 internalTitle: 'Mobiliario metálico Barcelona'
-description: 'Diseño y fabricación de mobiliario metálico a medida en Barcelona para viviendas, locales comerciales, restaurantes, oficinas y proyectos de interiorismo.'
+description: 'Muebles metálicos a medida en Barcelona para empresas, hostelería, oficinas y viviendas. Trabajamos con diseñadores e interioristas, de la idea a la pieza.'
 localizedSlug: 'mobiliario-metalico-barcelona'
 
 featured: false
@@ -23,7 +23,7 @@ approach:
     - title: 'Diseño según el uso'
       description: 'Valoramos medidas, función, estilo y necesidades del espacio antes de fabricar cada pieza.'
     - title: 'Fabricación personalizada'
-      description: 'Creamos mesas, estanterías, barras, estructuras, bancos, soportes y muebles metálicos a medida.'
+      description: 'Creamos mesas, estanterías, taburetes, estructuras, bancos, soportes y muebles metálicos a medida.'
     - title: 'Acabado cuidado'
       description: 'Trabajamos el detalle, las proporciones y el acabado para que la pieza sea resistente y encaje visualmente en el proyecto.'
 
@@ -34,15 +34,15 @@ localContext:
     - label: 'Espacios'
       value: 'Viviendas, restaurantes, locales, oficinas, estudios y proyectos de reforma.'
     - label: 'Piezas'
-      value: 'Mesas, barras, estanterías, bancos, soportes, estructuras y muebles a medida.'
+      value: 'Mesas, taburetes, estanterías, bancos, soportes, estructuras y muebles a medida.'
 
 commonJobs:
   - title: 'Mesas y estructuras metálicas'
     description: 'Fabricamos bases, patas, estructuras y mesas completas adaptadas a medidas, estilo y uso.'
   - title: 'Estanterías y librerías metálicas'
     description: 'Creamos soluciones de almacenaje resistentes para viviendas, locales, oficinas y espacios comerciales.'
-  - title: 'Barras y mobiliario para hostelería'
-    description: 'Diseñamos y fabricamos barras, soportes, estructuras y elementos metálicos para restaurantes, bares y espacios de atención al público.'
+  - title: 'Mobiliario para hostelería y comercios'
+    description: 'Diseñamos y fabricamos mesas, taburetes, soportes, estructuras y elementos metálicos para restaurantes, bares y espacios de atención al público.'
   - title: 'Piezas especiales de interiorismo'
     description: 'Fabricamos elementos metálicos personalizados para proyectos donde se busca una pieza funcional, decorativa y duradera.'
 
@@ -68,8 +68,10 @@ faqs:
     answer: 'Podemos fabricar la estructura metálica y coordinar el diseño para combinarla con madera, vidrio u otros materiales según el proyecto.'
   - question: '¿También hacéis piezas pequeñas o decorativas?'
     answer: 'Sí. Podemos fabricar soportes, estanterías, bancos, mesas auxiliares y otras piezas metálicas personalizadas.'
+  - question: '¿Trabajáis con interioristas y diseñadores?'
+    answer: 'Sí. Fabricamos a partir de vuestros planos o desarrollamos la pieza con vosotros, cuidando proporciones, uniones y acabado.'
 
-seoTitle: 'Mobiliario metálico en Barcelona | Muebles a medida'
+seoTitle: 'Muebles metálicos a medida en Barcelona | Solbot Ferros'
 noindex: false
 ---
 
@@ -77,11 +79,11 @@ noindex: false
 
 En Solbot Ferros fabricamos mobiliario metálico en Barcelona para viviendas, locales comerciales, restaurantes, oficinas y proyectos de interiorismo. Trabajamos con hierro y acero para crear piezas resistentes, funcionales y adaptadas al estilo de cada espacio.
 
-El mobiliario metálico permite resolver necesidades prácticas sin renunciar al diseño: mesas, estanterías, barras, bancos, estructuras decorativas, soportes y piezas especiales fabricadas a medida.
+El mobiliario metálico permite resolver necesidades prácticas sin renunciar al diseño: mesas, estanterías, taburetes, bancos, estructuras decorativas, soportes y piezas especiales fabricadas a medida.
 
-## Muebles metálicos para locales, restaurantes y oficinas
+## Muebles metálicos para empresas, locales y oficinas
 
-En espacios comerciales, el mobiliario debe ser resistente, funcional y coherente con la imagen del negocio. Fabricamos piezas metálicas para barras, zonas de atención, estanterías, separadores, mesas, soportes y elementos auxiliares.
+En espacios comerciales, el mobiliario debe ser resistente, funcional y coherente con la imagen del negocio. Fabricamos piezas metálicas para zonas de atención, estanterías, separadores, mesas, soportes y elementos auxiliares. También hacemos mesas, taburetes, mostradores y expositores, y piezas en serie para cadenas y franquicias con el mismo acabado en todos los locales.
 
 Cada proyecto se plantea según el uso real de la pieza, el tránsito del espacio, las medidas disponibles y el acabado deseado.
 
@@ -91,8 +93,12 @@ También fabricamos mobiliario metálico para viviendas y proyectos de interiori
 
 El objetivo es crear piezas duraderas, bien proporcionadas y adaptadas al espacio, evitando soluciones estándar cuando el proyecto requiere algo específico.
 
+## Trabajamos con diseñadores e interioristas
+
+Lo diseñamos contigo o con tu interiorista. Colaboramos con interioristas, diseñadores, arquitectos y estudios de diseño: fabricamos a partir de vuestros planos o desarrollamos la pieza juntos para que el mueble sea fiel al diseño y aguante el uso diario.
+
 ## Fabricación directa y acabados personalizados
 
-Trabajamos de forma directa desde la idea inicial hasta la fabricación final. Podemos orientar sobre proporciones, resistencia, acabados, pintura y posibles combinaciones con otros materiales.
+Trabajamos de forma directa desde la idea inicial hasta la fabricación final. Podemos orientar sobre proporciones, resistencia, acabados y posibles combinaciones con otros materiales.
 
 Si necesitas un mueble metálico a medida en Barcelona, podemos ayudarte a definir una solución funcional y con carácter.

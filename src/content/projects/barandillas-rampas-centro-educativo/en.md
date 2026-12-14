@@ -25,6 +25,7 @@ gallery:
 homePreview: false
 featured: true
 order: 1
+seoTitle: 'Steel railings for school ramps in Sant Cugat | Solbot Ferros'
 ---
 
 For this project we fabricated and installed the steel railings for the access ramps of the European International School of Barcelona in Sant Cugat del Vallès: the ramp up to the main entrance and the one leading down to the car park.

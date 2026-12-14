@@ -5,7 +5,7 @@ locationKey: barcelona
 
 title: 'Estructuras metálicas en Barcelona'
 internalTitle: 'Estructuras metálicas Barcelona'
-description: 'Diseño, fabricación y montaje de estructuras metálicas en Barcelona para viviendas, comunidades, locales comerciales, reformas y proyectos profesionales.'
+description: 'Fabricación, montaje y reparación de estructuras metálicas en Barcelona para empresas, comunidades, locales, naves y reformas.'
 localizedSlug: 'estructuras-metalicas-barcelona'
 
 featured: false
@@ -67,8 +67,10 @@ faqs:
     answer: 'Sí. Valoramos el estado y la función de la estructura para proponer una solución de refuerzo adecuada.'
   - question: '¿El montaje se realiza en obra?'
     answer: 'Normalmente fabricamos o preparamos la estructura en taller y realizamos el montaje final en obra para reducir tiempos y mejorar el acabado.'
+  - question: '¿Reparáis estructuras metálicas existentes?'
+    answer: 'Sí. Reparamos y reforzamos vigas, pilares, escaleras, soportes y estructuras de naves y locales.'
 
-seoTitle: 'Estructuras metálicas en Barcelona | Fabricación y montaje'
+seoTitle: 'Estructuras metálicas a medida en Barcelona | Solbot Ferros'
 noindex: false
 ---
 
@@ -89,6 +91,10 @@ Cuando la intervención lo requiere, coordinamos la fabricación en taller con e
 También realizamos estructuras auxiliares, escaleras, plataformas, soportes, marcos, cerramientos y elementos metálicos para comunidades de vecinos, locales comerciales y espacios técnicos.
 
 En Barcelona, donde muchas intervenciones se realizan en edificios ocupados o locales en funcionamiento, cuidamos especialmente la planificación, la limpieza del montaje y la coordinación de accesos.
+
+## Reparación de estructuras metálicas en Barcelona
+
+Reparamos y reforzamos estructuras metálicas dañadas por óxido, golpes, sobrecargas o el paso del tiempo: vigas, pilares, escaleras, altillos, soportes y estructuras de naves y locales. Revisamos el estado de la estructura, sustituimos o reforzamos lo necesario y, cuando hace falta, trabajamos con las indicaciones del técnico o la dirección facultativa.
 
 ## Estructuras metálicas a medida
 

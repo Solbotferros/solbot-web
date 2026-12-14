@@ -1,7 +1,7 @@
 ---
 title: 'Tot el que has de saber sobre baranes metàl·liques a mida'
 localizedSlug: 'baranes-metaliques-a-mida'
-description: 'Baranes metàl·liques a mida: normativa, seguretat i dissenys de tendència a Barcelona i el Maresme.'
+description: 'Quina alçada ha de tenir una barana segons el CTE, què més exigeix la normativa i quins dissenys de baranes metàl·liques a mida es porten ara.'
 
 pubDate: '2026-09-19'
 updatedDate: '2026-09-19'
@@ -25,13 +25,18 @@ cta:
   title: 'Sol·licita pressupost per a la teva barana metàl·lica a mida'
   description: 'Explica’ns la teva idea i t’assessorarem sobre la millor solució per a casa teva, sense compromís.'
 
-seoTitle: 'Tendències en baranes metàl·liques 2026 | Solbot Ferros'
+seoTitle: 'Baranes metàl·liques: alçada, CTE i dissenys | Solbot Ferros'
 noindex: false
 ---
 
 Quan parlem de **baranes**, la seguretat és sempre el primer. A les nostres llars viuen i ens visiten les persones que més estimem i, per això, una barana no ha de ser únicament un element estètic: ha d'oferir protecció, estabilitat i confiança durant molts anys.
 
 A **Solbot Ferros** creiem que una casa sense seguretat no pot ser una llar. Per això, quan fabriquem i instal·lem cada **barana metàl·lica a mida a Barcelona i el Maresme**, estudiem tant el disseny com les característiques de l'espai, el sistema de fixació, els materials i l'acabat final.
+
+<div class="not-prose border-border bg-surface-accent my-8 flex flex-col gap-4 rounded-2xl border p-5 sm:flex-row sm:items-center sm:justify-between">
+  <p class="text-text m-0 leading-7 font-medium">Necessites una barana metàl·lica a mida? La fabriquem i instal·lem a Barcelona, el Maresme i el Vallès.</p>
+  <a href="/ca/contacte" class="bg-primary hover:bg-primary-hover text-on-primary inline-flex h-11 shrink-0 items-center justify-center rounded-full px-5 text-sm font-semibold no-underline hover:no-underline" data-umami-event="blog-barandillas-presupuesto">Demana pressupost</a>
+</div>
 
 ## Normativa de baranes a Espanya: què diu el CTE?
 

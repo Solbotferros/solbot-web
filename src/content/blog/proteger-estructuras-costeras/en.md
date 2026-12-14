@@ -1,7 +1,7 @@
 ---
 title: 'How to Protect Metal Structures in Coastal Areas Like the Maresme'
 localizedSlug: 'protect-metal-structures-coastal-areas-maresme'
-description: 'Learn how to prevent corrosion in railings, gates, pergolas and other metal structures exposed to salt air and marine environments.'
+description: 'How to prevent rust and corrosion on railings, gates, pergolas and other metal structures exposed to salt air and marine environments.'
 
 pubDate: '2026-05-12'
 updatedDate: '2026-05-12'
@@ -25,13 +25,18 @@ cta:
   title: 'Protect Your Metal Structures from Salt Air'
   description: 'We advise you on galvanizing, powder coating and anti-corrosion treatments so your structures last for many years.'
 
-seoTitle: 'How to Protect Metal Structures in Coastal Areas | Solbot Ferros'
+seoTitle: 'Metal structures by the sea: rust and corrosion | Solbot Ferros'
 noindex: false
 ---
 
 Living near the sea offers many advantages, but it also creates significant challenges for any metal element installed outdoors. If you live in the Maresme area or along the Barcelona coastline, you have probably seen how time affects railings, gates, pergolas, doors and other metal structures.
 
 The main cause is salt air. In this article, we explain what it is, why it accelerates corrosion, and what solutions are available to ensure your metal structures last for many years.
+
+<div class="not-prose border-border bg-surface-accent my-8 flex flex-col gap-4 rounded-2xl border p-5 sm:flex-row sm:items-center sm:justify-between">
+  <p class="text-text m-0 leading-7 font-medium">Rusty metal structure near the sea? We repair it or make a new one in the Maresme, Barcelona and the Vallès.</p>
+  <a href="/en/contact" class="bg-primary hover:bg-primary-hover text-on-primary inline-flex h-11 shrink-0 items-center justify-center rounded-full px-5 text-sm font-semibold no-underline hover:no-underline" data-umami-event="blog-costa-presupuesto">Request a quote</a>
+</div>
 
 ---
 
@@ -117,6 +122,6 @@ With good design, appropriate anti-corrosion treatments and basic maintenance, m
 
 ## Protecting Metal Structures in the Maresme, Barcelona and Vallès
 
-At Solbot Ferros, based in Vilassar de Mar, we design, manufacture and maintain metal structures specifically adapted to coastal environments.
+At Solbot Ferros, based in Vilassar de Mar, we design, manufacture and maintain [metal structures in the Maresme](/en/services/metal-structures-maresme/) specifically adapted to coastal environments.
 
 If you already have a metal structure exposed to salt air, or you are planning to install a new one, we can help you choose the most durable and suitable solution.

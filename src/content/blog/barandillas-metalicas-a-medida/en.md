@@ -1,7 +1,7 @@
 ---
 title: 'All you have to know about custom metal railings'
 localizedSlug: 'custom-metal-railings'
-description: 'Custom metal railings: regulations, safety and trending designs in Barcelona and Maresme.'
+description: "How high a railing must be under Spain's building code (CTE), what else the rules require and which custom metal railing designs are in style."
 
 pubDate: '2026-09-19'
 updatedDate: '2026-09-19'
@@ -25,13 +25,18 @@ cta:
   title: 'Request a quote for your custom metal railing'
   description: 'Tell us your idea and we’ll advise you on the best solution for your home, with no obligation.'
 
-seoTitle: 'Metal railing trends for homes | Solbot Ferros'
+seoTitle: 'Metal railings: height rules and design ideas | Solbot Ferros'
 noindex: false
 ---
 
 When we talk about **railings**, safety always comes first. The people we care about most live in and visit our homes and, for that reason, a railing should not simply be an aesthetic element: it must provide protection, stability and peace of mind for many years.
 
 At **Solbot Ferros**, we believe that a house without safety cannot truly be a home. That is why, when we manufacture and install each **custom metal railing in Barcelona and Maresme**, we consider both the design and the characteristics of the space, the fixing system, the materials and the final finish.
+
+<div class="not-prose border-border bg-surface-accent my-8 flex flex-col gap-4 rounded-2xl border p-5 sm:flex-row sm:items-center sm:justify-between">
+  <p class="text-text m-0 leading-7 font-medium">Need a custom metal railing? We make and install it in Barcelona, the Maresme and the Vallès.</p>
+  <a href="/en/contact" class="bg-primary hover:bg-primary-hover text-on-primary inline-flex h-11 shrink-0 items-center justify-center rounded-full px-5 text-sm font-semibold no-underline hover:no-underline" data-umami-event="blog-barandillas-presupuesto">Request a quote</a>
+</div>
 
 ## Railing regulations in Spain: what does the CTE say?
 

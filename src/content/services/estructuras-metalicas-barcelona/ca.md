@@ -5,7 +5,7 @@ locationKey: barcelona
 
 title: 'Estructures metàl·liques a Barcelona'
 internalTitle: 'Estructuras metálicas Barcelona'
-description: 'Disseny, fabricació i muntatge d’estructures metàl·liques a Barcelona per a habitatges, comunitats, locals comercials, reformes i projectes professionals.'
+description: 'Fabricació, muntatge i reparació d’estructures metàl·liques a Barcelona per a empreses, comunitats, locals, naus i reformes.'
 localizedSlug: 'estructures-metalliques-barcelona'
 
 featured: false
@@ -67,8 +67,10 @@ faqs:
     answer: 'Sí. Valorem l’estat i la funció de l’estructura per proposar una solució de reforç adequada.'
   - question: 'El muntatge es fa en obra?'
     answer: 'Normalment fabriquem o preparem l’estructura al taller i realitzem el muntatge final en obra per reduir temps i millorar l’acabat.'
+  - question: 'Repareu estructures metàl·liques existents?'
+    answer: 'Sí. Reparem i reforcem bigues, pilars, escales, suports i estructures de naus i locals.'
 
-seoTitle: 'Estructures metàl·liques a Barcelona | Fabricació i muntatge'
+seoTitle: 'Estructures metàl·liques a mida a Barcelona | Solbot Ferros'
 noindex: false
 ---
 
@@ -89,6 +91,10 @@ Quan la intervenció ho requereix, coordinem la fabricació al taller amb el mun
 També realitzem estructures auxiliars, escales, plataformes, suports, marcs, tancaments i elements metàl·lics per a comunitats de veïns, locals comercials i espais tècnics.
 
 A Barcelona, on moltes intervencions es realitzen en edificis ocupats o locals en funcionament, cuidem especialment la planificació, la neteja del muntatge i la coordinació d’accessos.
+
+## Reparació d’estructures metàl·liques a Barcelona
+
+Reparem i reforcem estructures metàl·liques malmeses per l’òxid, cops, sobrecàrregues o el pas del temps: bigues, pilars, escales, altells, suports i estructures de naus i locals. Revisem l’estat de l’estructura, substituïm o reforcem el que calgui i, quan cal, treballem amb les indicacions del tècnic o la direcció facultativa.
 
 ## Estructures metàl·liques a mida
 

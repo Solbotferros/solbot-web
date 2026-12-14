@@ -5,7 +5,7 @@ locationKey: maresme
 
 title: 'Mobiliario metálico en el Maresme'
 internalTitle: 'Mobiliario metálico Maresme'
-description: 'Fabricación de mobiliario metálico a medida en el Maresme para viviendas, jardines, terrazas, negocios, hostelería y espacios exteriores.'
+description: 'Muebles metálicos a medida en el Maresme para empresas, terrazas, jardines y viviendas. Trabajamos con diseñadores e interioristas, de la idea a la pieza.'
 localizedSlug: 'mobiliario-metalico-maresme'
 
 featured: false
@@ -34,7 +34,7 @@ localContext:
     - label: 'Espacios'
       value: 'Viviendas, jardines, terrazas, restaurantes, negocios y zonas exteriores.'
     - label: 'Piezas'
-      value: 'Mesas, bancos, estanterías, soportes, barras, estructuras y muebles a medida.'
+      value: 'Mesas, bancos, estanterías, soportes, taburetes, estructuras y muebles a medida.'
 
 commonJobs:
   - title: 'Mesas y bancos metálicos'
@@ -42,7 +42,7 @@ commonJobs:
   - title: 'Estanterías y soluciones de almacenaje'
     description: 'Creamos piezas metálicas funcionales para organizar espacios interiores, garajes, talleres, locales o zonas auxiliares.'
   - title: 'Mobiliario para terrazas y hostelería'
-    description: 'Diseñamos barras, soportes, mesas y estructuras metálicas para restaurantes, bares y espacios exteriores.'
+    description: 'Diseñamos mesas, taburetes, soportes y estructuras metálicas para restaurantes, bares y espacios exteriores.'
   - title: 'Piezas especiales a medida'
     description: 'Fabricamos elementos personalizados cuando el espacio requiere una solución concreta y resistente.'
 
@@ -70,8 +70,10 @@ faqs:
     answer: 'Sí. Fabricamos mobiliario metálico a medida según dimensiones, uso, acabado y condiciones de instalación.'
   - question: '¿Trabajáis para restaurantes o negocios?'
     answer: 'Sí. Realizamos mobiliario metálico para hostelería, comercios, oficinas, talleres y otros espacios profesionales.'
+  - question: '¿Trabajáis con interioristas y diseñadores?'
+    answer: 'Sí. Fabricamos a partir de vuestros planos o desarrollamos la pieza con vosotros, cuidando proporciones, uniones y acabado.'
 
-seoTitle: 'Mobiliario metálico en el Maresme | Interior y exterior'
+seoTitle: 'Muebles metálicos a medida en el Maresme | Solbot Ferros'
 noindex: false
 ---
 
@@ -79,7 +81,7 @@ noindex: false
 
 En Solbot Ferros fabricamos mobiliario metálico en el Maresme para viviendas, jardines, terrazas, restaurantes, negocios y proyectos personalizados. Creamos piezas a medida en hierro y acero, pensadas para resistir el uso diario y adaptarse al estilo de cada espacio.
 
-El mobiliario metálico es especialmente útil cuando se busca una pieza resistente, estable y duradera: mesas, bancos, estanterías, barras, soportes, estructuras decorativas o muebles especiales.
+El mobiliario metálico es especialmente útil cuando se busca una pieza resistente, estable y duradera: mesas, bancos, estanterías, taburetes, soportes, estructuras decorativas o muebles especiales.
 
 ## Muebles metálicos para terrazas, jardines y exteriores
 
@@ -89,12 +91,20 @@ Fabricamos mobiliario metálico para terrazas, jardines, patios, porches, zonas 
 
 ## Soluciones para viviendas, negocios y hostelería
 
-También trabajamos en mobiliario para interiores: mesas, estanterías, bancos, soportes, barras, estructuras auxiliares y piezas metálicas personalizadas. Cada elemento se plantea según el uso, las medidas disponibles y el acabado deseado.
+También trabajamos en mobiliario para interiores: mesas, estanterías, bancos, soportes, taburetes, estructuras auxiliares y piezas metálicas personalizadas. Cada elemento se plantea según el uso, las medidas disponibles y el acabado deseado.
 
 En restaurantes, comercios y negocios, el mobiliario debe ser funcional, resistente y coherente con la imagen del espacio.
 
+## Muebles metálicos para empresas
+
+Fabricamos muebles metálicos para hostelería, tiendas, oficinas y espacios profesionales: mesas, taburetes, mostradores, expositores, estanterías y separadores. También hacemos piezas en serie para cadenas y franquicias, con el mismo acabado en todos los locales.
+
+## Trabajamos con diseñadores e interioristas
+
+Lo diseñamos contigo o con tu interiorista. Colaboramos con interioristas, diseñadores, arquitectos y estudios de diseño: fabricamos a partir de vuestros planos o desarrollamos la pieza juntos para que el mueble sea fiel al diseño y aguante el uso diario.
+
 ## Fabricación directa y acabados resistentes
 
-Gestionamos el proceso desde la idea y las medidas hasta la fabricación final. Podemos orientar sobre pintura, tratamientos de protección y combinaciones con otros materiales.
+Gestionamos el proceso desde la idea y las medidas hasta la fabricación final. Podemos orientar sobre acabados, tratamientos de protección y combinaciones con otros materiales.
 
 Si necesitas un mueble metálico a medida en el Maresme, podemos ayudarte a diseñar una pieza funcional, resistente y bien integrada.

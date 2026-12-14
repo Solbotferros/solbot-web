@@ -21,6 +21,7 @@ gallery: []
 homePreview: false
 featured: true
 order: 4
+seoTitle: 'Mesa de centro metálica a medida en El Masnou | Solbot Ferros'
 ---
 
 En este proyecto realizamos la fabricación de una mesa de centro metálica a medida para una vivienda en El Masnou.

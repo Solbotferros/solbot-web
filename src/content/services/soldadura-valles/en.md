@@ -66,13 +66,13 @@ faqs:
   - question: 'Do you weld on site?'
     answer: 'Yes. We weld on site and in our workshop, depending on what each job requires.'
   - question: 'Do you work for industry and construction companies?'
-    answer: 'Yes. Our site safety and contractor coordination documentation is up to date, we have public liability insurance and you deal directly with the workshop manager.'
+    answer: 'Yes. Our site safety and contractor coordination documentation is up to date, we have public liability insurance and you deal directly with the person in charge of each project.'
   - question: 'Which materials do you work with?'
     answer: 'Iron and steel. We do not work with aluminium or stainless steel.'
   - question: 'Do you travel to the Vallès?'
     answer: 'Yes. The Vallès is one of our regular work areas, together with the Maresme and Barcelona.'
 
-seoTitle: 'Welding in the Vallès | On-site and structural welding'
+seoTitle: 'On-site and structural welding in the Vallès | Solbot Ferros'
 noindex: false
 ---
 

@@ -1,4 +1,5 @@
 ---
+import { getProjectZoneKeys } from '@lib/content/location';
 import CommonJobsList from '@components/services/CommonJobsList.astro';
 import LocalServiceContext from '@components/services/LocalServiceContext.astro';
 import ServiceApproach from '@components/services/ServiceApproach.astro';
@@ -67,7 +68,7 @@ const relatedProjects = allProjects
     if (
       isLocalizedService &&
       service.data.locationKey &&
-      project.data.location?.slug === service.data.locationKey
+      getProjectZoneKeys(project.data.location).includes(service.data.locationKey)
     ) {
       score += 3;
     }

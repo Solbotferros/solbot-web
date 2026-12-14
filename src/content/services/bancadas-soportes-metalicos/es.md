@@ -50,7 +50,7 @@ faqs:
     answer: 'Sí. Tenemos la documentación CAE y PRL al día, seguro de responsabilidad civil y experiencia con varias plataformas de coordinación de actividades empresariales.'
   - question: '¿En qué zonas trabajáis?'
     answer: 'En Barcelona, el Maresme y el Vallès. Para proyectos grandes valoramos desplazarnos más lejos.'
-seoTitle: 'Bancadas y soportes metálicos a medida en Barcelona | Solbot Ferros'
+seoTitle: 'Bancadas y soportes metálicos en Barcelona | Solbot Ferros'
 noindex: false
 ---
 
@@ -64,7 +64,7 @@ Es un trabajo que hacemos sobre todo para instaladoras, industria y constructora
 
 Nos pasáis planos, croquis o medidas y lo fabricamos en nuestro taller de Vilassar de Mar: corte y [soldadura](/es/servicios/soldadura/). Cuando el trabajo lo requiere, también colocamos las piezas en su sitio y las anclamos.
 
-Habláis directamente con el jefe de taller, que es quien fabrica y quien monta. Así las dudas se resuelven rápido y nada se pierde por el camino.
+Habláis directamente con el responsable de vuestro proyecto, que sigue la pieza desde el taller hasta el montaje. Así las dudas se resuelven rápido y nada se pierde por el camino.
 
 ## Un ejemplo real
 

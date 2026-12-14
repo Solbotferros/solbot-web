@@ -1,7 +1,7 @@
 ---
 title: 'Viga metálica para quitar un muro de carga'
 localizedSlug: 'viga-metalica-quitar-muro-de-carga'
-description: 'Cómo se coloca una viga metálica para abrir un muro de carga: perfiles, apoyos, puesta en carga y coordinación en obra. Para reformistas y constructoras.'
+description: 'Quitar un muro de carga y poner una viga metálica: qué viga se pone, apoyos, permisos y de qué depende el precio. Guía para reformistas y constructoras.'
 
 pubDate: '2026-12-14'
 updatedDate: '2026-12-14'
@@ -27,7 +27,7 @@ cta:
   title: '¿Necesitáis subcontratar el suministro y montaje de una viga metálica?'
   description: 'Enviadnos el plano o el detalle estructural, las mediciones disponibles, la ubicación de la obra y las condiciones de acceso. Revisamos el alcance y la logística para preparar el presupuesto, y nos coordinamos directamente con el responsable del proyecto, sin intermediarios.'
 
-seoTitle: 'Viga metálica para quitar un muro de carga | Solbot Ferros'
+seoTitle: 'Quitar un muro de carga y poner viga metálica | Solbot Ferros'
 noindex: false
 ---
 
@@ -55,6 +55,11 @@ En muchos edificios la apertura es posible, pero depende de la estructura existe
 9. [De qué depende el precio](#de-qué-depende-el-precio-de-poner-una-viga-metálica-en-un-muro-de-carga)
 10. [Preguntas frecuentes](#preguntas-frecuentes)
 11. [Colocación de vigas en Barcelona, el Maresme y el Vallès](#colocación-de-vigas-metálicas-en-barcelona-el-maresme-y-el-vallès)
+
+<div class="not-prose border-border bg-surface-accent my-8 flex flex-col gap-4 rounded-2xl border p-5 sm:flex-row sm:items-center sm:justify-between">
+  <p class="text-text m-0 leading-7 font-medium">¿Sois empresa de reformas o constructora? Suministramos e instalamos vigas metálicas en Barcelona, el Maresme y el Vallès.</p>
+  <a href="/es/contacto?tipo=empresa" class="bg-primary hover:bg-primary-hover text-on-primary inline-flex h-11 shrink-0 items-center justify-center rounded-full px-5 text-sm font-semibold no-underline hover:no-underline" data-umami-event="blog-viga-presupuesto">Pedid presupuesto</a>
+</div>
 
 ## Primero: ¿seguro que es un muro de carga?
 

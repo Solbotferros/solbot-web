@@ -27,6 +27,7 @@ gallery: []
 homePreview: false
 featured: false
 order: 7
+seoTitle: 'Reforç de mur de contenció a Cabrils | Solbot Ferros'
 ---
 
 En aquest projecte vam realitzar la instal·lació d’una estructura metàl·lica per al reforç d’un mur de contenció en un habitatge a Cabrils.

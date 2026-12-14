@@ -23,7 +23,7 @@ approach:
     - title: 'Taller propi'
       description: 'Fabriquem al nostre taller de Vilassar de Mar i arribem al Vallès amb les peces a punt per muntar.'
     - title: 'Muntatge amb el mateix equip'
-      description: 'Qui fabrica és qui munta. Parleu directament amb el cap de taller, sense intermediaris.'
+      description: 'Qui fabrica és qui munta. Parleu directament amb el responsable del vostre projecte, sense intermediaris.'
     - title: 'Documentació al dia'
       description: 'Documentació CAE i PRL al dia i assegurança de responsabilitat civil per entrar a l’obra o a la planta.'
 
@@ -73,7 +73,7 @@ faqs:
   - question: 'Podeu ser el nostre taller habitual?'
     answer: 'Sí. És just el que busquem: empreses que confiïn en nosaltres per als seus encàrrecs de manera continuada.'
 
-seoTitle: 'Estructures metàl·liques al Vallès | Indústria, naus i reforços'
+seoTitle: 'Estructures metàl·liques a mida al Vallès | Solbot Ferros'
 noindex: false
 ---
 

@@ -70,7 +70,7 @@ faqs:
   - question: 'Do you work in residential communities or estates?'
     answer: 'Yes. We build metal structures for residential communities, homes, estates, access areas and shared outdoor spaces.'
 
-seoTitle: 'Metal structures in the Maresme | Outdoor and custom-made'
+seoTitle: 'Custom metal structures in the Maresme | Solbot Ferros'
 noindex: false
 ---
 

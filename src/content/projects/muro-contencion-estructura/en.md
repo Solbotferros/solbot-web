@@ -27,6 +27,7 @@ gallery: []
 homePreview: false
 featured: false
 order: 7
+seoTitle: 'Retaining wall steel reinforcement in Cabrils | Solbot Ferros'
 ---
 
 In this project, we carried out the installation of a metal structure to reinforce a retaining wall at a home in Cabrils.

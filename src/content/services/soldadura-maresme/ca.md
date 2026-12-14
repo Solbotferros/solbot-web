@@ -70,7 +70,7 @@ faqs:
   - question: 'També feu acabats de protecció?'
     answer: 'Us podem orientar sobre imprimació, pintura, galvanitzat o altres tractaments segons l’ús de la peça i la seva exposició a l’exterior.'
 
-seoTitle: 'Soldadura al Maresme | Reparació i reforç de metall'
+seoTitle: 'Soldadura al Maresme: reparació i reforç | Solbot Ferros'
 noindex: false
 ---
 
