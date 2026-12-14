@@ -4,7 +4,7 @@ export const forBusinessTranslations = {
       meta: {
         title: 'Carpintería metálica y soldadura para empresas en Barcelona',
         description:
-          'Taller de carpintería metálica y soldadura para constructoras, instaladores e industria. Documentación CAE al día y comunicación directa con el responsable de cada proyecto.',
+          'Carpintería metálica y soldadura para constructoras, instaladores e industria. Documentación CAE al día y trato directo con el responsable del proyecto.',
       },
       breadcrumb: 'Empresas',
       hero: {
@@ -246,7 +246,7 @@ export const forBusinessTranslations = {
       meta: {
         title: 'Fusteria metàl·lica i soldadura per a empreses a Barcelona',
         description:
-          'Taller de fusteria metàl·lica i soldadura per a constructores, instal·ladors i indústria. Documentació CAE al dia i comunicació directa amb el responsable de cada projecte.',
+          'Fusteria metàl·lica i soldadura per a constructores, instal·ladors i indústria. Documentació CAE al dia i tracte directe amb el responsable del projecte.',
       },
       breadcrumb: 'Empreses',
       hero: {
@@ -488,7 +488,7 @@ export const forBusinessTranslations = {
       meta: {
         title: 'Metalwork and welding for businesses in Barcelona',
         description:
-          'Metalwork and welding workshop for builders, installers and industry. Site documentation up to date and direct communication with the person in charge of each project.',
+          'Metalwork and welding for builders, installers and industry. Site documentation up to date and direct contact with the person in charge of your project.',
       },
       breadcrumb: 'Businesses',
       hero: {

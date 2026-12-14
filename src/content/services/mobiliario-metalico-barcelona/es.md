@@ -5,7 +5,7 @@ locationKey: barcelona
 
 title: 'Mobiliario metálico en Barcelona'
 internalTitle: 'Mobiliario metálico Barcelona'
-description: 'Muebles metálicos a medida en Barcelona para empresas, hostelería, oficinas y viviendas. Trabajamos con diseñadores e interioristas, desde la idea hasta la pieza.'
+description: 'Muebles metálicos a medida en Barcelona para empresas, hostelería, oficinas y viviendas. Trabajamos con diseñadores e interioristas, de la idea a la pieza.'
 localizedSlug: 'mobiliario-metalico-barcelona'
 
 featured: false

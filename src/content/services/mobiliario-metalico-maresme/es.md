@@ -5,7 +5,7 @@ locationKey: maresme
 
 title: 'Mobiliario metálico en el Maresme'
 internalTitle: 'Mobiliario metálico Maresme'
-description: 'Muebles metálicos a medida en el Maresme para empresas, terrazas, jardines y viviendas. Trabajamos con diseñadores e interioristas, desde la idea hasta la pieza.'
+description: 'Muebles metálicos a medida en el Maresme para empresas, terrazas, jardines y viviendas. Trabajamos con diseñadores e interioristas, de la idea a la pieza.'
 localizedSlug: 'mobiliario-metalico-maresme'
 
 featured: false
