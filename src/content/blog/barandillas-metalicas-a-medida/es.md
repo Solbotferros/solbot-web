@@ -1,7 +1,7 @@
 ---
 title: 'Todo lo que debes saber sobre barandillas metálicas a medida'
 localizedSlug: 'barandillas-metalicas-a-medida'
-description: 'Barandillas metálicas a medida: normativa, seguridad y diseños de tendencia en Barcelona y el Maresme.'
+description: 'Qué altura debe tener una barandilla según el CTE, qué más exige la normativa y qué diseños de barandillas metálicas a medida se llevan ahora.'
 
 pubDate: '2026-09-19'
 updatedDate: '2026-09-19'

@@ -1,7 +1,7 @@
 ---
 title: 'Tipos de rejas para ventanas: materiales, estilos y cómo elegir la más adecuada'
 localizedSlug: 'tipos-rejas-ventanas-materiales-estilos'
-description: 'Descubre los principales tipos de rejas para ventanas, sus materiales, acabados y qué debes tener en cuenta para elegir la opción más segura y duradera.'
+description: '¿Fija o abatible? ¿Hierro macizo o tubo hueco? Te explicamos los tipos de rejas para ventanas y en qué fijarte antes de comprarlas o encargarlas a medida.'
 
 pubDate: '2026-05-15'
 updatedDate: '2026-05-15'

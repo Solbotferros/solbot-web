@@ -1,7 +1,7 @@
 ---
 title: 'Types of Window Bars: Materials, Styles and How to Choose the Right One'
 localizedSlug: 'types-window-bars-materials-styles'
-description: 'Discover the main types of window bars, available materials and finishes, and how to choose the safest and most durable option for your home.'
+description: 'Fixed or hinged? Solid iron or hollow tube? The main types of window bars and what to check before buying or ordering them made to measure.'
 
 pubDate: '2026-05-15'
 updatedDate: '2026-05-15'

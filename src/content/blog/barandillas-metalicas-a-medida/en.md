@@ -1,7 +1,7 @@
 ---
 title: 'All you have to know about custom metal railings'
 localizedSlug: 'custom-metal-railings'
-description: 'Custom metal railings: regulations, safety and trending designs in Barcelona and Maresme.'
+description: "How high a railing must be under Spain's building code (CTE), what else the rules require and which custom metal railing designs are in style."
 
 pubDate: '2026-09-19'
 updatedDate: '2026-09-19'

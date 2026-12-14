@@ -1,7 +1,7 @@
 ---
 title: 'Tendencias en escaleras metálicas para viviendas'
 localizedSlug: 'escaleras-metalicas-viviendas-tendencias'
-description: 'Descubre qué diseños, acabados y combinaciones de materiales están marcando tendencia en escaleras metálicas a medida.'
+description: 'Diseños, acabados y materiales que marcan tendencia en escaleras metálicas de interior a medida, y qué tener claro antes de encargar la tuya.'
 
 pubDate: '2026-04-21'
 updatedDate: '2026-04-22'

@@ -1,7 +1,7 @@
 ---
 title: 'Tipus de reixes per a finestres: materials, estils i com triar la més adequada'
 localizedSlug: 'tipus-reixes-finestres-materials-estils'
-description: 'Descobreix els principals tipus de reixes per a finestres, els seus materials i acabats, i què has de tenir en compte per triar l’opció més segura i duradora.'
+description: 'Fixa o abatible? Ferro massís o tub buit? T’expliquem els tipus de reixes per a finestres i què has de mirar abans de comprar-les o encarregar-les a mida.'
 
 pubDate: '2026-05-15'
 updatedDate: '2026-05-15'

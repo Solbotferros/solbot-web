@@ -1,7 +1,7 @@
 ---
 title: 'Tot el que has de saber sobre baranes metàl·liques a mida'
 localizedSlug: 'baranes-metaliques-a-mida'
-description: 'Baranes metàl·liques a mida: normativa, seguretat i dissenys de tendència a Barcelona i el Maresme.'
+description: 'Quina alçada ha de tenir una barana segons el CTE, què més exigeix la normativa i quins dissenys de baranes metàl·liques a mida es porten ara.'
 
 pubDate: '2026-09-19'
 updatedDate: '2026-09-19'

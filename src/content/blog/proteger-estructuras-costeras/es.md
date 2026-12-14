@@ -1,7 +1,7 @@
 ---
 title: 'Cómo proteger estructuras metálicas en zonas costeras como el Maresme'
 localizedSlug: 'proteger-estructuras-metalicas-zonas-costeras-maresme'
-description: 'Descubre cómo evitar la corrosión en rejas, barandillas, pérgolas y otras estructuras metálicas expuestas al salitre y al ambiente marino.'
+description: 'Cómo evitar el óxido y la corrosión en rejas, barandillas, pérgolas y otras estructuras metálicas expuestas al salitre y al ambiente marino.'
 
 pubDate: '2026-05-12'
 updatedDate: '2026-05-12'

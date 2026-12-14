@@ -1,7 +1,7 @@
 ---
 title: 'Tendències en escales metàl·liques per a habitatges'
 localizedSlug: 'escales-metal-liques-habitatges-tendencies'
-description: 'Descobreix quins dissenys, acabats i combinacions de materials estan marcant tendència en escales metàl·liques a mida.'
+description: "Dissenys, acabats i materials que marquen tendència en escales de ferro d'interior a mida, i què cal tenir clar abans d'encarregar la teva."
 
 pubDate: '2026-04-21'
 updatedDate: '2026-04-22'

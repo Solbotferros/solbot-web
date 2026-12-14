@@ -1,7 +1,7 @@
 ---
 title: 'How to Protect Metal Structures in Coastal Areas Like the Maresme'
 localizedSlug: 'protect-metal-structures-coastal-areas-maresme'
-description: 'Learn how to prevent corrosion in railings, gates, pergolas and other metal structures exposed to salt air and marine environments.'
+description: 'How to prevent rust and corrosion on railings, gates, pergolas and other metal structures exposed to salt air and marine environments.'
 
 pubDate: '2026-05-12'
 updatedDate: '2026-05-12'

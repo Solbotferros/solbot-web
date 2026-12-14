@@ -1,7 +1,7 @@
 ---
 title: 'Com protegir estructures metàl·liques en zones costaneres com el Maresme'
 localizedSlug: 'protegir-estructures-metalliques-zones-costaneres-maresme'
-description: 'Descobreix com evitar la corrosió en reixes, baranes, pèrgoles i altres estructures metàl·liques exposades al salnitre i a l’ambient marí.'
+description: 'Com evitar l’òxid i la corrosió en reixes, baranes, pèrgoles i altres estructures metàl·liques exposades al salnitre i a l’ambient marí.'
 
 pubDate: '2026-05-12'
 updatedDate: '2026-05-12'

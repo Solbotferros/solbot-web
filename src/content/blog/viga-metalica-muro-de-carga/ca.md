@@ -1,7 +1,7 @@
 ---
 title: 'Biga metàl·lica per treure un mur de càrrega'
 localizedSlug: 'biga-metallica-treure-mur-de-carrega'
-description: 'Com es col·loca una biga metàl·lica per obrir un mur de càrrega: perfils, recolzaments, posada en càrrega i coordinació a l’obra. Per a reformistes i constructores.'
+description: 'Com es col·loca una biga metàl·lica per obrir un mur de càrrega: perfils, recolzaments, posada en càrrega i coordinació. Per a reformistes i constructores.'
 
 pubDate: '2026-12-14'
 updatedDate: '2026-12-14'
