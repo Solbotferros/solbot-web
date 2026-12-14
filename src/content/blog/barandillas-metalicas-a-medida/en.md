@@ -25,7 +25,7 @@ cta:
   title: 'Request a quote for your custom metal railing'
   description: 'Tell us your idea and we’ll advise you on the best solution for your home, with no obligation.'
 
-seoTitle: 'Metal railing trends for homes | Solbot Ferros'
+seoTitle: 'Custom metal railings in Barcelona | Solbot Ferros'
 noindex: false
 ---
 

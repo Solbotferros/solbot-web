@@ -1,7 +1,8 @@
 ---
 import Pill from '@components/shared/Pill.astro';
 import Layout from '@layouts/Layout.astro';
-import { Image } from 'astro:assets';
+import { Image, getImage } from 'astro:assets';
+import businessInfo from '@lib/business/info';
 
 import ContactCta from '@components/shared/ContactCta.astro';
 import { formatLongDate, useTranslatedPath, useTranslations, type Language } from '@lib/i18n/utils';
@@ -15,6 +16,7 @@ const trPath = useTranslatedPath(lang);
 
 interface Props {
   title: string;
+  seoTitle?: string;
   description?: string;
   pubDate: Date;
   updatedDate?: Date;
@@ -30,6 +32,7 @@ interface Props {
 
 const {
   title,
+  seoTitle,
   description,
   pubDate,
   updatedDate,
@@ -46,6 +49,44 @@ const formattedUpdatedDate =
     ? formatLongDate(updatedDate, Astro.currentLocale as Language)
     : null;
 
+// Structured data (BlogPosting) and social image for the article
+const siteUrl = Astro.site?.origin ?? 'https://www.solbotferros.es';
+const absoluteUrl = (path: string) => (path.startsWith('http') ? path : `${siteUrl}${path}`);
+const socialImage = coverImage
+  ? await getImage({ src: coverImage, format: 'jpg', width: 1200 })
+  : undefined;
+const socialImageUrl = socialImage ? absoluteUrl(socialImage.src) : undefined;
+
+const blogPostingSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BlogPosting',
+  headline: title,
+  description,
+  inLanguage: lang,
+  datePublished: pubDate.toISOString(),
+  dateModified: (updatedDate ?? pubDate).toISOString(),
+  ...(socialImageUrl ? { image: [socialImageUrl] } : {}),
+  ...(tags.length > 0 ? { keywords: tags.join(', ') } : {}),
+  mainEntityOfPage: {
+    '@type': 'WebPage',
+    '@id': `${siteUrl}${Astro.url.pathname}`,
+  },
+  author: {
+    '@type': 'Organization',
+    name: businessInfo.shortName,
+    url: siteUrl,
+  },
+  publisher: {
+    '@type': 'Organization',
+    '@id': `${siteUrl}/#localbusiness`,
+    name: businessInfo.shortName,
+    logo: {
+      '@type': 'ImageObject',
+      url: absoluteUrl(businessInfo.logo),
+    },
+  },
+};
+
 const breadcrumbs = [
   { label: trUI('nav.home'), href: trPath('/') },
   { label: trUI('nav.blog'), href: trPath('/blog') },
@@ -53,7 +94,16 @@ const breadcrumbs = [
 ];
 ---
 
-<Layout title={title} description={description} breadcrumbs={breadcrumbs}>
+<Layout
+  title={seoTitle ?? title}
+  description={description}
+  breadcrumbs={breadcrumbs}
+  type="article"
+  image={socialImageUrl}
+>
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify(blogPostingSchema)} />
+  </Fragment>
   <article class="mx-auto mt-16 max-w-4xl px-8 sm:px-12 lg:px-16">
     <header class="mb-10">
       <div class="text-text-muted mb-6 text-sm">

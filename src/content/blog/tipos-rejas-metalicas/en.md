@@ -25,7 +25,7 @@ cta:
   title: 'Request a Quote for Custom Window Bars'
   description: 'We manufacture fixed and hinged security bars in solid steel with durable finishes and custom designs.'
 
-seoTitle: 'Types of Window Bars and How to Choose the Best Option | Solbot Ferros'
+seoTitle: 'Types of window bars and how to choose | Solbot Ferros'
 noindex: false
 ---
 

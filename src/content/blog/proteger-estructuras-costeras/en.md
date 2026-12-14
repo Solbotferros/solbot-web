@@ -25,7 +25,7 @@ cta:
   title: 'Protect Your Metal Structures from Salt Air'
   description: 'We advise you on galvanizing, powder coating and anti-corrosion treatments so your structures last for many years.'
 
-seoTitle: 'How to Protect Metal Structures in Coastal Areas | Solbot Ferros'
+seoTitle: 'Protecting metal structures from sea salt | Solbot Ferros'
 noindex: false
 ---
 

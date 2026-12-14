@@ -25,7 +25,7 @@ cta:
   title: 'Pide presupuesto para tus rejas a medida'
   description: 'Fabricamos rejas fijas y abatibles en hierro macizo con acabados duraderos y diseños personalizados.'
 
-seoTitle: 'Tipos de rejas para ventanas y cómo elegir la mejor opción | Solbot Ferros'
+seoTitle: 'Tipos de rejas para ventanas y cómo elegir | Solbot Ferros'
 noindex: false
 ---
 

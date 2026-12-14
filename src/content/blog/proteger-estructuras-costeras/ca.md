@@ -25,7 +25,7 @@ cta:
   title: 'Protegeix les teves estructures metàl·liques del salnitre'
   description: 'T’assessorem sobre galvanitzat, lacat i tractaments anticorrosió perquè les teves estructures durin molts anys.'
 
-seoTitle: 'Com protegir estructures metàl·liques en zones costaneres | Solbot Ferros'
+seoTitle: 'Protegir el ferro del salnitre a la costa | Solbot Ferros'
 noindex: false
 ---
 

@@ -25,7 +25,7 @@ cta:
   title: 'Protege tus estructuras metálicas del salitre'
   description: 'Te asesoramos sobre galvanizado, lacado y tratamientos anticorrosión para que tus estructuras duren muchos años.'
 
-seoTitle: 'Cómo proteger estructuras metálicas en zonas costeras | Solbot Ferros'
+seoTitle: 'Proteger estructuras metálicas del salitre | Solbot Ferros'
 noindex: false
 ---
 

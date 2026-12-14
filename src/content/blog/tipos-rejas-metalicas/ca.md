@@ -25,7 +25,7 @@ cta:
   title: 'Demana pressupost per a les teves reixes a mida'
   description: 'Fabriquem reixes fixes i practicables en ferro massís amb acabats duradors i dissenys personalitzats.'
 
-seoTitle: 'Tipus de reixes per a finestres i com triar la millor opció | Solbot Ferros'
+seoTitle: 'Tipus de reixes per a finestres i com triar | Solbot Ferros'
 noindex: false
 ---
 
