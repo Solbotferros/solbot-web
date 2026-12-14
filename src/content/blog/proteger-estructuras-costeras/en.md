@@ -33,6 +33,11 @@ Living near the sea offers many advantages, but it also creates significant chal
 
 The main cause is salt air. In this article, we explain what it is, why it accelerates corrosion, and what solutions are available to ensure your metal structures last for many years.
 
+<div class="not-prose border-border bg-surface-accent my-8 flex flex-col gap-4 rounded-2xl border p-5 sm:flex-row sm:items-center sm:justify-between">
+  <p class="text-text m-0 leading-7 font-medium">Rusty metal structure near the sea? We repair it or make a new one in the Maresme, Barcelona and the Vallès.</p>
+  <a href="/en/contact" class="bg-primary hover:bg-primary-hover text-on-primary inline-flex h-11 shrink-0 items-center justify-center rounded-full px-5 text-sm font-semibold no-underline hover:no-underline" data-umami-event="blog-costa-presupuesto">Request a quote</a>
+</div>
+
 ---
 
 ## Salt Air: Why the Sea Accelerates Corrosion

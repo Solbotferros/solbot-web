@@ -33,6 +33,11 @@ Cuando hablamos de **barandillas**, la seguridad es siempre lo primero. En nuest
 
 En **Solbot Ferros** creemos que una casa sin seguridad no puede ser un hogar. Por eso, cuando fabricamos e instalamos cada **barandilla metálica a medida en Barcelona y el Maresme**, estudiamos tanto el diseño como las características del espacio, el sistema de fijación, los materiales y el acabado final.
 
+<div class="not-prose border-border bg-surface-accent my-8 flex flex-col gap-4 rounded-2xl border p-5 sm:flex-row sm:items-center sm:justify-between">
+  <p class="text-text m-0 leading-7 font-medium">¿Necesitas una barandilla metálica a medida? La fabricamos e instalamos en Barcelona, el Maresme y el Vallès.</p>
+  <a href="/es/contacto" class="bg-primary hover:bg-primary-hover text-on-primary inline-flex h-11 shrink-0 items-center justify-center rounded-full px-5 text-sm font-semibold no-underline hover:no-underline" data-umami-event="blog-barandillas-presupuesto">Pide presupuesto</a>
+</div>
+
 ## Normativa de barandillas en España: ¿qué dice el CTE?
 
 La normativa aplicable a las barandillas en España viene determinada principalmente por el **Código Técnico de la Edificación (CTE)** y, en concreto, por el **Documento Básico DB-SUA, Seguridad de Utilización y Accesibilidad**.

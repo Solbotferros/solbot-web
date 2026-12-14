@@ -33,6 +33,11 @@ Viure a prop del mar té molts avantatges, però també implica reptes important
 
 El principal responsable és el salnitre. En aquest article t’expliquem què és, per què accelera la corrosió i quines solucions existeixen perquè les teves estructures metàl·liques durin molts més anys.
 
+<div class="not-prose border-border bg-surface-accent my-8 flex flex-col gap-4 rounded-2xl border p-5 sm:flex-row sm:items-center sm:justify-between">
+  <p class="text-text m-0 leading-7 font-medium">Estructura metàl·lica rovellada a prop del mar? La reparem o en fabriquem una de nova al Maresme, Barcelona i el Vallès.</p>
+  <a href="/ca/contacte" class="bg-primary hover:bg-primary-hover text-on-primary inline-flex h-11 shrink-0 items-center justify-center rounded-full px-5 text-sm font-semibold no-underline hover:no-underline" data-umami-event="blog-costa-presupuesto">Demana pressupost</a>
+</div>
+
 ---
 
 ## El salnitre: per què el mar accelera la corrosió

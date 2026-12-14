@@ -56,6 +56,11 @@ En molts edificis l’obertura és possible, però depèn de l’estructura exis
 10. [Preguntes freqüents](#preguntes-freqüents)
 11. [Col·locació de bigues a Barcelona, el Maresme i el Vallès](#collocació-de-bigues-metàlliques-a-barcelona-el-maresme-i-el-vallès)
 
+<div class="not-prose border-border bg-surface-accent my-8 flex flex-col gap-4 rounded-2xl border p-5 sm:flex-row sm:items-center sm:justify-between">
+  <p class="text-text m-0 leading-7 font-medium">Sou empresa de reformes o constructora? Subministrem i instal·lem bigues metàl·liques a Barcelona, el Maresme i el Vallès.</p>
+  <a href="/ca/contacte?tipo=empresa" class="bg-primary hover:bg-primary-hover text-on-primary inline-flex h-11 shrink-0 items-center justify-center rounded-full px-5 text-sm font-semibold no-underline hover:no-underline" data-umami-event="blog-viga-presupuesto">Demaneu pressupost</a>
+</div>
+
 ## Primer: segur que és un mur de càrrega?
 
 Algunes pistes ajuden a orientar-se, tot i que cap no serveix per si sola per saber-ho:

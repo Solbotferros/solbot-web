@@ -33,6 +33,11 @@ Vivir cerca del mar tiene muchas ventajas, pero también implica retos important
 
 El principal responsable es el salitre. En este artículo te explicamos qué es, por qué acelera la corrosión y qué soluciones existen para que tus estructuras metálicas duren muchos más años.
 
+<div class="not-prose border-border bg-surface-accent my-8 flex flex-col gap-4 rounded-2xl border p-5 sm:flex-row sm:items-center sm:justify-between">
+  <p class="text-text m-0 leading-7 font-medium">¿Estructura metálica oxidada cerca del mar? La reparamos o fabricamos una nueva en el Maresme, Barcelona y el Vallès.</p>
+  <a href="/es/contacto" class="bg-primary hover:bg-primary-hover text-on-primary inline-flex h-11 shrink-0 items-center justify-center rounded-full px-5 text-sm font-semibold no-underline hover:no-underline" data-umami-event="blog-costa-presupuesto">Pide presupuesto</a>
+</div>
+
 ---
 
 ## El salitre: por qué el mar acelera la corrosión

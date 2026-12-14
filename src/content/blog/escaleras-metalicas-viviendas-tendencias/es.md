@@ -32,6 +32,11 @@ Las escaleras metálicas han dejado de ser un elemento puramente funcional. En l
 
 En este artículo te contamos qué tendencias están marcando el diseño de escaleras metálicas a medida, qué combinaciones de materiales funcionan mejor y qué deberías tener en cuenta si estás pensando en instalar una en tu vivienda en Barcelona, el Maresme o el Vallès.
 
+<div class="not-prose border-border bg-surface-accent my-8 flex flex-col gap-4 rounded-2xl border p-5 sm:flex-row sm:items-center sm:justify-between">
+  <p class="text-text m-0 leading-7 font-medium">¿Pensando en una escalera metálica a medida? La fabricamos e instalamos en Barcelona, el Maresme y el Vallès.</p>
+  <a href="/es/contacto" class="bg-primary hover:bg-primary-hover text-on-primary inline-flex h-11 shrink-0 items-center justify-center rounded-full px-5 text-sm font-semibold no-underline hover:no-underline" data-umami-event="blog-escaleras-presupuesto">Pide presupuesto</a>
+</div>
+
 ---
 
 ## ¿Por qué el hierro y el acero han ganado tanto terreno en las escaleras?

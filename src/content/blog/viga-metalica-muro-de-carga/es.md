@@ -56,6 +56,11 @@ En muchos edificios la apertura es posible, pero depende de la estructura existe
 10. [Preguntas frecuentes](#preguntas-frecuentes)
 11. [Colocación de vigas en Barcelona, el Maresme y el Vallès](#colocación-de-vigas-metálicas-en-barcelona-el-maresme-y-el-vallès)
 
+<div class="not-prose border-border bg-surface-accent my-8 flex flex-col gap-4 rounded-2xl border p-5 sm:flex-row sm:items-center sm:justify-between">
+  <p class="text-text m-0 leading-7 font-medium">¿Sois empresa de reformas o constructora? Suministramos e instalamos vigas metálicas en Barcelona, el Maresme y el Vallès.</p>
+  <a href="/es/contacto?tipo=empresa" class="bg-primary hover:bg-primary-hover text-on-primary inline-flex h-11 shrink-0 items-center justify-center rounded-full px-5 text-sm font-semibold no-underline hover:no-underline" data-umami-event="blog-viga-presupuesto">Pedid presupuesto</a>
+</div>
+
 ## Primero: ¿seguro que es un muro de carga?
 
 Algunas pistas ayudan a orientarse, aunque ninguna sirve por sí sola para saberlo:
