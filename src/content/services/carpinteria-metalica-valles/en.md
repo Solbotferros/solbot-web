@@ -73,7 +73,7 @@ faqs:
   - question: 'Do you travel to the Vallès?'
     answer: 'Yes. The Vallès is one of our regular work areas, together with the Maresme and Barcelona.'
 
-seoTitle: 'Metalwork in the Vallès | Doors, railings and enclosures'
+seoTitle: 'Custom metalwork in the Vallès | Solbot Ferros'
 noindex: false
 ---
 

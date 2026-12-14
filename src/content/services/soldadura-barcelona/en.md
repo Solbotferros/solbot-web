@@ -69,7 +69,7 @@ faqs:
   - question: 'Do you also fabricate new metal parts?'
     answer: 'Yes. In addition to repairs, we fabricate custom metal elements according to measurements, intended use, finish and installation conditions.'
 
-seoTitle: 'Welding in Barcelona | Metal repairs and custom work'
+seoTitle: 'Welding in Barcelona: repairs and custom work | Solbot Ferros'
 noindex: false
 ---
 

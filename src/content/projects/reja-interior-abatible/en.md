@@ -21,6 +21,7 @@ gallery: []
 homePreview: false
 featured: false
 order: 10
+seoTitle: 'Custom hinged window grille in Vilassar de Mar | Solbot Ferros'
 ---
 
 In this project, we carried out the installation of a custom hinged metal security grille for a window located inside a home in Vilassar de Mar.

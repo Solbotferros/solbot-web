@@ -37,6 +37,7 @@ gallery:
 homePreview: true
 featured: true
 order: 2
+seoTitle: 'Custom metal pergola in Sant Fost | Solbot Ferros'
 ---
 
 In this project, we carried out the fabrication and installation of a custom metal pergola for the outdoor patio of a home in Sant Fost de Campsentelles, in the Vallès Oriental.

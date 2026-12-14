@@ -70,7 +70,7 @@ faqs:
   - question: '¿Trabajáis en comunidades o fincas?'
     answer: 'Sí. Realizamos estructuras metálicas para comunidades, viviendas, fincas, accesos y zonas exteriores compartidas.'
 
-seoTitle: 'Estructuras metálicas en el Maresme | Exterior y a medida'
+seoTitle: 'Estructuras metálicas a medida en el Maresme | Solbot Ferros'
 noindex: false
 ---
 

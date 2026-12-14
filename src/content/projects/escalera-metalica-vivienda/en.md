@@ -27,6 +27,7 @@ gallery:
 homePreview: true
 featured: true
 order: 1
+seoTitle: 'Interior metal staircase in Cerdanyola | Solbot Ferros'
 ---
 
 In this project, we carried out the design, fabrication and installation of a custom interior metal staircase for a home in Barcelona.

@@ -27,6 +27,7 @@ gallery: []
 homePreview: false
 featured: false
 order: 9
+seoTitle: 'Ampliación de rampa de parking en Badalona | Solbot Ferros'
 ---
 
 En este proyecto realizamos la instalación de una estructura metálica para la ampliación de una rampa de parking en Badalona.

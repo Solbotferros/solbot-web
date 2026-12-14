@@ -37,6 +37,7 @@ gallery:
 homePreview: true
 featured: true
 order: 2
+seoTitle: 'Pèrgola metàl·lica a mida a Sant Fost | Solbot Ferros'
 ---
 
 En aquest projecte vam realitzar la fabricació i instal·lació d’una pèrgola metàl·lica a mida per al pati exterior d’un habitatge a Sant Fost de Campsentelles, al Vallès Oriental.

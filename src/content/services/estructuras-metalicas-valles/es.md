@@ -73,7 +73,7 @@ faqs:
   - question: '¿Podéis ser nuestro taller habitual?'
     answer: 'Sí. Es justo lo que buscamos: empresas que confíen en nosotros para sus encargos de forma continuada.'
 
-seoTitle: 'Estructuras metálicas en el Vallès | Industria, naves y refuerzos'
+seoTitle: 'Estructuras metálicas a medida en el Vallès | Solbot Ferros'
 noindex: false
 ---
 

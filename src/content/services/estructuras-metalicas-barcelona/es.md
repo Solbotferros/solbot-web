@@ -68,7 +68,7 @@ faqs:
   - question: '¿El montaje se realiza en obra?'
     answer: 'Normalmente fabricamos o preparamos la estructura en taller y realizamos el montaje final en obra para reducir tiempos y mejorar el acabado.'
 
-seoTitle: 'Estructuras metálicas en Barcelona | Fabricación y montaje'
+seoTitle: 'Estructuras metálicas a medida en Barcelona | Solbot Ferros'
 noindex: false
 ---
 

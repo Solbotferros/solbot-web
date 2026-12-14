@@ -21,6 +21,7 @@ gallery: []
 homePreview: false
 featured: false
 order: 10
+seoTitle: 'Reja abatible a medida en Vilassar de Mar | Solbot Ferros'
 ---
 
 En este proyecto realizamos la instalación de una reja metálica abatible a medida para una ventana situada en el interior de una vivienda en Vilassar de Mar.

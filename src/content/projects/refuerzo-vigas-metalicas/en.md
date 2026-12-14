@@ -21,6 +21,7 @@ gallery: []
 homePreview: false
 featured: false
 order: 6
+seoTitle: 'Steel beam reinforcement in a Cabrils home | Solbot Ferros'
 ---
 
 In this project, we carried out the installation of metal beams for the structural reinforcement of a home in Cabrils.

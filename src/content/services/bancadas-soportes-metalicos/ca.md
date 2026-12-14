@@ -50,7 +50,7 @@ faqs:
     answer: 'Sí. Tenim la documentació CAE i PRL al dia, assegurança de responsabilitat civil i experiència amb diverses plataformes de coordinació d’activitats empresarials.'
   - question: 'En quines zones treballeu?'
     answer: 'A Barcelona, el Maresme i el Vallès. Per a projectes grans valorem desplaçar-nos més lluny.'
-seoTitle: 'Bancades i suports metàl·lics a mida a Barcelona | Solbot Ferros'
+seoTitle: 'Bancades i suports metàl·lics a Barcelona | Solbot Ferros'
 noindex: false
 ---
 

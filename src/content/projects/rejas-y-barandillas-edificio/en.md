@@ -21,6 +21,7 @@ gallery: []
 homePreview: false
 featured: false
 order: 3
+seoTitle: 'Building railings and grilles in Badalona | Solbot Ferros'
 ---
 
 In this project, we carried out the fabrication and installation of custom metal railings and security grilles for the façade of a building in Badalona.

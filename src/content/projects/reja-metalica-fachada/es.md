@@ -23,6 +23,7 @@ gallery:
 homePreview: true
 featured: true
 order: 5
+seoTitle: 'Reja de diseño para fachada en Barcelona | Solbot Ferros'
 ---
 
 En este proyecto realizamos la fabricación e instalación de una reja metálica a medida para una fachada en Barcelona.

@@ -33,6 +33,11 @@ Si estás pensando en instalar rejas en casa, es normal que te surjan dudas. ¿E
 
 En esta guía te explicamos de forma clara los principales tipos de rejas para ventanas, sus diferencias y qué aspectos deberías tener en cuenta antes de encargar una reja a medida en Barcelona, el Maresme o el Vallès.
 
+<div class="not-prose border-border bg-surface-accent my-8 flex flex-col gap-4 rounded-2xl border p-5 sm:flex-row sm:items-center sm:justify-between">
+  <p class="text-text m-0 leading-7 font-medium">¿Necesitas rejas a medida? Las fabricamos e instalamos en Barcelona, el Maresme y el Vallès.</p>
+  <a href="/es/contacto" class="bg-primary hover:bg-primary-hover text-on-primary inline-flex h-11 shrink-0 items-center justify-center rounded-full px-5 text-sm font-semibold no-underline hover:no-underline" data-umami-event="blog-rejas-presupuesto">Pide presupuesto</a>
+</div>
+
 ---
 
 ## Tipos de rejas según su sistema de apertura
@@ -50,6 +55,8 @@ Son especialmente recomendables para:
 
 La resistencia de una reja fija depende del grosor del material, de la separación entre barrotes y, sobre todo, de la calidad del sistema de anclaje. Una reja bien fabricada e instalada resulta extremadamente difícil de forzar.
 
+Un ejemplo son las [rejas y barandillas que instalamos en un edificio de Badalona](/es/proyectos/barandillas-rejas-metalicas-edificio-badalona/).
+
 ### Rejas abatibles: seguridad con posibilidad de apertura
 
 Las rejas abatibles incorporan bisagras y cerradura, permitiendo abrirlas desde el interior.
@@ -60,13 +67,13 @@ Son la opción adecuada cuando:
 - Es necesario acceder al exterior.
 - La normativa así lo exige.
 
-Su coste es mayor que el de una reja fija, pero en muchas situaciones es la solución más práctica y segura.
+Su coste es mayor que el de una reja fija, pero en muchas situaciones es la solución más práctica y segura. Puedes ver la [reja abatible a medida que instalamos en una ventana interior de Vilassar de Mar](/es/proyectos/reja-abatible-metalica-ventana-vilassar/).
 
 ### Rejas decorativas: seguridad y diseño en una sola pieza
 
 El hierro permite crear diseños geométricos, curvos, clásicos o contemporáneos totalmente personalizados.
 
-Cuando están bien diseñadas, las rejas decorativas no solo protegen la vivienda, sino que también aportan personalidad a la fachada.
+Cuando están bien diseñadas, las rejas decorativas no solo protegen la vivienda, sino que también aportan personalidad a la fachada, como esta [reja de diseño a medida para una fachada en Barcelona](/es/proyectos/reja-metalica-diseno-fachada-barcelona/).
 
 > La estética no reduce la seguridad cuando la estructura está correctamente dimensionada.
 
@@ -185,7 +192,7 @@ No es lo mismo proteger una planta baja en Mataró, un piso en Alella o una vivi
 
 ## Rejas a medida en Barcelona, Maresme y Vallès
 
-En Solbot Ferros fabricamos rejas metálicas a medida desde nuestro taller en Vilassar de Mar.
+En Solbot Ferros fabricamos rejas metálicas a medida desde nuestro taller en Vilassar de Mar, dentro de nuestro servicio de [carpintería metálica](/es/servicios/carpinteria-metalica/).
 
 Trabajamos con:
 
@@ -194,6 +201,6 @@ Trabajamos con:
 - Diseños personalizados.
 - Instalación profesional.
 
-Atendemos proyectos en Barcelona, Maresme, Vallès Oriental y Vallès Occidental, tanto para particulares como para comunidades, arquitectos y empresas de reformas.
+Atendemos proyectos en [Barcelona](/es/servicios/carpinteria-metalica-barcelona/), el [Maresme](/es/servicios/carpinteria-metalica-maresme/), [Vallès Oriental y Vallès Occidental](/es/servicios/carpinteria-metalica-valles/), tanto para particulares como para comunidades, arquitectos y empresas de reformas.
 
 Si estás pensando en instalar rejas en tu vivienda o local, te ayudamos a definir la solución más segura, duradera y estética para tu proyecto.

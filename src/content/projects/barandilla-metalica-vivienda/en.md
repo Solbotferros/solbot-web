@@ -21,6 +21,7 @@ gallery: []
 homePreview: true
 featured: true
 order: 2
+seoTitle: 'Custom metal balcony railing in Cabrils | Solbot Ferros'
 ---
 
 In this project, we carried out the design, fabrication and installation of a custom metal railing for the balcony of a home in Cabrils.

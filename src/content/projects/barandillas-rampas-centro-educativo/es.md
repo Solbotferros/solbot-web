@@ -25,6 +25,7 @@ gallery:
 homePreview: false
 featured: true
 order: 1
+seoTitle: 'Barandillas para rampas de un colegio en Sant Cugat | Solbot Ferros'
 ---
 
 En este proyecto fabricamos e instalamos las barandillas metálicas de las rampas de acceso del European International School of Barcelona, en Sant Cugat del Vallès: la rampa que lleva hasta la entrada principal y la que baja hacia la zona de aparcamiento.

@@ -68,7 +68,7 @@ faqs:
   - question: 'El muntatge es fa en obra?'
     answer: 'Normalment fabriquem o preparem l’estructura al taller i realitzem el muntatge final en obra per reduir temps i millorar l’acabat.'
 
-seoTitle: 'Estructures metàl·liques a Barcelona | Fabricació i muntatge'
+seoTitle: 'Estructures metàl·liques a mida a Barcelona | Solbot Ferros'
 noindex: false
 ---
 

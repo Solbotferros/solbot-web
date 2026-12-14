@@ -10,7 +10,7 @@ import { whyUsTranslations } from './whyUs';
 export const homeTranslations = {
   es: {
     home: {
-      title: 'Herrería y estructuras metálicas a medida en Barcelona',
+      title: 'Herrería y estructuras metálicas en Barcelona',
       description:
         'Estructuras metálicas, refuerzos, puertas, rejas, barandillas y mobiliario a medida para empresas, industria y viviendas en Barcelona, Maresme y Vallès.',
 
@@ -27,7 +27,7 @@ export const homeTranslations = {
 
   ca: {
     home: {
-      title: 'Ferreria i estructures metàl·liques a mida a Barcelona',
+      title: 'Ferreria i estructures metàl·liques a Barcelona',
       description:
         'Estructures metàl·liques, reforços, portes, reixes, baranes i mobiliari a mida per a empreses, indústria i habitatges a Barcelona, Maresme i Vallès.',
 
@@ -44,7 +44,7 @@ export const homeTranslations = {
 
   en: {
     home: {
-      title: 'Custom metalwork and metal structures in Barcelona',
+      title: 'Metalwork and metal structures in Barcelona',
       description:
         'Custom metal structures, reinforcement, gates, railings and furniture for companies, industry and homes in Barcelona, the Maresme and the Vallès.',
 

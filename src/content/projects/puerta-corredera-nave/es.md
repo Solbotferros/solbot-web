@@ -25,6 +25,7 @@ gallery:
 homePreview: false
 featured: true
 order: 2
+seoTitle: 'Puerta corredera para nave en Vilassar de Mar | Solbot Ferros'
 ---
 
 Para una empresa de Vilassar de Mar que necesitaba cerrar el acceso a su nave, fabricamos e instalamos una puerta corredera metálica a medida, de grandes dimensiones.

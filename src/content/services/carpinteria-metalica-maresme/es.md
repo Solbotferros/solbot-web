@@ -70,7 +70,7 @@ faqs:
   - question: '¿Podéis reparar una reja o barandilla deteriorada?'
     answer: 'Sí. Revisamos el estado del elemento y valoramos si conviene reparar, reforzar, sustituir una parte o fabricar una pieza nueva.'
 
-seoTitle: 'Carpintería metálica en el Maresme | Exterior y a medida'
+seoTitle: 'Carpintería metálica a medida en el Maresme | Solbot Ferros'
 noindex: false
 ---
 

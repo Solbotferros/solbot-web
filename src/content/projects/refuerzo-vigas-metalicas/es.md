@@ -21,6 +21,7 @@ gallery: []
 homePreview: false
 featured: false
 order: 6
+seoTitle: 'Refuerzo con vigas metálicas en Cabrils | Solbot Ferros'
 ---
 
 En este proyecto realizamos la instalación de vigas metálicas para el refuerzo estructural de una vivienda en Cabrils.

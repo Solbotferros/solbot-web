@@ -21,6 +21,7 @@ gallery: []
 homePreview: false
 featured: false
 order: 3
+seoTitle: 'Reixes i baranes per a edifici a Badalona | Solbot Ferros'
 ---
 
 En aquest projecte vam realitzar la fabricació i instal·lació de baranes i reixes metàl·liques a mida per a la façana d’un edifici a Badalona.

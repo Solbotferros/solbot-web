@@ -21,6 +21,7 @@ gallery: []
 homePreview: true
 featured: true
 order: 2
+seoTitle: 'Barandilla metálica para balcón en Cabrils | Solbot Ferros'
 ---
 
 En este proyecto realizamos el diseño, fabricación e instalación de una barandilla metálica a medida para el balcón de una vivienda en Cabrils.

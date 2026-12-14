@@ -68,7 +68,7 @@ faqs:
   - question: 'Is the installation carried out on site?'
     answer: 'Usually, we fabricate or prepare the structure in the workshop and carry out the final installation on site to reduce time and improve the finish.'
 
-seoTitle: 'Metal structures in Barcelona | Fabrication and installation'
+seoTitle: 'Custom metal structures in Barcelona | Solbot Ferros'
 noindex: false
 ---
 

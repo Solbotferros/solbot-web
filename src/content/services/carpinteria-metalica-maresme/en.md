@@ -70,7 +70,7 @@ faqs:
   - question: 'Can you repair a damaged grille or railing?'
     answer: 'Yes. We inspect the condition of the element and assess whether it is better to repair it, reinforce it, replace part of it or fabricate a new piece.'
 
-seoTitle: 'Metalwork in the Maresme | Outdoor and custom-made'
+seoTitle: 'Custom metalwork in the Maresme | Solbot Ferros'
 noindex: false
 ---
 

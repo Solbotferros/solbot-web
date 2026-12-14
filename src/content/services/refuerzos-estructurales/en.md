@@ -54,7 +54,7 @@ faqs:
     answer: 'Yes. Usually through the renovation company, architect or property manager in charge of the work, although we also work directly for private clients.'
   - question: 'Which areas do you cover?'
     answer: 'Barcelona, the Maresme and the Vallès. For large projects we consider travelling further.'
-seoTitle: 'Structural steel reinforcement and beams in Barcelona | Solbot Ferros'
+seoTitle: 'Structural steel reinforcement in Barcelona | Solbot Ferros'
 noindex: false
 ---
 

@@ -21,6 +21,7 @@ gallery: []
 homePreview: true
 featured: true
 order: 2
+seoTitle: 'Barana metàl·lica per a balcó a Cabrils | Solbot Ferros'
 ---
 
 En aquest projecte vam realitzar el disseny, la fabricació i la instal·lació d’una barana metàl·lica a mida per al balcó d’un habitatge a Cabrils.

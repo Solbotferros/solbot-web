@@ -23,6 +23,7 @@ gallery:
 homePreview: true
 featured: true
 order: 5
+seoTitle: 'Custom design façade grille in Barcelona | Solbot Ferros'
 ---
 
 In this project, we carried out the fabrication and installation of a custom metal security grille for a façade in Barcelona.

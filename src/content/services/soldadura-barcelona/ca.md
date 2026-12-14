@@ -69,7 +69,7 @@ faqs:
   - question: 'També fabriqueu peces metàl·liques noves?'
     answer: 'Sí. A més de reparacions, fabriquem elements metàl·lics a mida segons les mesures, l’ús previst, l’acabat i les condicions d’instal·lació.'
 
-seoTitle: 'Soldadura a Barcelona | Reparacions metàl·liques i treballs a mida'
+seoTitle: 'Soldadura a Barcelona: reparació i a mida | Solbot Ferros'
 noindex: false
 ---
 

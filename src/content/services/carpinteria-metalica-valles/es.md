@@ -73,7 +73,7 @@ faqs:
   - question: '¿Os desplazáis al Vallès?'
     answer: 'Sí. El Vallès es una de nuestras zonas de trabajo habituales, junto con el Maresme y Barcelona.'
 
-seoTitle: 'Carpintería metálica en el Vallès | Puertas, barandillas y cerramientos'
+seoTitle: 'Carpintería metálica a medida en el Vallès | Solbot Ferros'
 noindex: false
 ---
 

@@ -54,7 +54,7 @@ faqs:
     answer: 'Sí. Normalmente a través de la empresa de reformas, el arquitecto o el administrador de fincas que lleva la obra, aunque también trabajamos directamente para particulares.'
   - question: '¿En qué zonas trabajáis?'
     answer: 'En Barcelona, el Maresme y el Vallès. Para proyectos grandes valoramos desplazarnos más lejos.'
-seoTitle: 'Refuerzos estructurales metálicos y vigas en Barcelona | Solbot Ferros'
+seoTitle: 'Vigas y refuerzos estructurales en Barcelona | Solbot Ferros'
 noindex: false
 ---
 

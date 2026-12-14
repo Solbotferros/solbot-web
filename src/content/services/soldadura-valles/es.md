@@ -72,7 +72,7 @@ faqs:
   - question: '¿Os desplazáis al Vallès?'
     answer: 'Sí. El Vallès es una de nuestras zonas de trabajo habituales, junto con el Maresme y Barcelona.'
 
-seoTitle: 'Soldadura en el Vallès | Soldadura en obra y estructural'
+seoTitle: 'Soldadura en obra y estructural en el Vallès | Solbot Ferros'
 noindex: false
 ---
 

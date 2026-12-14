@@ -73,7 +73,7 @@ faqs:
   - question: 'Us desplaceu al Vallès?'
     answer: 'Sí. El Vallès és una de les nostres zones de treball habituals, juntament amb el Maresme i Barcelona.'
 
-seoTitle: 'Fusteria metàl·lica al Vallès | Portes, baranes i tancaments'
+seoTitle: 'Fusteria metàl·lica a mida al Vallès | Solbot Ferros'
 noindex: false
 ---
 

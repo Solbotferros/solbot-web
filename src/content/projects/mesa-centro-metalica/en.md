@@ -21,6 +21,7 @@ gallery: []
 homePreview: false
 featured: true
 order: 4
+seoTitle: 'Custom metal coffee table in El Masnou | Solbot Ferros'
 ---
 
 In this project, we fabricated a custom metal coffee table for a home in El Masnou.

@@ -72,7 +72,7 @@ faqs:
   - question: 'Do you travel to the Vallès?'
     answer: 'Yes. The Vallès is one of our regular work areas, together with the Maresme and Barcelona.'
 
-seoTitle: 'Welding in the Vallès | On-site and structural welding'
+seoTitle: 'On-site and structural welding in the Vallès | Solbot Ferros'
 noindex: false
 ---
 

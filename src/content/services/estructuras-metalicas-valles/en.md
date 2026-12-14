@@ -73,7 +73,7 @@ faqs:
   - question: 'Can you be our regular workshop?'
     answer: 'Yes. That is exactly what we are looking for: companies that trust us with their work on an ongoing basis.'
 
-seoTitle: 'Metal structures in the Vallès | Industry, warehouses and reinforcement'
+seoTitle: 'Custom metal structures in the Vallès | Solbot Ferros'
 noindex: false
 ---
 

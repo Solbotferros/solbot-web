@@ -99,6 +99,8 @@ const projects = defineCollection({
       homePreview: z.boolean().default(false),
       featured: z.boolean().default(false),
       order: z.number().default(999),
+
+      seoTitle: z.string().optional(),
     }),
 });
 

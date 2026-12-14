@@ -21,6 +21,7 @@ gallery: []
 homePreview: false
 featured: false
 order: 3
+seoTitle: 'Rejas y barandillas para edificio en Badalona | Solbot Ferros'
 ---
 
 En este proyecto realizamos la fabricación e instalación de barandillas y rejas metálicas a medida para la fachada de un edificio en Badalona.

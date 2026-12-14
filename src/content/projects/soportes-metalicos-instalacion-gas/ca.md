@@ -29,6 +29,7 @@ gallery:
 homePreview: true
 featured: true
 order: 0
+seoTitle: 'Suports i bancades per a instal·lació de gas | Solbot Ferros'
 ---
 
 En aquest projecte vam fabricar al nostre taller de Vilassar de Mar un conjunt de suports i bancades metàl·liques per a una instal·lació de gas industrial. Vam treballar com a subcontracta de l'empresa instal·ladora, que s'encarregava del muntatge de la instal·lació.

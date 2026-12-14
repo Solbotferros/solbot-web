@@ -25,6 +25,7 @@ gallery:
 homePreview: false
 featured: true
 order: 2
+seoTitle: 'Porta corredissa per a nau a Vilassar de Mar | Solbot Ferros'
 ---
 
 Per a una empresa de Vilassar de Mar que necessitava tancar l'accés a la seva nau, vam fabricar i instal·lar una porta corredissa metàl·lica a mida, de grans dimensions.
