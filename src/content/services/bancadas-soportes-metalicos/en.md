@@ -64,7 +64,7 @@ We mainly do this work for installers, industry and construction companies that 
 
 You send us drawings, sketches or measurements and we fabricate in our workshop in Vilassar de Mar: cutting and [welding](/en/services/welding/). When the job requires it, we also position the parts and anchor them.
 
-You talk directly to the workshop manager, who is the person who fabricates and installs. Questions get answered quickly and nothing gets lost along the way.
+You talk directly to the person in charge of your project, who follows the part from the workshop to installation. Questions get answered quickly and nothing gets lost along the way.
 
 ## A real example
 

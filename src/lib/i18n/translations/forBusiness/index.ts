@@ -4,21 +4,21 @@ export const forBusinessTranslations = {
       meta: {
         title: 'Carpintería metálica y soldadura para empresas en Barcelona',
         description:
-          'Taller de carpintería metálica y soldadura para constructoras, instaladores e industria. Documentación CAE al día y trato directo con el jefe de taller.',
+          'Taller de carpintería metálica y soldadura para constructoras, instaladores e industria. Documentación CAE al día y comunicación directa con el responsable de cada proyecto.',
       },
       breadcrumb: 'Empresas',
       hero: {
         eyebrow: 'Para empresas',
         title: 'Vuestro taller de carpintería metálica y soldadura de confianza',
         subtitle:
-          'Para constructoras, instaladores, administradores de fincas e industria en Barcelona, Maresme y Vallès. Llegamos a obra con toda la documentación al día y habláis directamente con el jefe de taller y el responsable de vuestro proyecto, sin comerciales ni intermediarios.',
+          'Para constructoras, instaladores, administradores de fincas e industria en Barcelona, Maresme y Vallès. Llegamos a obra con toda la documentación al día y habláis directamente con el responsable de vuestro proyecto, sin comerciales ni intermediarios.',
         primaryCta: 'Pide presupuesto',
         secondaryCta: 'Ver trabajos realizados',
         imageAlt:
           'Refuerzo estructural metálico con viga y pilar en la rampa de un párking en Badalona',
         highlights: [
           'Documentación CAE y PRL al día',
-          'Trato directo con el jefe de taller',
+          'Comunicación directa con el responsable de cada proyecto',
           'Seguro de responsabilidad civil',
           'Solo plazos que podemos cumplir',
         ],
@@ -41,7 +41,7 @@ export const forBusinessTranslations = {
           {
             title: 'Habláis con quien hace el trabajo',
             description:
-              'Sin comerciales ni intermediarios. Tratáis directamente con el jefe de taller y con el responsable de vuestro proyecto, desde el presupuesto hasta el montaje. Las dudas técnicas se resuelven en el momento, con quien conoce la pieza.',
+              'Sin comerciales ni intermediarios. Tratáis directamente con el responsable de vuestro proyecto, desde el presupuesto hasta el montaje. Las dudas técnicas se resuelven en el momento, con quien conoce la pieza.',
             points: [
               'Un responsable para cada proyecto, de principio a fin',
               'Comunicación directa por teléfono, WhatsApp o correo',
@@ -197,7 +197,7 @@ export const forBusinessTranslations = {
           {
             question: '¿Con quién hablaremos durante el proyecto?',
             answer:
-              'Directamente con el jefe de taller y con el responsable de vuestro proyecto. Sin comerciales ni intermediarios: siempre sabéis a quién llamar y habláis con quien conoce vuestro trabajo.',
+              'Directamente con el responsable de vuestro proyecto. Sin comerciales ni intermediarios: siempre sabéis a quién llamar y habláis con quien conoce vuestro trabajo.',
           },
           {
             question: '¿Cumplís los plazos?',
@@ -246,21 +246,21 @@ export const forBusinessTranslations = {
       meta: {
         title: 'Fusteria metàl·lica i soldadura per a empreses a Barcelona',
         description:
-          'Taller de fusteria metàl·lica i soldadura per a constructores, instal·ladors i indústria. Documentació CAE al dia i tracte directe amb el cap de taller.',
+          'Taller de fusteria metàl·lica i soldadura per a constructores, instal·ladors i indústria. Documentació CAE al dia i comunicació directa amb el responsable de cada projecte.',
       },
       breadcrumb: 'Empreses',
       hero: {
         eyebrow: 'Per a empreses',
         title: 'El vostre taller de fusteria metàl·lica i soldadura de confiança',
         subtitle:
-          "Per a constructores, instal·ladors, administradors de finques i indústria a Barcelona, Maresme i Vallès. Arribem a l'obra amb tota la documentació al dia i parleu directament amb el cap de taller i el responsable del vostre projecte, sense comercials ni intermediaris.",
+          "Per a constructores, instal·ladors, administradors de finques i indústria a Barcelona, Maresme i Vallès. Arribem a l'obra amb tota la documentació al dia i parleu directament amb el responsable del vostre projecte, sense comercials ni intermediaris.",
         primaryCta: 'Demana pressupost',
         secondaryCta: 'Veure treballs realitzats',
         imageAlt:
           "Reforç estructural metàl·lic amb biga i pilar a la rampa d'un pàrquing a Badalona",
         highlights: [
           'Documentació CAE i PRL al dia',
-          'Tracte directe amb el cap de taller',
+          'Comunicació directa amb el responsable de cada projecte',
           'Assegurança de responsabilitat civil',
           'Només terminis que podem complir',
         ],
@@ -283,7 +283,7 @@ export const forBusinessTranslations = {
           {
             title: 'Parleu amb qui fa la feina',
             description:
-              'Sense comercials ni intermediaris. Tracteu directament amb el cap de taller i amb el responsable del vostre projecte, des del pressupost fins al muntatge. Els dubtes tècnics es resolen al moment, amb qui coneix la peça.',
+              'Sense comercials ni intermediaris. Tracteu directament amb el responsable del vostre projecte, des del pressupost fins al muntatge. Els dubtes tècnics es resolen al moment, amb qui coneix la peça.',
             points: [
               'Un responsable per a cada projecte, de principi a fi',
               'Comunicació directa per telèfon, WhatsApp o correu',
@@ -439,7 +439,7 @@ export const forBusinessTranslations = {
           {
             question: 'Amb qui parlarem durant el projecte?',
             answer:
-              'Directament amb el cap de taller i amb el responsable del vostre projecte. Sense comercials ni intermediaris: sempre sabeu a qui trucar i parleu amb qui coneix la vostra feina.',
+              'Directament amb el responsable del vostre projecte. Sense comercials ni intermediaris: sempre sabeu a qui trucar i parleu amb qui coneix la vostra feina.',
           },
           {
             question: 'Compliu els terminis?',
@@ -488,21 +488,21 @@ export const forBusinessTranslations = {
       meta: {
         title: 'Metalwork and welding for businesses in Barcelona',
         description:
-          'Metalwork and welding workshop for builders, installers and industry. Site documentation up to date and direct contact with the workshop manager.',
+          'Metalwork and welding workshop for builders, installers and industry. Site documentation up to date and direct communication with the person in charge of each project.',
       },
       breadcrumb: 'Businesses',
       hero: {
         eyebrow: 'For businesses',
         title: 'Your trusted metalwork and welding workshop',
         subtitle:
-          'For building contractors, installers, property managers and industry in Barcelona, Maresme and Vallès. We arrive on site with all documentation up to date, and you deal directly with the workshop manager and the person in charge of your project, with no sales reps or intermediaries.',
+          'For building contractors, installers, property managers and industry in Barcelona, Maresme and Vallès. We arrive on site with all documentation up to date, and you deal directly with the person in charge of your project, with no sales reps or intermediaries.',
         primaryCta: 'Request a quote',
         secondaryCta: 'View completed work',
         imageAlt:
           'Structural steel reinforcement with beam and column on a car park ramp in Badalona',
         highlights: [
           'Site safety documentation up to date',
-          'Direct contact with the workshop manager',
+          'Direct communication with the person in charge of each project',
           'Public liability insurance',
           'Only deadlines we can meet',
         ],
@@ -525,7 +525,7 @@ export const forBusinessTranslations = {
           {
             title: 'You talk to the people doing the work',
             description:
-              'No sales reps, no intermediaries. You deal directly with the workshop manager and the person in charge of your project, from the quote to installation. Technical questions get answered on the spot by someone who knows the part.',
+              'No sales reps, no intermediaries. You deal directly with the person in charge of your project, from the quote to installation. Technical questions get answered on the spot by someone who knows the part.',
             points: [
               'One person in charge of each project, start to finish',
               'Direct contact by phone, WhatsApp or email',
@@ -680,7 +680,7 @@ export const forBusinessTranslations = {
           {
             question: 'Who will we deal with during the project?',
             answer:
-              'Directly with the workshop manager and the person in charge of your project. No sales reps or intermediaries: you always know who to call, and you speak to someone who knows your job.',
+              'Directly with the person in charge of your project. No sales reps or intermediaries: you always know who to call, and you speak to someone who knows your job.',
           },
           {
             question: 'Do you meet deadlines?',

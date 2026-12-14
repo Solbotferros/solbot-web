@@ -3,9 +3,9 @@ type: service-location
 serviceKey: metalwork
 locationKey: barcelona
 
-title: 'Carpintería metálica en Barcelona'
+title: 'Carpintería metálica de hierro en Barcelona'
 internalTitle: 'Carpintería metálica Barcelona'
-description: 'Carpintería metálica en Barcelona: rejas, barandillas, puertas, cerramientos, escaleras y elementos metálicos a medida para viviendas, comunidades y negocios.'
+description: 'Herrería y carpintería metálica de hierro en Barcelona: rejas, barandillas, puertas, cerramientos y escaleras a medida para viviendas, comunidades y negocios.'
 localizedSlug: 'carpinteria-metalica-barcelona'
 
 featured: false
@@ -15,7 +15,7 @@ draft: false
 coverImage: '../carpinteria-metalica/cover.webp'
 coverAlt: 'Trabajo de carpintería metálica a medida instalado en una vivienda'
 
-intro: 'En Solbot Ferros realizamos trabajos de carpintería metálica en Barcelona para viviendas, comunidades, locales comerciales, empresas de reformas y profesionales de la construcción. Fabricamos piezas a medida en hierro y acero, cuidando tanto la resistencia como el acabado final.'
+intro: 'En Solbot Ferros realizamos trabajos de carpintería metálica en Barcelona para viviendas, comunidades, locales comerciales, empresas de reformas y profesionales de la construcción. Fabricamos piezas a medida en hierro y acero, cuidando tanto la resistencia como el acabado final. También trabajamos con arquitectos, diseñadores e interioristas.'
 
 approach:
   title: 'Carpintería metálica a medida y bien resuelta'
@@ -68,7 +68,7 @@ faqs:
   - question: '¿También hacéis reparaciones?'
     answer: 'Sí. Podemos reparar, reforzar, modificar o sustituir elementos metálicos existentes.'
 
-seoTitle: 'Carpintería metálica en Barcelona | Rejas, puertas y barandillas'
+seoTitle: 'Carpintería metálica de hierro en Barcelona | Solbot Ferros'
 noindex: false
 ---
 

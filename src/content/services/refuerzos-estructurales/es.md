@@ -49,7 +49,7 @@ faqs:
   - question: '¿Soldáis en obra?'
     answer: 'Sí. Fabricamos en taller todo lo que se puede y soldamos en obra lo que tiene que quedar unido a la estructura existente o a la cimentación.'
   - question: '¿Trabajáis para constructoras y empresas de reformas?'
-    answer: 'Sí. Tenemos la documentación CAE y PRL al día, seguro de responsabilidad civil y trato directo con el jefe de taller.'
+    answer: 'Sí. Tenemos la documentación CAE y PRL al día, seguro de responsabilidad civil y comunicación directa con el responsable de cada proyecto.'
   - question: '¿Trabajáis en viviendas?'
     answer: 'Sí. Normalmente a través de la empresa de reformas, el arquitecto o el administrador de fincas que lleva la obra, aunque también trabajamos directamente para particulares.'
   - question: '¿En qué zonas trabajáis?'

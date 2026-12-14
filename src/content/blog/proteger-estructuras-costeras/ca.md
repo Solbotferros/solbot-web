@@ -119,6 +119,6 @@ Amb un bon disseny, tractaments anticorrosió adequats i un manteniment bàsic, 
 
 ## Protecció d’estructures metàl·liques al Maresme, Barcelona i el Vallès
 
-A Solbot Ferros, amb taller a Vilassar de Mar, fabriquem i mantenim estructures metàl·liques dissenyades específicament per resistir l’ambient costaner.
+A Solbot Ferros, amb taller a Vilassar de Mar, fabriquem i mantenim [estructures metàl·liques al Maresme](/ca/serveis/estructures-metalliques-maresme/) dissenyades específicament per resistir l’ambient costaner.
 
 Si tens una estructura metàl·lica exposada al salnitre o estàs pensant a instal·lar-ne una de nova, t’ajudem a trobar la solució més adequada.

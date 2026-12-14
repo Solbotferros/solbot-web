@@ -160,6 +160,6 @@ Trabajamos con:
 - Lacados al horno
 - Reparación y restauración de estructuras oxidadas
 
-Ofrecemos nuestros servicios en el Maresme, Barcelona y Vallès, asesorando a particulares, comunidades, arquitectos y empresas para garantizar estructuras resistentes y duraderas.
+Ofrecemos nuestros servicios de [estructuras metálicas en el Maresme](/es/servicios/estructuras-metalicas-maresme/), Barcelona y Vallès, asesorando a particulares, comunidades, arquitectos y empresas para garantizar estructuras resistentes y duraderas.
 
 Si tienes una estructura metálica expuesta al salitre o estás pensando en instalar una nueva, podemos ayudarte a elegir la solución más adecuada para tu caso.

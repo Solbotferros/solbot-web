@@ -43,7 +43,7 @@ cta:
   title: 'Vols fabricar mobiliari metàl·lic a mida?'
   description: Explica’ns quina peça necessites i t’ajudarem a definir materials, mides i acabats.
 
-seoTitle: 'Mobiliari metàl·lic a mida a Barcelona | Solbot Ferros'
+seoTitle: 'Mobiliari i mobles metàl·lics a mida | Solbot Ferros'
 
 noindex: false
 ---
@@ -52,7 +52,7 @@ noindex: false
 
 A Solbot Ferros fabriquem mobiliari metàl·lic a mida per a interiors, exteriors, espais d’hostaleria, negocis i habitatges. Creem peces funcionals, resistents i adaptades a l’estil i les necessitats de cada espai.
 
-Treballem amb ferro, acer i combinacions amb fusta per fabricar taules, prestatgeries, separadors d’ambient, barres, bancs, barbacoes, jardineres, bústies i cartelleria metàl·lica.
+Treballem amb ferro, acer i combinacions amb fusta per fabricar taules, prestatgeries, separadors d’ambient, tamborets, bancs, barbacoes, jardineres, bústies i cartelleria metàl·lica.
 
 ## Mobles metàl·lics de disseny
 
@@ -60,11 +60,15 @@ El mobiliari metàl·lic permet crear peces duradores, amb línies netes i un al
 
 Cada peça es dissenya segons l’espai disponible, l’ús previst, les càrregues que ha de suportar i l’acabat final desitjat.
 
-## Mobiliari per a hostaleria i negocis
+## Mobles metàl·lics per a empreses, hostaleria i comerços
 
-També treballem per a bars, restaurants, terrasses, comerços i espais professionals. Fabriquem barres, taules, tamborets, prestatgeries, separadors i cartelleria metàl·lica corporativa.
+També treballem per a bars, restaurants, terrasses, comerços i espais professionals. Fabriquem taules, tamborets, taulells, expositors, prestatgeries, separadors i cartelleria metàl·lica corporativa. També fem taules, tamborets, taulells i expositors, i peces en sèrie per a cadenes i franquícies amb el mateix acabat a tots els locals.
 
 Aquestes peces han de combinar resistència, facilitat de manteniment i coherència estètica amb la identitat del negoci.
+
+## Treballem amb dissenyadors i interioristes
+
+Ho dissenyem amb tu o amb el teu interiorista. Col·laborem amb interioristes, dissenyadors, arquitectes i estudis de disseny: fabriquem a partir dels vostres plànols o desenvolupem la peça junts perquè el moble sigui fidel al disseny i aguanti l’ús diari.
 
 ## Servei a Barcelona, Maresme i Vallès
 

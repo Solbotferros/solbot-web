@@ -81,7 +81,7 @@ noindex: false
 
 En Solbot Ferros fabricamos e instalamos carpintería metálica en el Vallès: puertas para naves, barandillas, rejas, escaleras, vallados y cerramientos. Trabajamos en hierro y acero, en nuestro taller de Vilassar de Mar, y montamos con el mismo equipo.
 
-Trabajamos para constructoras, administradores de fincas, centros educativos, industria y particulares, siempre con trato directo con el jefe de taller.
+Trabajamos para constructoras, administradores de fincas, centros educativos, industria y particulares, siempre con comunicación directa con el responsable de cada proyecto.
 
 ## Algunos trabajos en el Vallès
 

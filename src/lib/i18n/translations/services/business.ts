@@ -114,7 +114,7 @@ export const serviceBusinessTranslations: Record<'es' | 'ca' | 'en', ServiceBusi
         description:
           'Fabricamos piezas resistentes para bares, restaurantes, comercios y espacios profesionales, con un acabado coherente con la imagen de cada negocio.',
         jobs: [
-          'Barras, mesas y taburetes para hostelería',
+          'Mesas, taburetes y mostradores para hostelería',
           'Estanterías y separadores para comercios',
           'Cartelería metálica corporativa',
           'Mobiliario para terrazas',
@@ -206,7 +206,7 @@ export const serviceBusinessTranslations: Record<'es' | 'ca' | 'en', ServiceBusi
         description:
           'Fabriquem peces resistents per a bars, restaurants, comerços i espais professionals, amb un acabat coherent amb la imatge de cada negoci.',
         jobs: [
-          'Barres, taules i tamborets per a hostaleria',
+          'Taules, tamborets i taulells per a hostaleria',
           'Prestatgeries i separadors per a comerços',
           'Retolació metàl·lica corporativa',
           'Mobiliari per a terrasses',
@@ -298,7 +298,7 @@ export const serviceBusinessTranslations: Record<'es' | 'ca' | 'en', ServiceBusi
         description:
           'We make sturdy pieces for bars, restaurants, shops and professional spaces, with a finish that fits each business’s image.',
         jobs: [
-          'Bars, tables and stools for hospitality',
+          'Tables, stools and counters for hospitality',
           'Shelving and dividers for shops',
           'Corporate metal signage',
           'Furniture for terraces',

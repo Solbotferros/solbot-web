@@ -1,4 +1,5 @@
 ---
+import { getProjectZoneKeys } from '@lib/content/location';
 import { getEntryLang } from '@lib/content/entries';
 import { useTranslatedPath, useTranslations, type Language } from '@lib/i18n/utils';
 import { ArrowRight } from '@lucide/astro';
@@ -26,16 +27,17 @@ const sameLangServices = services.filter(
   (entry) => getEntryLang(entry) === lang && !entry.data.draft,
 );
 
-const projectLocationKey = project.data.location?.slug;
+const projectZoneKeys = getProjectZoneKeys(project.data.location);
 
 const findBestServiceEntry = (serviceKey: string) => {
   const localizedMatch =
-    projectLocationKey &&
+    projectZoneKeys.length > 0 &&
     sameLangServices.find(
       (entry) =>
         entry.data.type === 'service-location' &&
         entry.data.serviceKey === serviceKey &&
-        entry.data.locationKey === projectLocationKey,
+        !!entry.data.locationKey &&
+        projectZoneKeys.includes(entry.data.locationKey),
     );
 
   if (localizedMatch) return localizedMatch;

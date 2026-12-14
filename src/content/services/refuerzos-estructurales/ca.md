@@ -49,7 +49,7 @@ faqs:
   - question: 'Soldeu a l’obra?'
     answer: 'Sí. Fabriquem al taller tot el que es pot i soldem a l’obra el que ha de quedar unit a l’estructura existent o a la fonamentació.'
   - question: 'Treballeu per a constructores i empreses de reformes?'
-    answer: 'Sí. Tenim la documentació CAE i PRL al dia, assegurança de responsabilitat civil i tracte directe amb el cap de taller.'
+    answer: 'Sí. Tenim la documentació CAE i PRL al dia, assegurança de responsabilitat civil i comunicació directa amb el responsable de cada projecte.'
   - question: 'Treballeu en habitatges?'
     answer: 'Sí. Normalment a través de l’empresa de reformes, l’arquitecte o l’administrador de finques que porta l’obra, tot i que també treballem directament per a particulars.'
   - question: 'En quines zones treballeu?'

@@ -3,9 +3,9 @@ type: service-location
 serviceKey: metalwork
 locationKey: barcelona
 
-title: 'Metalwork in Barcelona'
+title: 'Iron and steel metalwork in Barcelona'
 internalTitle: 'Carpintería metálica Barcelona'
-description: 'Metalwork in Barcelona for grilles, railings, doors, enclosures, staircases and custom metal elements for homes, residential communities and businesses.'
+description: 'Iron and steel metalwork in Barcelona: custom window bars, railings, doors, enclosures and staircases for homes, communities and businesses.'
 localizedSlug: 'metalwork-barcelona'
 
 featured: false
@@ -15,7 +15,7 @@ draft: false
 coverImage: '../carpinteria-metalica/cover.webp'
 coverAlt: 'Custom metalwork installed in a home'
 
-intro: 'At Solbot Ferros, we carry out metalwork in Barcelona for homes, residential communities, commercial premises, renovation companies and construction professionals. We fabricate custom iron and steel pieces, focusing on both strength and final finish.'
+intro: 'At Solbot Ferros, we carry out metalwork in Barcelona for homes, residential communities, commercial premises, renovation companies and construction professionals. We fabricate custom iron and steel pieces, focusing on both strength and final finish. We also work with architects, designers and interior designers.'
 
 approach:
   title: 'Custom metalwork, properly planned and built'
@@ -68,7 +68,7 @@ faqs:
   - question: 'Do you also carry out repairs?'
     answer: 'Yes. We can repair, reinforce, modify or replace existing metal elements.'
 
-seoTitle: 'Metalwork in Barcelona | Grilles, doors and railings'
+seoTitle: 'Iron and steel metalwork in Barcelona | Solbot Ferros'
 noindex: false
 ---
 

@@ -117,6 +117,6 @@ With good design, appropriate anti-corrosion treatments and basic maintenance, m
 
 ## Protecting Metal Structures in the Maresme, Barcelona and Vallès
 
-At Solbot Ferros, based in Vilassar de Mar, we design, manufacture and maintain metal structures specifically adapted to coastal environments.
+At Solbot Ferros, based in Vilassar de Mar, we design, manufacture and maintain [metal structures in the Maresme](/en/services/metal-structures-maresme/) specifically adapted to coastal environments.
 
 If you already have a metal structure exposed to salt air, or you are planning to install a new one, we can help you choose the most durable and suitable solution.

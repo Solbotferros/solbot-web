@@ -23,7 +23,7 @@ approach:
     - title: 'Our own workshop'
       description: 'We fabricate in our workshop in Vilassar de Mar and arrive in the Vallès with parts ready to install.'
     - title: 'Installed by the same team'
-      description: 'The people who fabricate are the people who install. You deal directly with the workshop manager, with no intermediaries.'
+      description: 'The people who fabricate are the people who install. You deal directly with the person in charge of your project, with no intermediaries.'
     - title: 'Documentation up to date'
       description: 'Site safety and contractor coordination documentation up to date and public liability insurance to access sites and plants.'
 

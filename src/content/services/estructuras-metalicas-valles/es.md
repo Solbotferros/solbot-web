@@ -23,7 +23,7 @@ approach:
     - title: 'Taller propio'
       description: 'Fabricamos en nuestro taller de Vilassar de Mar y llegamos al Vallès con las piezas listas para montar.'
     - title: 'Montaje con el mismo equipo'
-      description: 'Quien fabrica es quien monta. Habláis directamente con el jefe de taller, sin intermediarios.'
+      description: 'Quien fabrica es quien monta. Habláis directamente con el responsable de vuestro proyecto, sin intermediarios.'
     - title: 'Documentación al día'
       description: 'Documentación CAE y PRL al día y seguro de responsabilidad civil para entrar en obra o en planta.'
 

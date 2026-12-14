@@ -81,7 +81,7 @@ noindex: false
 
 At Solbot Ferros we fabricate and install metalwork in the Vallès: warehouse doors, railings, grilles, stairs, fencing and enclosures. We work in iron and steel in our workshop in Vilassar de Mar, and install with the same team.
 
-We work for construction companies, property managers, schools, industry and private clients, always with direct contact with the workshop manager.
+We work for construction companies, property managers, schools, industry and private clients, always with direct communication with the person in charge of each project.
 
 ## Some of our work in the Vallès
 

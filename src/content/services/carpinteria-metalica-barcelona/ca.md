@@ -3,9 +3,9 @@ type: service-location
 serviceKey: metalwork
 locationKey: barcelona
 
-title: 'Fusteria metàl·lica a Barcelona'
+title: 'Fusteria metàl·lica de ferro a Barcelona'
 internalTitle: 'Carpintería metálica Barcelona'
-description: 'Fusteria metàl·lica a Barcelona per a reixes, baranes, portes, tancaments, escales i elements metàl·lics a mida per a habitatges, comunitats i negocis.'
+description: 'Ferreria i fusteria metàl·lica de ferro a Barcelona: reixes, baranes, portes, tancaments i escales a mida per a habitatges, comunitats i negocis.'
 localizedSlug: 'fusteria-metallica-barcelona'
 
 featured: false
@@ -15,7 +15,7 @@ draft: false
 coverImage: '../carpinteria-metalica/cover.webp'
 coverAlt: 'Treball de fusteria metàl·lica a mida instal·lat en un habitatge'
 
-intro: 'A Solbot Ferros realitzem treballs de fusteria metàl·lica a Barcelona per a habitatges, comunitats, locals comercials, empreses de reformes i professionals de la construcció. Fabriquem peces a mida en ferro i acer, cuidant tant la resistència com l’acabat final.'
+intro: 'A Solbot Ferros realitzem treballs de fusteria metàl·lica a Barcelona per a habitatges, comunitats, locals comercials, empreses de reformes i professionals de la construcció. Fabriquem peces a mida en ferro i acer, cuidant tant la resistència com l’acabat final. També treballem amb arquitectes, dissenyadors i interioristes.'
 
 approach:
   title: 'Fusteria metàl·lica a mida i ben resolta'
@@ -68,7 +68,7 @@ faqs:
   - question: 'També feu reparacions?'
     answer: 'Sí. Podem reparar, reforçar, modificar o substituir elements metàl·lics existents.'
 
-seoTitle: 'Fusteria metàl·lica a Barcelona | Reixes, portes i baranes'
+seoTitle: 'Fusteria metàl·lica de ferro a Barcelona | Solbot Ferros'
 noindex: false
 ---
 
