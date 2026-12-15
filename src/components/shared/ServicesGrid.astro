@@ -3,7 +3,9 @@ import ServiceImageCard from '@components/home/services/ServiceCard.astro';
 import SectionTitle from '@components/shared/SectionTitle.astro';
 import InlineLink from './InlineLink.astro';
 
+import { getSpecialWorks } from '@lib/content/specialWorks';
 import { useTranslatedPath, useTranslations, type Language } from '@lib/i18n/utils';
+import { Image } from 'astro:assets';
 import { getCollection } from 'astro:content';
 
 const lang = Astro.currentLocale as Language;
@@ -15,6 +17,8 @@ const services = await getCollection(
   ({ id, data }) => id.endsWith(`/${lang}`) && data.type === 'service',
 );
 services.sort((a, b) => a.data.order - b.data.order);
+
+const specialWorks = await getSpecialWorks(lang);
 
 export interface ServicesProps {
   showHeader?: boolean;
@@ -44,6 +48,37 @@ const { showHeader, showViewAll } = Astro.props;
       })
     }
   </div>
+
+  <h3 class="text-text mt-14 text-xl font-bold sm:text-2xl">{specialWorks.copy.title}</h3>
+
+  <ul class="mt-6 grid gap-6 md:grid-cols-3">
+    {
+      specialWorks.items.map((item) => (
+        <li>
+          <a
+            href={item.href}
+            class="group border-border relative block h-full min-h-64 overflow-hidden rounded-3xl border bg-black shadow-sm transition duration-300 hover:shadow-xl"
+          >
+            <Image
+              src={item.image}
+              alt={item.imageAlt}
+              width={800}
+              loading="lazy"
+              class="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-105"
+            />
+            <div
+              aria-hidden="true"
+              class="absolute inset-0 bg-[linear-gradient(0deg,rgb(0_0_0/0.88)_0%,rgb(0_0_0/0.62)_42%,rgb(0_0_0/0.12)_100%)]"
+            />
+            <div class="relative flex h-full min-h-64 flex-col justify-end p-6 text-white">
+              <h4 class="text-2xl leading-tight font-bold">{item.title}</h4>
+              <p class="mt-2 text-sm leading-relaxed text-white/85">{item.description}</p>
+            </div>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
 
   {
     showViewAll && (

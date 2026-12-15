@@ -1,12 +1,12 @@
 import { getEntryKey, getEntrySlug } from '@lib/content/entries';
-import { companyWorksTranslations } from '@lib/i18n/translations/companyWorks';
+import { specialWorksTranslations } from '@lib/i18n/translations/specialWorks';
 import { useTranslatedPath, type Language } from '@lib/i18n/utils';
 import { getCollection } from 'astro:content';
 
-// Páginas de trabajos especializados para empresas (refuerzos, bancadas, piezas)
-export async function getCompanyWorks(lang: Language) {
+// Páginas de trabajos especializados (refuerzos, bancadas, piezas)
+export async function getSpecialWorks(lang: Language) {
   const trPath = useTranslatedPath(lang);
-  const copy = companyWorksTranslations[lang as 'es' | 'ca' | 'en'];
+  const copy = specialWorksTranslations[lang as 'es' | 'ca' | 'en'];
 
   const services = await getCollection(
     'services',

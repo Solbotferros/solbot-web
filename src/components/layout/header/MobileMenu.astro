@@ -2,7 +2,7 @@
 import ButtonLink from '@components/shared/ButtonLink.astro';
 import LanguageSelector from '@components/shared/LanguageSelector.astro';
 import ThemeToggle from '@components/shared/ThemeToggle.astro';
-import { getCompanyWorks } from '@lib/content/companyWorks';
+import { getSpecialWorks } from '@lib/content/specialWorks';
 import { getEntrySlug } from '@lib/content/entries';
 import type { translations } from '@lib/i18n/translations';
 import type { Language } from '@lib/i18n/types';
@@ -23,7 +23,7 @@ const navTranslations = tn<NavTranslationsType>('nav');
 const services = navigation.find((item) => item.key === 'services')?.children || [];
 services.sort((a, b) => a.data.order - b.data.order);
 
-const companyWorks = await getCompanyWorks(currentLocale);
+const specialWorks = await getSpecialWorks(currentLocale);
 ---
 
 <div
@@ -84,10 +84,10 @@ const companyWorks = await getCompanyWorks(currentLocale);
                         })}
 
                         <li class="text-text-muted px-3 pt-3 pb-1 text-xs font-semibold tracking-[0.12em] uppercase">
-                          {companyWorks.copy.menuTitle}
+                          {specialWorks.copy.title}
                         </li>
 
-                        {companyWorks.items.map((work) => (
+                        {specialWorks.items.map((work) => (
                           <li>
                             <a
                               href={work.href}

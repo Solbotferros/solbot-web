@@ -1,6 +1,6 @@
 ---
 import InlineLink from '@components/shared/InlineLink.astro';
-import { getCompanyWorks } from '@lib/content/companyWorks';
+import { getSpecialWorks } from '@lib/content/specialWorks';
 import { useTranslatedPath, useTranslations, type Language } from '@lib/i18n/utils';
 import { buildNavigation } from '@lib/navigation/build';
 
@@ -12,7 +12,7 @@ const navigation = await buildNavigation(lang);
 const services = navigation.find((item) => item.key === 'services')?.children || [];
 services.sort((a, b) => a.data.order - b.data.order);
 
-const companyWorks = await getCompanyWorks(lang);
+const specialWorks = await getSpecialWorks(lang);
 ---
 
 <div class="grid gap-10 lg:grid-cols-[0.75fr_2fr]">
@@ -59,12 +59,12 @@ const companyWorks = await getCompanyWorks(lang);
     </ul>
 
     <p class="text-text-muted mt-6 text-xs font-semibold tracking-[0.2em] uppercase">
-      {companyWorks.copy.menuTitle}
+      {specialWorks.copy.title}
     </p>
 
     <ul class="mt-3 grid gap-3 sm:grid-cols-3">
       {
-        companyWorks.items.map((item) => (
+        specialWorks.items.map((item) => (
           <li>
             <a
               href={item.href}

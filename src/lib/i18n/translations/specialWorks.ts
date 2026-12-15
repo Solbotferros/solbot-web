@@ -1,23 +1,14 @@
-// Bloque «Trabajos para empresas» de la portada y de la página de Servicios, y grupo del menú.
+// Trabajos especializados que acompañan a los servicios generales (portada, Servicios y menú).
 // Las claves de items son las carpetas de src/content/services.
 
-interface CompanyWorksCopy {
-  eyebrow: string;
+interface SpecialWorksCopy {
   title: string;
-  subtitle: string;
-  menuTitle: string;
-  businessLink: string;
   items: Record<string, string>;
 }
 
-export const companyWorksTranslations: Record<'es' | 'ca' | 'en', CompanyWorksCopy> = {
+export const specialWorksTranslations: Record<'es' | 'ca' | 'en', SpecialWorksCopy> = {
   es: {
-    eyebrow: 'Para empresas e industria',
-    title: 'Trabajos para empresas',
-    subtitle:
-      'Para constructoras, instaladoras, industria y administradores de fincas en Barcelona, Maresme y Vallès.',
-    menuTitle: 'Trabajos para empresas',
-    businessLink: 'Cómo trabajamos con empresas',
+    title: 'Trabajos especializados',
     items: {
       'refuerzos-estructurales':
         'Vigas, pilares y ampliaciones, siguiendo los planos o las indicaciones del técnico.',
@@ -28,12 +19,7 @@ export const companyWorksTranslations: Record<'es' | 'ca' | 'en', CompanyWorksCo
     },
   },
   ca: {
-    eyebrow: 'Per a empreses i indústria',
-    title: 'Treballs per a empreses',
-    subtitle:
-      'Per a constructores, instal·ladores, indústria i administradors de finques a Barcelona, el Maresme i el Vallès.',
-    menuTitle: 'Treballs per a empreses',
-    businessLink: 'Com treballem amb empreses',
+    title: 'Treballs especialitzats',
     items: {
       'refuerzos-estructurales':
         'Bigues, pilars i ampliacions, seguint els plànols o les indicacions del tècnic.',
@@ -44,12 +30,7 @@ export const companyWorksTranslations: Record<'es' | 'ca' | 'en', CompanyWorksCo
     },
   },
   en: {
-    eyebrow: 'For companies and industry',
-    title: 'Work for companies',
-    subtitle:
-      'For construction companies, installers, industry and property managers in Barcelona, the Maresme and the Vallès.',
-    menuTitle: 'Work for companies',
-    businessLink: 'How we work with companies',
+    title: 'Specialised work',
     items: {
       'refuerzos-estructurales':
         'Beams, columns and extensions, following drawings or the engineer’s instructions.',
