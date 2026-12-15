@@ -8,6 +8,7 @@ order: 24
 draft: false
 title: 'Structural steel reinforcement: beams, columns and extensions'
 internalTitle: 'Structural steel reinforcement'
+shortTitle: 'Structural reinforcement'
 description: 'Structural steel reinforcement for builders, renovators and property managers: beams, columns, foundation welding and extensions in Barcelona and the Vallès.'
 coverImage: './cover.webp'
 coverAlt: 'Steel reinforcement beams installed under a timber-beam ceiling in a house in Cabrils'

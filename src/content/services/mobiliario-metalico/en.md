@@ -5,7 +5,7 @@ serviceKey: 'metal_furniture'
 localizedSlug: 'metal-furniture'
 
 featured: true
-order: 4
+order: 5
 draft: false
 
 title: 'Metal Furniture'

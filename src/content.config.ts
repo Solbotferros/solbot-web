@@ -115,20 +115,30 @@ const services = defineCollection({
         type: z.enum(['service', 'service-location', 'service-specialty']),
 
         // Páginas de trabajos concretos (p. ej. bancadas, refuerzos) colgadas de un servicio
-        specialtyKey: z
-          .enum(['industrial_bases', 'structural_reinforcement', 'custom_parts'])
-          .optional(),
+        specialtyKey: z.enum(['industrial_bases', 'structural_reinforcement']).optional(),
 
         // Proyectos (carpeta en src/content/projects) que se muestran primero en la página
         featuredProjects: z.array(z.string()).default([]),
 
-        serviceKey: z.enum(['welding', 'metal_structures', 'metalwork', 'metal_furniture']),
+        serviceKey: z.enum([
+          'welding',
+          'metal_structures',
+          'metalwork',
+          'metal_furniture',
+          'custom_parts',
+        ]),
 
         locationKey: z.enum(['barcelona', 'maresme', 'valles', 'vilassar', 'mataro']).optional(),
 
         title: z.string(),
         internalTitle: z.string().optional(),
+        // Nombre corto para los enlaces dentro de la tarjeta y del menú
+        shortTitle: z.string().optional(),
+        // Encabezado (h1) más largo que el nombre del menú
+        heading: z.string().optional(),
         description: z.string(),
+        // Texto más corto para la tarjeta y el menú
+        cardDescription: z.string().optional(),
         localizedSlug: z.string(),
 
         featured: z.boolean().default(false),

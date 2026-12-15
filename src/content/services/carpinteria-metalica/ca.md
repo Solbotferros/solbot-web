@@ -11,7 +11,7 @@ draft: false
 title: 'Fusteria metàl·lica'
 internalTitle: 'Carpintería metálica'
 
-description: Reixes de seguretat, baranes, tanques, portes metàl·liques i escales a mida per a habitatges, negocis i comunitats.
+description: 'Portes, baranes, reixes, tanques i escales a mida per a naus, edificis, negocis i habitatges.'
 
 coverImage: './cover.webp'
 coverAlt: 'Porta metàl·lica moderna instal·lada en un habitatge'

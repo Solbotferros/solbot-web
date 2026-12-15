@@ -1,14 +1,15 @@
 ---
-type: 'service-specialty'
-serviceKey: 'welding'
-specialtyKey: 'custom_parts'
+type: 'service'
+serviceKey: 'custom_parts'
 localizedSlug: 'custom-metal-parts-fabrication'
 featured: false
-order: 26
+order: 4
 draft: false
-title: 'Custom metal parts fabrication for companies'
+title: 'Custom metal parts'
+heading: 'Custom metal parts fabrication'
 internalTitle: 'Custom metal parts'
 description: 'From your drawing, a set of measurements or a sample part, we fabricate custom iron and steel parts: one unit or a batch, cut, drilled and welded.'
+cardDescription: 'From a drawing, measurements or a sample. From a single part to a batch.'
 coverImage: './cover.webp'
 coverAlt: 'Metal parts with drilled anchor plates in the Solbot Ferros workshop'
 approach:
@@ -42,6 +43,7 @@ featuredProjects:
   - soportes-metalicos-instalacion-gas
 relatedServices:
   - metal_structures
+  - welding
 relatedLocations:
   - barcelona
   - maresme

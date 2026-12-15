@@ -2,8 +2,7 @@
 import ButtonLink from '@components/shared/ButtonLink.astro';
 import LanguageSelector from '@components/shared/LanguageSelector.astro';
 import ThemeToggle from '@components/shared/ThemeToggle.astro';
-import { getSpecialWorks } from '@lib/content/specialWorks';
-import { getEntrySlug } from '@lib/content/entries';
+import { getSubservices } from '@lib/content/subservices';
 import type { translations } from '@lib/i18n/translations';
 import type { Language } from '@lib/i18n/types';
 import { useTranslatedPath, useTranslations } from '@lib/i18n/utils';
@@ -23,7 +22,7 @@ const navTranslations = tn<NavTranslationsType>('nav');
 const services = navigation.find((item) => item.key === 'services')?.children || [];
 services.sort((a, b) => a.data.order - b.data.order);
 
-const specialWorks = await getSpecialWorks(currentLocale);
+const subservices = await getSubservices(currentLocale);
 ---
 
 <div
@@ -79,24 +78,23 @@ const specialWorks = await getSpecialWorks(currentLocale);
                               >
                                 {service.data.title}
                               </a>
+                              {(subservices[service.data.serviceKey] ?? []).length > 0 && (
+                                <ul class="border-border ml-3 border-l pl-2">
+                                  {subservices[service.data.serviceKey].map((link) => (
+                                    <li>
+                                      <a
+                                        href={link.href}
+                                        class="text-text-muted hover:text-primary block rounded-lg px-3 py-1.5 text-sm transition-colors"
+                                      >
+                                        {link.title}
+                                      </a>
+                                    </li>
+                                  ))}
+                                </ul>
+                              )}
                             </li>
                           );
                         })}
-
-                        <li class="text-text-muted px-3 pt-3 pb-1 text-xs font-semibold tracking-[0.12em] uppercase">
-                          {specialWorks.copy.title}
-                        </li>
-
-                        {specialWorks.items.map((work) => (
-                          <li>
-                            <a
-                              href={work.href}
-                              class="text-text-muted hover:text-primary block rounded-lg px-3 py-2 text-sm transition-colors"
-                            >
-                              {work.title}
-                            </a>
-                          </li>
-                        ))}
                       </ul>
                     </div>
                   </li>

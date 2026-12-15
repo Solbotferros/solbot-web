@@ -5,13 +5,13 @@ serviceKey: 'metal_structures'
 localizedSlug: 'estructures-metal-liques'
 
 featured: true
-order: 2
+order: 1
 draft: false
 
 title: 'Estructures metàl·liques'
 internalTitle: 'Estructuras metálicas'
 
-description: Fabricació i instal·lació de pèrgoles, porxos, marquesines, coberts, tancaments, bigues i reforços estructurals.
+description: 'Bigues, pilars, reforços, altells, tancaments, marquesines i pèrgoles per a obra, indústria i habitatges.'
 
 coverImage: './cover.webp'
 coverAlt: 'Estructura metàl·lica exterior instal·lada al costat d’un habitatge'

@@ -11,7 +11,7 @@ draft: false
 title: 'Carpintería metálica'
 internalTitle: 'Carpintería metálica'
 
-description: Rejas de seguridad, barandillas, vallas, puertas metálicas y escaleras a medida para viviendas, negocios y comunidades.
+description: 'Puertas, barandillas, rejas, vallas y escaleras a medida para naves, edificios, negocios y viviendas.'
 
 coverImage: './cover.webp'
 coverAlt: 'Puerta metálica moderna instalada en una vivienda'

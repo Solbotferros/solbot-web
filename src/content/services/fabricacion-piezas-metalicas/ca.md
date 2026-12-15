@@ -1,14 +1,15 @@
 ---
-type: 'service-specialty'
-serviceKey: 'welding'
-specialtyKey: 'custom_parts'
+type: 'service'
+serviceKey: 'custom_parts'
 localizedSlug: 'fabricacio-peces-metalliques-a-mida'
 featured: false
-order: 26
+order: 4
 draft: false
-title: 'Fabricació de peces metàl·liques a mida per a empreses'
+title: 'Peces metàl·liques a mida'
+heading: 'Fabricació de peces metàl·liques a mida'
 internalTitle: 'Peces metàl·liques a mida'
 description: 'Amb el vostre plànol, unes mides o una peça de mostra, fabriquem peces de ferro i acer a mida: una unitat o una sèrie, tallades, foradades i soldades.'
+cardDescription: 'Amb plànol, amb mides o copiant una mostra. Des d’una sola peça fins a una sèrie.'
 coverImage: './cover.webp'
 coverAlt: 'Peces metàl·liques amb plaques d’ancoratge foradades al taller de Solbot Ferros'
 approach:
@@ -42,6 +43,7 @@ featuredProjects:
   - soportes-metalicos-instalacion-gas
 relatedServices:
   - metal_structures
+  - welding
 relatedLocations:
   - barcelona
   - maresme

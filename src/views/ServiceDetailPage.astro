@@ -26,7 +26,7 @@ interface Props {
 
 const { service, Content } = Astro.props;
 
-const { title, description, coverImage, coverAlt, approach, cta, seoTitle } = service.data;
+const { title, heading, description, coverImage, coverAlt, approach, cta, seoTitle } = service.data;
 
 const siteUrl = Astro.site?.origin ?? 'https://solbot-ferros.es';
 const currentUrl = `${siteUrl}${Astro.url.pathname}`;
@@ -89,7 +89,8 @@ const pinnedProjects = service.data.featuredProjects
 
 // En las páginas de trabajos especializados solo salen los proyectos elegidos
 const relatedProjectsToShow =
-  service.data.type === 'service-specialty' && pinnedProjects.length > 0
+  (service.data.type === 'service-specialty' || service.data.serviceKey === 'custom_parts') &&
+  pinnedProjects.length > 0
     ? pinnedProjects.slice(0, 3)
     : [
         ...pinnedProjects,
@@ -105,7 +106,7 @@ const serviceSchema = {
   '@type': 'Service',
   '@id': `${currentUrl}#service`,
 
-  name: title,
+  name: heading ?? title,
   description,
   url: currentUrl,
   inLanguage: lang,
@@ -181,7 +182,7 @@ const breadcrumbs = [
 
   <section class="space-y-24">
     <ServiceDetailHero
-      title={title}
+      title={heading ?? title}
       description={description}
       coverImage={coverImage}
       coverAlt={coverAlt}

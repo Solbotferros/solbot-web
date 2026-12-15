@@ -52,7 +52,9 @@ const faqSchema = {
 // Enlaces de «Qué podemos hacer» a las páginas de trabajos especializados
 const specialtyServices = await getCollection(
   'services',
-  (entry) => entry.data.type === 'service-specialty' && entry.id.endsWith(`/${lang}`),
+  (entry) =>
+    (entry.data.type === 'service-specialty' || entry.data.serviceKey === 'custom_parts') &&
+    entry.id.endsWith(`/${lang}`),
 );
 const serviceLinks: Record<string, { href: string; label: string }> = Object.fromEntries(
   specialtyServices.map((entry) => [

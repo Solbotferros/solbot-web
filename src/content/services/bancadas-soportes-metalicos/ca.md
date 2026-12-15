@@ -8,6 +8,7 @@ order: 25
 draft: false
 title: 'Bancades i suports metàl·lics per a instal·lacions i maquinària'
 internalTitle: 'Bancades i suports metàl·lics'
+shortTitle: 'Bancades i suports'
 description: 'Fabriquem i instal·lem bancades i suports metàl·lics a mida per a instal·lacions industrials, equips i maquinària pesant a Barcelona, el Maresme i el Vallès.'
 coverImage: './cover.webp'
 coverAlt: 'Fabricació d’una bancada metàl·lica al taller de Solbot Ferros a Vilassar de Mar'
@@ -32,6 +33,7 @@ commonJobs:
 featuredProjects:
   - soportes-metalicos-instalacion-gas
 relatedServices:
+  - custom_parts
   - metal_structures
   - welding
 relatedLocations:

@@ -1,14 +1,15 @@
 ---
-type: 'service-specialty'
-serviceKey: 'welding'
-specialtyKey: 'custom_parts'
+type: 'service'
+serviceKey: 'custom_parts'
 localizedSlug: 'fabricacion-piezas-metalicas-a-medida'
 featured: false
-order: 26
+order: 4
 draft: false
-title: 'Fabricación de piezas metálicas a medida para empresas'
+title: 'Piezas metálicas a medida'
+heading: 'Fabricación de piezas metálicas a medida'
 internalTitle: 'Piezas metálicas a medida'
 description: 'Con vuestro plano, unas medidas o una pieza de muestra, fabricamos piezas de hierro y acero a medida: una unidad o una serie, cortadas, taladradas y soldadas.'
+cardDescription: 'Con plano, con medidas o copiando una muestra. Desde una sola pieza hasta una serie.'
 coverImage: './cover.webp'
 coverAlt: 'Piezas metálicas con placas de anclaje taladradas en el taller de Solbot Ferros'
 approach:
@@ -42,6 +43,7 @@ featuredProjects:
   - soportes-metalicos-instalacion-gas
 relatedServices:
   - metal_structures
+  - welding
 relatedLocations:
   - barcelona
   - maresme

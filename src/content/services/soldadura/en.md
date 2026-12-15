@@ -5,7 +5,7 @@ serviceKey: 'welding'
 localizedSlug: 'welding'
 
 featured: true
-order: 1
+order: 2
 draft: false
 
 title: 'Welding Services'

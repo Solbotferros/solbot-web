@@ -1,6 +1,6 @@
 ---
 import InlineLink from '@components/shared/InlineLink.astro';
-import { getSpecialWorks } from '@lib/content/specialWorks';
+import { getSubservices } from '@lib/content/subservices';
 import { useTranslatedPath, useTranslations, type Language } from '@lib/i18n/utils';
 import { buildNavigation } from '@lib/navigation/build';
 
@@ -12,7 +12,7 @@ const navigation = await buildNavigation(lang);
 const services = navigation.find((item) => item.key === 'services')?.children || [];
 services.sort((a, b) => a.data.order - b.data.order);
 
-const specialWorks = await getSpecialWorks(lang);
+const subservices = await getSubservices(lang);
 ---
 
 <div class="grid gap-10 lg:grid-cols-[0.75fr_2fr]">
@@ -32,49 +32,43 @@ const specialWorks = await getSpecialWorks(lang);
     </div>
   </div>
 
-  <div>
-    <ul class="grid auto-rows-fr gap-3 sm:grid-cols-2">
-      {
-        services.map((service) => {
-          return (
-            <li class="h-full">
-              <a
-                href={service.href}
-                class="group border-border/60 hover:border-primary/40 hover:bg-surface-elevated/60 flex h-full min-h-30 flex-col rounded-xl border p-4 transition-colors"
-              >
-                <p class="group-hover:text-primary font-semibold transition-colors">
+  <ul class="grid gap-3 sm:grid-cols-6">
+    {
+      services.map((service, index) => {
+        const links = subservices[service.data.serviceKey] ?? [];
+        return (
+          <li class:list={['h-full', index < 2 ? 'sm:col-span-3' : 'sm:col-span-2']}>
+            <div class="group border-border/60 hover:border-primary/40 hover:bg-surface-elevated/60 relative flex h-full min-h-30 flex-col rounded-xl border p-4 transition-colors">
+              <p class="group-hover:text-primary font-semibold transition-colors">
+                <a href={service.href} class="after:absolute after:inset-0 after:content-['']">
                   {service.data.title}
+                </a>
+              </p>
+
+              {(service.data.cardDescription ?? service.data.description) && (
+                <p class="text-text-muted mt-1.5 line-clamp-3 text-sm leading-6">
+                  {service.data.cardDescription ?? service.data.description}
                 </p>
+              )}
 
-                {service.data.description && (
-                  <p class="text-text-muted mt-1.5 line-clamp-3 text-sm leading-6">
-                    {service.data.description}
-                  </p>
-                )}
-              </a>
-            </li>
-          );
-        })
-      }
-    </ul>
-
-    <p class="text-text-muted mt-6 text-xs font-semibold tracking-[0.2em] uppercase">
-      {specialWorks.copy.title}
-    </p>
-
-    <ul class="mt-3 grid gap-3 sm:grid-cols-3">
-      {
-        specialWorks.items.map((item) => (
-          <li>
-            <a
-              href={item.href}
-              class="border-border/60 hover:border-primary/40 hover:bg-surface-elevated/60 hover:text-primary flex h-full items-center rounded-xl border px-4 py-3 text-sm leading-5 font-semibold transition-colors"
-            >
-              {item.title}
-            </a>
+              {links.length > 0 && (
+                <ul class="relative z-10 mt-auto flex flex-wrap gap-x-5 gap-y-1 pt-3">
+                  {links.map((link) => (
+                    <li>
+                      <a
+                        href={link.href}
+                        class="text-primary text-sm font-semibold underline-offset-4 hover:underline"
+                      >
+                        {link.title}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </div>
           </li>
-        ))
-      }
-    </ul>
-  </div>
+        );
+      })
+    }
+  </ul>
 </div>

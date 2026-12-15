@@ -11,7 +11,7 @@ draft: false
 title: 'Metalwork'
 internalTitle: 'Carpintería metálica'
 
-description: Security grilles, railings, fences, gates and custom metal staircases for homes, businesses and residential communities.
+description: 'Custom doors, railings, grilles, fences and stairs for industrial buildings, residential buildings, businesses and homes.'
 
 coverImage: './cover.webp'
 coverAlt: 'Modern metal gate installed in a residential property'
