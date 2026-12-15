@@ -62,9 +62,6 @@
 .piece-drawings .l {
   fill: color-mix(in oklab, var(--color-text) 16%, var(--color-surface));
 }
-.piece-drawings .k {
-  fill: color-mix(in oklab, var(--color-text) 62%, var(--color-surface));
-}
 .piece-drawings .h {
   fill: var(--color-surface);
 }
