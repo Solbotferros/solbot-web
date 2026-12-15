@@ -11,7 +11,8 @@ draft: false
 title: 'Metal Structures'
 internalTitle: 'Estructuras metálicas'
 
-description: 'Beams, columns, reinforcement, mezzanines, enclosures, canopies and pergolas for construction, industry and homes.'
+description: 'Metal structures made and installed in Barcelona, the Maresme and the Vallès: beams, columns, reinforcement, mezzanines, canopies and pergolas.'
+cardDescription: 'Beams, columns, reinforcement, mezzanines, enclosures, canopies and pergolas for construction, industry and homes.'
 
 coverImage: './cover.webp'
 coverAlt: 'Outdoor metal structure installed next to a residential property'

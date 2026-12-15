@@ -84,7 +84,7 @@ export const servicesTranslations = {
       meta: {
         title: 'Metalwork and welding services in Barcelona',
         description:
-          'Metalwork, welding, structural steel and custom ironwork services in Barcelona, Maresme and Vallès.',
+          'Custom metalwork, welding, structural steel, metal parts and furniture in Barcelona, the Maresme and the Vallès, made in our own workshop.',
       },
       commonJobsTitle: 'Common jobs',
       commonJobsTitleSpecific: 'Common jobs of {workType}',

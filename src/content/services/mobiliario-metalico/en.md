@@ -11,7 +11,8 @@ draft: false
 title: 'Metal Furniture'
 internalTitle: 'Mobiliario metálico'
 
-description: Custom furniture in iron and wood, hospitality furniture, shelving, partitions, barbecues and metal signage.
+description: 'Custom furniture in iron and wood, hospitality furniture, display units, shelving, partitions and metal signage in Barcelona, the Maresme and the Vallès.'
+cardDescription: Custom furniture in iron and wood, hospitality furniture, shelving, partitions, barbecues and metal signage.
 
 coverImage: './cover.webp'
 coverAlt: 'Custom metal furniture with iron and wood structure in an interior space'

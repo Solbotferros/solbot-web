@@ -1,6 +1,6 @@
 ---
 title: 'Interior metal staircase for a home in Cerdanyola del Vallès'
-description: 'Custom metal staircase project designed to combine functionality and aesthetics in a home in Cerdanyola.'
+description: 'Custom metal staircase designed and made to combine function and aesthetics in a home in Cerdanyola del Vallès, near Barcelona.'
 localizedSlug: 'custom-metal-staircase-home'
 
 location:

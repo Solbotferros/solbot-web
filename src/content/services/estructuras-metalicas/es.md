@@ -11,7 +11,8 @@ draft: false
 title: 'Estructuras metálicas'
 internalTitle: 'Estructuras metálicas'
 
-description: 'Vigas, pilares, refuerzos, altillos, cerramientos, marquesinas y pérgolas para obra, industria y viviendas.'
+description: 'Fabricación y montaje de estructuras metálicas en Barcelona, Maresme y Vallès: vigas, pilares, refuerzos, altillos, marquesinas y pérgolas. Taller propio.'
+cardDescription: 'Vigas, pilares, refuerzos, altillos, cerramientos, marquesinas y pérgolas para obra, industria y viviendas.'
 
 coverImage: './cover.webp'
 coverAlt: 'Estructura metálica exterior instalada junto a una vivienda'

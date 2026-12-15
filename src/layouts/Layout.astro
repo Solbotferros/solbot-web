@@ -14,6 +14,7 @@ interface Props {
   title?: string;
   description?: string;
   image?: string;
+  imageAlt?: string;
   type?: 'website' | 'article';
   noindex?: boolean;
   breadcrumbs?: {
@@ -26,6 +27,7 @@ const {
   title,
   description,
   image = businessInfo.image,
+  imageAlt,
   type = 'website',
   noindex = false,
   breadcrumbs,
@@ -217,7 +219,7 @@ const localeToOgLocale = (locale: Language) => `${locale}_${localeRegions[locale
     <meta property="og:image:height" content="630" />
     <meta
       property="og:image:alt"
-      content={`${businessName} - estructuras metálicas y soldadura en Barcelona`}
+      content={imageAlt ?? `${businessName} - estructuras metálicas y soldadura en Barcelona`}
     />
     <meta property="og:site_name" content={businessName} />
     <meta property="og:locale" content={localeToOgLocale(lang)} />
@@ -235,7 +237,7 @@ const localeToOgLocale = (locale: Language) => `${locale}_${localeRegions[locale
     <meta name="twitter:image" content={socialImageUrl} />
     <meta
       name="twitter:image:alt"
-      content={`${businessName} - estructuras metálicas y soldadura en Barcelona`}
+      content={imageAlt ?? `${businessName} - estructuras metálicas y soldadura en Barcelona`}
     />
 
     <!-- SEO: LocalBusiness structured data -->

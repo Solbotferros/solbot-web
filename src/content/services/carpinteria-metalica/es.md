@@ -11,7 +11,8 @@ draft: false
 title: 'Carpintería metálica'
 internalTitle: 'Carpintería metálica'
 
-description: 'Puertas, barandillas, rejas, vallas y escaleras a medida para naves, edificios, negocios y viviendas.'
+description: 'Carpintería metálica de hierro a medida en Barcelona, Maresme y Vallès: puertas, barandillas, rejas, vallas y escaleras para naves, edificios y viviendas.'
+cardDescription: 'Puertas, barandillas, rejas, vallas y escaleras a medida para naves, edificios, negocios y viviendas.'
 
 coverImage: './cover.webp'
 coverAlt: 'Puerta metálica moderna instalada en una vivienda'

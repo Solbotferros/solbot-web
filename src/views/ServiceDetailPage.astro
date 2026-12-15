@@ -10,6 +10,7 @@ import ServiceNavigationLinks from '@components/services/ServiceNavigationLinks.
 import FaqAccordion from '@components/shared/FaqAccordion.astro';
 import RelatedProjects from '@components/shared/RelatedProjects.astro';
 import Layout from '@layouts/Layout.astro';
+import { getSocialImage } from '@lib/ui/social-image';
 import businessInfo from '@lib/business/info';
 import { interpolate, useTranslatedPath, useTranslations, type Language } from '@lib/i18n/utils';
 
@@ -172,6 +173,8 @@ const breadcrumbs = [
 <Layout
   title={seoTitle ?? title}
   description={description}
+  image={await getSocialImage(coverImage)}
+  imageAlt={coverAlt}
   breadcrumbs={breadcrumbs}
   showBreadcrumbs={false}
 >

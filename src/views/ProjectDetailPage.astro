@@ -2,6 +2,7 @@
 import ContactCta from '@components/shared/ContactCta.astro';
 import RelatedProjects from '@components/shared/RelatedProjects.astro';
 import Layout from '@layouts/Layout.astro';
+import { getSocialImage } from '@lib/ui/social-image';
 import type { translations } from '@lib/i18n/translations';
 import type { Language } from '@lib/i18n/types';
 import { useTranslatedPath, useTranslations } from '@lib/i18n/utils';
@@ -72,7 +73,13 @@ const lightboxImages = await Promise.all(
 );
 ---
 
-<Layout title={seoTitle ?? title} description={description} breadcrumbs={breadcrumbs}>
+<Layout
+  title={seoTitle ?? title}
+  description={description}
+  image={await getSocialImage(cover)}
+  imageAlt={coverAlt}
+  breadcrumbs={breadcrumbs}
+>
   <article>
     <section class="mx-auto max-w-6xl px-4 pt-16 pb-10 md:pt-24 md:pb-16">
       <header class="max-w-5xl">
