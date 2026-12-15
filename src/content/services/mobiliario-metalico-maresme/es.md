@@ -46,6 +46,9 @@ commonJobs:
   - title: 'Piezas especiales a medida'
     description: 'Fabricamos elementos personalizados cuando el espacio requiere una solución concreta y resistente.'
 
+featuredProjects:
+  - mesa-centro-metalica
+
 relatedServices:
   - metalwork
   - welding
@@ -102,6 +105,10 @@ Fabricamos muebles metálicos para hostelería, tiendas, oficinas y espacios pro
 ## Trabajamos con diseñadores e interioristas
 
 Lo diseñamos contigo o con tu interiorista. Colaboramos con interioristas, diseñadores, arquitectos y estudios de diseño: fabricamos a partir de vuestros planos o desarrollamos la pieza juntos para que el mueble sea fiel al diseño y aguante el uso diario.
+
+## Dónde trabajamos
+
+Tenemos el taller en Vilassar de Mar y trabajamos en todo el Maresme: Vilassar de Mar, Vilassar de Dalt, Cabrils, Cabrera de Mar, Premià de Mar, El Masnou, Alella, Argentona, Mataró y alrededores. Un ejemplo es esta [mesa de centro metálica a medida para una vivienda en El Masnou](/es/proyectos/mesa-centro-metalica-a-medida-masnou/).
 
 ## Fabricación directa y acabados resistentes
 

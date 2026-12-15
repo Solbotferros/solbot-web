@@ -5,13 +5,14 @@ serviceKey: 'metal_structures'
 localizedSlug: 'estructuras-metalicas'
 
 featured: true
-order: 2
+order: 1
 draft: false
 
 title: 'Estructuras metálicas'
 internalTitle: 'Estructuras metálicas'
 
-description: Fabricación e instalación de pérgolas, porches, marquesinas, cocheras, cerramientos, vigas y refuerzos estructurales.
+description: 'Fabricación y montaje de estructuras metálicas en Barcelona, Maresme y Vallès: vigas, pilares, refuerzos, altillos, marquesinas y pérgolas. Taller propio.'
+cardDescription: 'Vigas, pilares, refuerzos, altillos, cerramientos, marquesinas y pérgolas para obra, industria y viviendas.'
 
 coverImage: './cover.webp'
 coverAlt: 'Estructura metálica exterior instalada junto a una vivienda'

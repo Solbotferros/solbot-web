@@ -2,7 +2,7 @@
 import ButtonLink from '@components/shared/ButtonLink.astro';
 import LanguageSelector from '@components/shared/LanguageSelector.astro';
 import ThemeToggle from '@components/shared/ThemeToggle.astro';
-import { getEntrySlug } from '@lib/content/entries';
+import { getSubservices } from '@lib/content/subservices';
 import type { translations } from '@lib/i18n/translations';
 import type { Language } from '@lib/i18n/types';
 import { useTranslatedPath, useTranslations } from '@lib/i18n/utils';
@@ -21,6 +21,8 @@ const navTranslations = tn<NavTranslationsType>('nav');
 
 const services = navigation.find((item) => item.key === 'services')?.children || [];
 services.sort((a, b) => a.data.order - b.data.order);
+
+const subservices = await getSubservices(currentLocale);
 ---
 
 <div
@@ -76,6 +78,20 @@ services.sort((a, b) => a.data.order - b.data.order);
                               >
                                 {service.data.title}
                               </a>
+                              {(subservices[service.data.serviceKey] ?? []).length > 0 && (
+                                <ul class="border-border ml-3 border-l pl-2">
+                                  {subservices[service.data.serviceKey].map((link) => (
+                                    <li>
+                                      <a
+                                        href={link.href}
+                                        class="text-text-muted hover:text-primary block rounded-lg px-3 py-1.5 text-sm transition-colors"
+                                      >
+                                        {link.title}
+                                      </a>
+                                    </li>
+                                  ))}
+                                </ul>
+                              )}
                             </li>
                           );
                         })}
@@ -130,6 +146,13 @@ services.sort((a, b) => a.data.order - b.data.order);
   .mobile-menu-inner {
     min-height: 0;
     overflow: hidden;
+  }
+
+  /* En pantallas bajas el menú abierto se puede desplazar hasta el final */
+  :global(.header-shell[data-mobile-open='true']) .mobile-menu-inner {
+    max-height: calc(100dvh - 7rem);
+    overflow-y: auto;
+    overscroll-behavior: contain;
   }
 
   :global(.header-shell[data-mobile-open='true']) .mobile-menu {

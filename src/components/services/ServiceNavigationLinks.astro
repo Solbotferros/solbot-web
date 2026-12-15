@@ -54,7 +54,10 @@ const sameLocationRelatedServices =
         .sort((a, b) => a.data.order - b.data.order)
     : [];
 
-const isSpecialty = service.data.type === 'service-specialty';
+// Los servicios sin páginas por zona (p. ej. piezas a medida) muestran servicios relacionados
+const isSpecialty =
+  service.data.type === 'service-specialty' ||
+  (service.data.type === 'service' && localizedVariants.length === 0);
 
 // Trabajos especializados (bancadas, refuerzos…) ligados a este servicio
 const specialties = sameLangServices
@@ -72,6 +75,7 @@ const specialtyParents = isSpecialty
   ? sameLangServices.filter(
       (entry) =>
         entry.data.type === 'service' &&
+        getEntrySlug(entry) !== currentSlug &&
         (entry.data.serviceKey === service.data.serviceKey ||
           service.data.relatedServices.includes(entry.data.serviceKey)),
     )

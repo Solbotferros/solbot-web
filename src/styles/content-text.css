@@ -23,3 +23,65 @@
 
   font-family: var(--font-body);
 }
+
+/* Dibujos de ejemplo de la página de piezas a medida */
+.piece-drawings {
+  margin-block: 2.5rem;
+}
+.piece-drawings > div {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+@media (min-width: 640px) {
+  .piece-drawings > div {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+.piece-drawings > div > div {
+  border: 1px solid var(--color-border);
+  border-radius: 1rem;
+  background: var(--color-surface);
+  padding: 1rem;
+}
+.piece-drawings svg {
+  width: 100%;
+  height: auto;
+}
+.piece-drawings svg path {
+  stroke: var(--color-text);
+  stroke-width: 1.6;
+  stroke-linejoin: round;
+}
+.piece-drawings .t {
+  fill: color-mix(in oklab, var(--color-text) 8%, var(--color-surface));
+}
+.piece-drawings .r {
+  fill: color-mix(in oklab, var(--color-text) 26%, var(--color-surface));
+}
+.piece-drawings .l {
+  fill: color-mix(in oklab, var(--color-text) 16%, var(--color-surface));
+}
+.piece-drawings .h {
+  fill: var(--color-surface);
+}
+.piece-drawings svg .d {
+  fill: none;
+  stroke: var(--color-primary);
+  stroke-width: 1;
+}
+.piece-drawings svg .m {
+  stroke-width: 1.6;
+}
+.piece-drawings p {
+  margin-top: 0.5rem;
+  text-align: center;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--color-text);
+}
+.piece-drawings figcaption {
+  margin-top: 0.75rem;
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+}

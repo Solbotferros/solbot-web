@@ -11,11 +11,12 @@ const businessInfo = {
   image: '/images/og-solbot-ferros.jpg',
 
   address: 'Camí del Crist, 08339 Vilassar de Mar, Barcelona, España',
-  googleMapsUrl: 'https://maps.app.goo.gl/C96EQKSeDXYL3pyZ7',
+  googleMapsUrl:
+    'https://www.google.com/maps/search/?api=1&query=Solbot%20Ferros%20S.L.&query_place_id=ChIJQR6DVFG3pBIR3StC47RfeB4',
   googleBusinessProfile: 'https://share.google/PvFumdu05GmasncEs',
 
-  lat: 41.52232337015609,
-  lng: 2.4256151966086894,
+  lat: 41.5069854,
+  lng: 2.371105,
 
   priceRange: '€€',
 
@@ -23,6 +24,9 @@ const businessInfo = {
 
   services: [
     'Estructuras metálicas',
+    'Refuerzos estructurales metálicos',
+    'Bancadas y soportes metálicos',
+    'Fabricación de piezas metálicas a medida',
     'Carpintería metálica',
     'Soldadura profesional',
     'Rejas metálicas',
@@ -70,7 +74,7 @@ const businessInfo = {
     google: {
       url: 'https://maps.app.goo.gl/QyQbVbHVUpwPBNkK6',
       rating: 5.0,
-      totalReviews: 12,
+      totalReviews: 17,
     },
   },
 };

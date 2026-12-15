@@ -3,6 +3,7 @@ import ServiceImageCard from '@components/home/services/ServiceCard.astro';
 import SectionTitle from '@components/shared/SectionTitle.astro';
 import InlineLink from './InlineLink.astro';
 
+import { getSubservices } from '@lib/content/subservices';
 import { useTranslatedPath, useTranslations, type Language } from '@lib/i18n/utils';
 import { getCollection } from 'astro:content';
 
@@ -15,6 +16,8 @@ const services = await getCollection(
   ({ id, data }) => id.endsWith(`/${lang}`) && data.type === 'service',
 );
 services.sort((a, b) => a.data.order - b.data.order);
+
+const subservices = await getSubservices(lang);
 
 export interface ServicesProps {
   showHeader?: boolean;
@@ -30,13 +33,24 @@ const { showHeader, showViewAll } = Astro.props;
     )
   }
 
-  <div class="mt-12 grid gap-6 md:grid-cols-2">
+  <div class="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-6">
     {
-      services.map((service) => {
+      services.map((service, index) => {
+        // Dos tarjetas grandes arriba y tres debajo
+        const isMain = index < 2;
         return (
           <ServiceImageCard
+            class={
+              isMain
+                ? 'lg:col-span-3'
+                : index === services.length - 1
+                  ? 'md:col-span-2 lg:col-span-2'
+                  : 'lg:col-span-2'
+            }
+            compact={!isMain}
+            links={subservices[service.data.serviceKey]}
             title={service.data.title}
-            description={service.data.description}
+            description={service.data.cardDescription ?? service.data.description}
             href={trPath(`/servicios/${service.data.localizedSlug}`)}
             image={service.data.coverImage}
           />

@@ -8,7 +8,8 @@ type ServiceKey =
   | 'welding'
   | 'metal_furniture'
   | 'industrial_bases'
-  | 'structural_reinforcement';
+  | 'structural_reinforcement'
+  | 'custom_parts';
 
 interface ServiceBusinessCopy {
   eyebrow: string;
@@ -95,6 +96,19 @@ export const serviceBusinessTranslations: Record<'es' | 'ca' | 'en', ServiceBusi
         ],
         exampleProjects: [],
       },
+      custom_parts: {
+        eyebrow: 'Para empresas e industria',
+        title: 'Un proveedor fijo para vuestras piezas',
+        description:
+          'Trabajamos para empresas que necesitan piezas metálicas de forma puntual o cada cierto tiempo. Fabricamos con vuestras medidas y solo aceptamos plazos que podemos cumplir.',
+        jobs: [
+          'Instaladoras',
+          'Industria y mantenimiento de planta',
+          'Ingenierías y oficinas técnicas',
+          'Constructoras y empresas de reformas',
+        ],
+        exampleProjects: [],
+      },
       structural_reinforcement: {
         eyebrow: 'Para constructoras y empresas',
         title: 'Refuerzos para constructoras, reformistas y fincas',
@@ -119,7 +133,7 @@ export const serviceBusinessTranslations: Record<'es' | 'ca' | 'en', ServiceBusi
           'Cartelería metálica corporativa',
           'Mobiliario para terrazas',
         ],
-        exampleProjects: [],
+        exampleProjects: ['expositores-metalicos-exposicion'],
       },
     },
   },
@@ -187,6 +201,19 @@ export const serviceBusinessTranslations: Record<'es' | 'ca' | 'en', ServiceBusi
         ],
         exampleProjects: [],
       },
+      custom_parts: {
+        eyebrow: 'Per a empreses i indústria',
+        title: 'Un proveïdor fix per a les vostres peces',
+        description:
+          'Treballem per a empreses que necessiten peces metàl·liques de manera puntual o cada cert temps. Fabriquem amb les vostres mides i només acceptem terminis que podem complir.',
+        jobs: [
+          'Instal·ladores',
+          'Indústria i manteniment de planta',
+          'Enginyeries i oficines tècniques',
+          'Constructores i empreses de reformes',
+        ],
+        exampleProjects: [],
+      },
       structural_reinforcement: {
         eyebrow: 'Per a constructores i empreses',
         title: 'Reforços per a constructores, empreses de reformes i finques',
@@ -211,7 +238,7 @@ export const serviceBusinessTranslations: Record<'es' | 'ca' | 'en', ServiceBusi
           'Retolació metàl·lica corporativa',
           'Mobiliari per a terrasses',
         ],
-        exampleProjects: [],
+        exampleProjects: ['expositores-metalicos-exposicion'],
       },
     },
   },
@@ -279,6 +306,19 @@ export const serviceBusinessTranslations: Record<'es' | 'ca' | 'en', ServiceBusi
         ],
         exampleProjects: [],
       },
+      custom_parts: {
+        eyebrow: 'For companies and industry',
+        title: 'A regular supplier for your parts',
+        description:
+          'We work for companies that need metal parts occasionally or on a regular basis. We fabricate to your measurements and only accept deadlines we can meet.',
+        jobs: [
+          'Installation companies',
+          'Industry and plant maintenance',
+          'Engineering and technical offices',
+          'Construction and renovation companies',
+        ],
+        exampleProjects: [],
+      },
       structural_reinforcement: {
         eyebrow: 'For construction companies and businesses',
         title: 'Reinforcement for builders, renovators and property managers',
@@ -303,7 +343,7 @@ export const serviceBusinessTranslations: Record<'es' | 'ca' | 'en', ServiceBusi
           'Corporate metal signage',
           'Furniture for terraces',
         ],
-        exampleProjects: [],
+        exampleProjects: ['expositores-metalicos-exposicion'],
       },
     },
   },

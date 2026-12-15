@@ -5,7 +5,7 @@ serviceKey: 'metal_furniture'
 localizedSlug: 'mobiliari-metal-lic'
 
 featured: true
-order: 4
+order: 5
 draft: false
 
 title: 'Mobiliari metàl·lic'
@@ -62,7 +62,7 @@ Cada peça es dissenya segons l’espai disponible, l’ús previst, les càrreg
 
 ## Mobles metàl·lics per a empreses, hostaleria i comerços
 
-També treballem per a bars, restaurants, terrasses, comerços i espais professionals. Fabriquem taules, tamborets, taulells, expositors, prestatgeries, separadors i cartelleria metàl·lica corporativa. També fem taules, tamborets, taulells i expositors, i peces en sèrie per a cadenes i franquícies amb el mateix acabat a tots els locals.
+També treballem per a bars, restaurants, terrasses, comerços i espais professionals. Fabriquem taules, tamborets, taulells, expositors, prestatgeries, separadors i cartelleria metàl·lica corporativa. També fem taules, tamborets, taulells i expositors, i peces en sèrie per a cadenes i franquícies amb el mateix acabat a tots els locals. Un exemple són els [expositors metàl·lics per a una exposició a Barcelona](/ca/projectes/expositors-metallics-a-mida-exposicio-barcelona/).
 
 Aquestes peces han de combinar resistència, facilitat de manteniment i coherència estètica amb la identitat del negoci.
 

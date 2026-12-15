@@ -5,13 +5,14 @@ serviceKey: 'metal_furniture'
 localizedSlug: 'metal-furniture'
 
 featured: true
-order: 4
+order: 5
 draft: false
 
 title: 'Metal Furniture'
 internalTitle: 'Mobiliario metálico'
 
-description: Custom furniture in iron and wood, hospitality furniture, shelving, partitions, barbecues and metal signage.
+description: 'Custom furniture in iron and wood, hospitality furniture, display units, shelving, partitions and metal signage in Barcelona, the Maresme and the Vallès.'
+cardDescription: Custom furniture in iron and wood, hospitality furniture, shelving, partitions, barbecues and metal signage.
 
 coverImage: './cover.webp'
 coverAlt: 'Custom metal furniture with iron and wood structure in an interior space'
@@ -62,7 +63,7 @@ Each piece is designed according to the available space, intended use, structura
 
 ## Metal furniture for businesses, hospitality and retail
 
-We also work with bars, restaurants, terraces, retail spaces and professional environments. We fabricate counters, tables, stools, shelving, partitions and custom metal signage. We also make tables, stools, counters and display units, and pieces in series for chains and franchises with the same finish in every location.
+We also work with bars, restaurants, terraces, retail spaces and professional environments. We fabricate counters, tables, stools, shelving, partitions and custom metal signage. We also make tables, stools, counters and display units, and pieces in series for chains and franchises with the same finish in every location. One example is the [metal display units for an exhibition in Barcelona](/en/projects/custom-metal-display-units-exhibition-barcelona/).
 
 These elements must combine durability, ease of maintenance and visual consistency with the identity of the business.
 

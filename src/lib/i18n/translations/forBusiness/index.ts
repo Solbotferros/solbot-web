@@ -92,6 +92,7 @@ export const forBusinessTranslations = {
         items: [
           {
             title: 'Fabricación a partir de planos',
+            link: 'fabricacion-piezas-metalicas',
             description:
               'Nos pasáis planos, croquis o medidas y lo fabricamos en taller, listo para montar.',
           },
@@ -334,6 +335,7 @@ export const forBusinessTranslations = {
         items: [
           {
             title: 'Fabricació a partir de plànols',
+            link: 'fabricacion-piezas-metalicas',
             description:
               'Ens passeu plànols, croquis o mides i ho fabriquem al taller, a punt per muntar.',
           },
@@ -576,6 +578,7 @@ export const forBusinessTranslations = {
         items: [
           {
             title: 'Fabrication from drawings',
+            link: 'fabricacion-piezas-metalicas',
             description:
               'Send us drawings, sketches or measurements and we fabricate it in our workshop, ready to install.',
           },

@@ -5,7 +5,7 @@ serviceKey: 'metal_furniture'
 localizedSlug: 'mobiliario-metalico'
 
 featured: true
-order: 4
+order: 5
 draft: false
 
 title: 'Mobiliario metálico'
@@ -62,7 +62,7 @@ Cada pieza se diseña según el espacio disponible, el uso previsto, la carga qu
 
 ## Muebles metálicos para empresas, hostelería y comercios
 
-También trabajamos para bares, restaurantes, terrazas, comercios y espacios profesionales. Fabricamos mesas, taburetes, mostradores, expositores, estanterías metálicas, separadores de ambiente y cartelería metálica corporativa. También hacemos mesas, taburetes, mostradores y expositores, y piezas en serie para cadenas y franquicias con el mismo acabado en todos los locales.
+También trabajamos para bares, restaurantes, terrazas, comercios y espacios profesionales. Fabricamos mesas, taburetes, mostradores, expositores, estanterías metálicas, separadores de ambiente y cartelería metálica corporativa. También hacemos mesas, taburetes, mostradores y expositores, y piezas en serie para cadenas y franquicias con el mismo acabado en todos los locales. Un ejemplo son los [expositores metálicos para una exposición en Barcelona](/es/proyectos/expositores-metalicos-a-medida-exposicion-barcelona/).
 
 Estas piezas deben combinar resistencia, facilidad de uso, mantenimiento sencillo y una estética coherente con la imagen del negocio.
 

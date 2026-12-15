@@ -2,6 +2,7 @@
 import ContactCta from '@components/shared/ContactCta.astro';
 import RelatedProjects from '@components/shared/RelatedProjects.astro';
 import Layout from '@layouts/Layout.astro';
+import { getSocialImage } from '@lib/ui/social-image';
 import type { translations } from '@lib/i18n/translations';
 import type { Language } from '@lib/i18n/types';
 import { useTranslatedPath, useTranslations } from '@lib/i18n/utils';
@@ -10,6 +11,7 @@ import { Image, getImage } from 'astro:assets';
 import type { CollectionEntry } from 'astro:content';
 import { getCollection } from 'astro:content';
 
+import ProjectCta from '@components/projects/ProjectCta.astro';
 import ProjectServiceLinks from '@components/projects/ProjectServiceLinks.astro';
 import Lightbox from '@components/shared/Lightbox.astro';
 import SectionTitle from '@components/shared/SectionTitle.astro';
@@ -71,7 +73,13 @@ const lightboxImages = await Promise.all(
 );
 ---
 
-<Layout title={seoTitle ?? title} description={description} breadcrumbs={breadcrumbs}>
+<Layout
+  title={seoTitle ?? title}
+  description={description}
+  image={await getSocialImage(cover)}
+  imageAlt={coverAlt}
+  breadcrumbs={breadcrumbs}
+>
   <article>
     <section class="mx-auto max-w-6xl px-4 pt-16 pb-10 md:pt-24 md:pb-16">
       <header class="max-w-5xl">
@@ -142,8 +150,15 @@ const lightboxImages = await Promise.all(
         </button>
       </aside>
 
-      <div class="prose prose-content-text max-w-none md:pt-1">
-        <Content />
+      <div class="md:pt-1">
+        <div class="prose prose-content-text max-w-none">
+          <Content />
+        </div>
+
+        <ProjectCta
+          projectTitle={title}
+          isBusiness={sector === 'industry' || sector === 'hospitality_and_events'}
+        />
       </div>
     </section>
 

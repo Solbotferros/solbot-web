@@ -5,7 +5,7 @@ serviceKey: 'welding'
 localizedSlug: 'soldadura'
 
 featured: true
-order: 1
+order: 2
 draft: false
 
 title: 'Serveis de soldadura'

@@ -7,14 +7,26 @@ type Props = {
   description: string;
   href: string;
   image: ImageMetadata;
+  // Trabajos concretos de este servicio, enlazados dentro de la tarjeta
+  links?: { title: string; href: string }[];
+  compact?: boolean;
+  class?: string;
 };
 
-const { title, description, href, image } = Astro.props;
+const {
+  title,
+  description,
+  href,
+  image,
+  links = [],
+  compact = false,
+  class: className = '',
+} = Astro.props;
 ---
 
-<a href={href} class="group relative block overflow-visible">
+<div class={`group relative overflow-visible ${className}`}>
   <article
-    class="service-card border-border relative min-h-80 overflow-hidden shadow-sm transition duration-300 group-hover:shadow-xl md:min-h-95"
+    class="service-card border-border relative h-full min-h-80 overflow-hidden shadow-sm transition duration-300 group-hover:shadow-xl md:min-h-95"
   >
     <Image
       src={image}
@@ -25,24 +37,51 @@ const { title, description, href, image } = Astro.props;
 
     <div class="service-card__overlay"></div>
 
-    <div class="absolute inset-x-0 bottom-0 p-6 pr-28 text-white md:p-8 md:pr-32">
-      <h3 class="text-3xl leading-tight font-bold md:text-4xl">
-        {title}
+    <div
+      class:list={[
+        'absolute inset-x-0 bottom-0 p-6 text-white',
+        compact ? 'pr-24' : 'pr-28 md:p-8 md:pr-32',
+      ]}
+    >
+      <h3 class:list={['leading-tight font-bold', compact ? 'text-3xl' : 'text-3xl md:text-4xl']}>
+        <a href={href} class="after:absolute after:inset-0 after:content-['']">{title}</a>
       </h3>
 
-      <p class="mt-3 max-w-xl text-sm leading-relaxed text-white/80 md:text-base">
+      <p
+        class:list={[
+          'mt-3 max-w-xl text-sm leading-relaxed text-white/80',
+          !compact && 'md:text-base',
+        ]}
+      >
         {description}
       </p>
+
+      {
+        links.length > 0 && (
+          <ul class="relative z-10 mt-4 flex flex-wrap gap-2">
+            {links.map((link) => (
+              <li>
+                <a
+                  href={link.href}
+                  class="hover:border-primary hover:bg-primary hover:text-on-primary inline-flex rounded-full border border-white/40 bg-black/45 px-3.5 py-1.5 text-sm font-semibold text-white transition-colors"
+                >
+                  {link.title}
+                </a>
+              </li>
+            ))}
+          </ul>
+        )
+      }
     </div>
   </article>
 
   <span
-    class="bg-surface text-text border-border group-hover:border-primary group-hover:bg-primary group-hover:text-on-primary absolute right-6.5 bottom-6.5 z-20 flex h-14 w-14 translate-x-1/2 translate-y-1/2 items-center justify-center rounded-full border text-2xl font-bold shadow-[0_12px_30px_rgb(0_0_0/0.14)] transition-colors duration-300"
+    class="bg-surface text-text border-border group-hover:border-primary group-hover:bg-primary group-hover:text-on-primary pointer-events-none absolute right-6.5 bottom-6.5 z-20 flex h-14 w-14 translate-x-1/2 translate-y-1/2 items-center justify-center rounded-full border text-2xl font-bold shadow-[0_12px_30px_rgb(0_0_0/0.14)] transition-colors duration-300"
     aria-hidden="true"
   >
     <ArrowUpRight class="h-6 w-6" />
   </span>
-</a>
+</div>
 
 <style>
   .service-card {
@@ -94,7 +133,7 @@ const { title, description, href, image } = Astro.props;
         rgb(0 0 0 / 0.18) 55%,
         transparent 100%
       ),
-      linear-gradient(0deg, rgb(0 0 0 / 0.25) 0%, transparent 45%);
+      linear-gradient(0deg, rgb(0 0 0 / 0.5) 0%, rgb(0 0 0 / 0.32) 60%, transparent 100%);
 
     opacity: 1;
     transition: opacity 300ms ease;

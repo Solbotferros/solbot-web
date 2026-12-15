@@ -5,95 +5,91 @@ locationKey: maresme
 
 title: 'Estructuras metálicas en el Maresme'
 internalTitle: 'Estructuras metálicas Maresme'
-description: 'Fabricación y montaje de estructuras metálicas en el Maresme para viviendas, jardines, exteriores, comunidades, reformas y proyectos a medida.'
+description: 'Taller propio en Vilassar de Mar. Refuerzos, vigas, pilares, bancadas, ampliaciones y pérgolas en todo el Maresme: fabricamos y montamos nosotros.'
 localizedSlug: 'estructuras-metalicas-maresme'
 
 featured: false
 order: 31
 draft: false
 
-coverImage: '../estructuras-metalicas/cover.webp'
-coverAlt: 'Estructura metálica a medida instalada en un espacio exterior'
+coverImage: './cover.webp'
+coverAlt: 'Vigas metálicas de refuerzo en el techo de una vivienda de Cabrils, en el Maresme'
 
-intro: 'En Solbot Ferros fabricamos e instalamos estructuras metálicas en el Maresme para viviendas, jardines, terrazas, comunidades, fincas, reformas y pequeños proyectos profesionales. Diseñamos soluciones resistentes, funcionales y adaptadas al entorno.'
+intro: 'En Solbot Ferros fabricamos y montamos estructuras metálicas en el Maresme para constructoras, empresas de reformas, industria, comunidades y viviendas.'
 
 approach:
-  title: 'Estructuras metálicas resistentes para exterior'
+  title: 'Vuestro taller de estructuras metálicas en el Maresme'
   items:
-    - title: 'Diseño adaptado al entorno'
-      description: 'Valoramos ubicación, exposición exterior, humedad, uso previsto y acabados antes de fabricar.'
-    - title: 'Fabricación robusta'
-      description: 'Trabajamos con hierro y acero para crear estructuras sólidas, funcionales y ajustadas a cada espacio.'
-    - title: 'Protección y durabilidad'
-      description: 'Recomendamos acabados y tratamientos adecuados para mejorar la resistencia frente al desgaste y la intemperie.'
+    - title: 'Estamos aquí'
+      description: 'El taller está en Vilassar de Mar. Medimos, fabricamos y entregamos sin salir de la comarca.'
+    - title: 'Fabricamos y montamos'
+      description: 'El mismo equipo se encarga de todo y habláis directamente con el responsable de vuestro proyecto, sin intermediarios.'
+    - title: 'Documentación al día'
+      description: 'CAE y PRL al día y seguro de responsabilidad civil, para entrar en obra o en planta sin retrasos.'
 
 localContext:
-  title: 'Estructuras metálicas para viviendas y exteriores en el Maresme'
-  description: 'En el Maresme muchas estructuras se instalan en terrazas, patios, jardines o zonas expuestas a humedad y salitre. Por eso diseñamos cada pieza pensando en resistencia, evacuación de agua, protección anticorrosión y mantenimiento.'
+  title: 'Trabajamos en todo el Maresme'
+  description: 'Desde una viga para abrir un espacio en una reforma hasta las bancadas de una instalación industrial. Nos adaptamos al plano del técnico o tomamos medidas nosotros.'
   points:
-    - label: 'Espacios'
-      value: 'Viviendas, jardines, terrazas, comunidades, fincas y accesos exteriores.'
-    - label: 'Trabajos'
-      value: 'Pérgolas, refuerzos, soportes, escaleras, cerramientos y estructuras a medida.'
+    - label: 'Clientes'
+      value: 'Constructoras, empresas de reformas, arquitectos, administradores de fincas, instaladoras, industria y particulares.'
+    - label: 'Municipios'
+      value: 'Vilassar de Mar, Vilassar de Dalt, Cabrils, Cabrera de Mar, Premià de Mar, El Masnou, Alella, Argentona, Mataró y alrededores.'
 
 commonJobs:
-  - title: 'Pérgolas y estructuras exteriores'
-    description: 'Fabricamos estructuras metálicas para patios, terrazas, jardines y zonas exteriores de viviendas.'
-  - title: 'Refuerzos y soportes metálicos'
-    description: 'Creamos soluciones para reforzar elementos existentes o añadir soporte estructural donde sea necesario.'
-  - title: 'Estructuras para accesos y desniveles'
-    description: 'Realizamos escaleras, plataformas, pasarelas y elementos metálicos adaptados al terreno o al espacio disponible.'
-  - title: 'Estructuras protegidas para intemperie'
-    description: 'Planteamos acabados y tratamientos adecuados para piezas expuestas a humedad, sol y ambiente costero.'
+  - title: 'Vigas, pilares y refuerzos'
+    description: 'Colocación de vigas y pilares metálicos en viviendas, edificios y naves, con las indicaciones del técnico o de la dirección facultativa.'
+  - title: 'Bancadas y soportes'
+    description: 'Para instalaciones, equipos y maquinaria pesada. Una sola unidad o una serie.'
+  - title: 'Ampliaciones y estructuras en obra'
+    description: 'Estructuras para ganar superficie, resolver accesos o reforzar lo que ya existe.'
+  - title: 'Pérgolas y estructuras de exterior'
+    description: 'Para patios, terrazas, jardines y zonas comunes, a la medida del espacio.'
+  - title: 'Escaleras, plataformas y pasarelas'
+    description: 'Para salvar desniveles en naves, locales, comunidades y viviendas.'
+
+featuredProjects:
+  - refuerzo-vigas-metalicas
+  - soportes-metalicos-instalacion-gas
+  - muro-contencion-estructura
 
 relatedServices:
   - welding
   - metalwork
+  - custom_parts
 
 relatedLocations:
   - barcelona
   - valles
-  - vilassar
-  - mataro
 
 cta:
-  title: '¿Necesitas una estructura metálica en el Maresme?'
-  description: 'Explícanos qué quieres construir, reforzar o proteger y te orientamos con una solución a medida.'
+  title: '¿Necesitáis una estructura metálica en el Maresme?'
+  description: 'Enviadnos el plano, unas medidas o unas fotos y os preparamos un presupuesto.'
 
 faqs:
-  - question: '¿Hacéis estructuras metálicas para exteriores?'
-    answer: 'Sí. Fabricamos estructuras para patios, terrazas, jardines, accesos, pérgolas, cerramientos y otros espacios exteriores.'
-  - question: '¿Qué acabado recomendáis cerca del mar?'
-    answer: 'Depende de la exposición, pero en ambientes costeros conviene valorar imprimaciones, pinturas adecuadas, galvanizado u otros tratamientos anticorrosión.'
-  - question: '¿Podéis adaptar una estructura a una vivienda existente?'
-    answer: 'Sí. Tomamos medidas y estudiamos el espacio para fabricar una solución ajustada al entorno y al uso previsto.'
-  - question: '¿Trabajáis en comunidades o fincas?'
-    answer: 'Sí. Realizamos estructuras metálicas para comunidades, viviendas, fincas, accesos y zonas exteriores compartidas.'
+  - question: '¿Dónde está vuestro taller?'
+    answer: 'En Vilassar de Mar. Desde aquí trabajamos en todo el Maresme, y también en el Barcelonès y el Vallès.'
+  - question: '¿Trabajáis con arquitectos y empresas de reformas?'
+    answer: 'Sí. Trabajamos con el plano y las indicaciones del técnico o de la dirección facultativa, y tomamos medidas en obra si hace falta.'
+  - question: '¿Hacéis trabajos para particulares?'
+    answer: 'Sí. Hacemos pérgolas, escaleras, refuerzos y otras estructuras para viviendas. En los refuerzos estructurales hace falta la indicación de un técnico.'
+  - question: '¿Qué protección recomendáis cerca del mar?'
+    answer: 'Depende de lo expuesta que esté la estructura. El salitre acelera la corrosión, así que conviene decidir el tratamiento antes de fabricar: galvanizado, imprimación y pintura adecuada, o una combinación.'
+  - question: '¿Podéis ser nuestro taller habitual en el Maresme?'
+    answer: 'Sí. Es justo lo que buscamos: empresas que confíen en nosotros para sus encargos de forma continuada.'
 
-seoTitle: 'Estructuras metálicas a medida en el Maresme | Solbot Ferros'
+seoTitle: 'Estructuras metálicas Maresme | Taller propio'
 noindex: false
 ---
 
-## Estructuras metálicas para viviendas y exteriores en el Maresme
+## Estructuras metálicas fabricadas en el Maresme
 
-En Solbot Ferros fabricamos estructuras metálicas en el Maresme para viviendas, comunidades, jardines, terrazas, fincas y proyectos exteriores. Trabajamos con soluciones a medida que combinan resistencia, funcionalidad y acabados adecuados para cada entorno.
+En Solbot Ferros fabricamos estructuras metálicas de hierro y acero en nuestro taller de Vilassar de Mar y las montamos en todo el Maresme.
 
-En esta zona, muchas estructuras están expuestas a humedad, salitre, lluvia, sol y cambios de temperatura. Por eso es importante pensar no solo en la forma de la estructura, sino también en su protección, drenaje, mantenimiento y durabilidad.
+Hacemos [refuerzos estructurales](/es/servicios/refuerzos-estructurales-metalicos/) con vigas y pilares, [bancadas y soportes](/es/servicios/bancadas-soportes-metalicos/) para instalaciones y maquinaria, ampliaciones, pérgolas y escaleras.
 
-## Pérgolas, soportes y estructuras auxiliares
+## Algunos trabajos en el Maresme
 
-Realizamos pérgolas metálicas, soportes, escaleras, plataformas, cerramientos, estructuras auxiliares y refuerzos para espacios exteriores. Cada pieza se fabrica según medidas, uso previsto y condiciones de instalación.
+Algunos ejemplos son el [refuerzo con vigas metálicas de una vivienda en Cabrils](/es/proyectos/refuerzo-estructural-vigas-metalicas-cabrils/), el [refuerzo de un muro de contención](/es/proyectos/muro-contencion-refuerzo-estructura-metalica-cabrils/), también en Cabrils, o los [soportes y bancadas para una instalación de gas](/es/proyectos/soportes-bancadas-metalicas-instalacion-gas-industrial/) que fabricamos en nuestro taller.
 
-Cuando el proyecto lo requiere, estudiamos cómo se integrará la estructura con elementos ya existentes: muros, pavimentos, fachadas, accesos o zonas de jardín.
-
-## Resistencia y protección frente al ambiente costero
-
-En el Maresme, el entorno costero puede acelerar el desgaste de las estructuras metálicas si no se plantean bien desde el inicio. Una buena fabricación debe ir acompañada de un acabado adecuado y de un diseño que evite acumulaciones de agua o puntos críticos de oxidación.
-
-Por eso recomendamos tratamientos y acabados según la exposición real de cada pieza.
-
-## Fabricación y montaje directo
-
-Trabajamos de forma directa desde la medición hasta el montaje. Esto nos permite ajustar mejor la estructura, controlar el acabado y resolver detalles técnicos antes de la instalación final.
-
-Si necesitas una estructura metálica para una vivienda, jardín, terraza o comunidad en el Maresme, podemos ayudarte a definir una solución resistente y adaptada al entorno.
+Si estáis pensando en quitar un muro de carga, en esta guía explicamos [cómo se coloca una viga metálica](/es/blog/viga-metalica-quitar-muro-de-carga/). Y si buscáis un taller habitual para vuestras obras, en la página [para empresas](/es/empresas/) os contamos cómo trabajamos.

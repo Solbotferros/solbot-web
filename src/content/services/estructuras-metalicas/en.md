@@ -5,13 +5,14 @@ serviceKey: 'metal_structures'
 localizedSlug: 'metal-structures'
 
 featured: true
-order: 2
+order: 1
 draft: false
 
 title: 'Metal Structures'
 internalTitle: 'Estructuras metálicas'
 
-description: Design, fabrication and installation of pergolas, canopies, carports, enclosures, beams and structural reinforcements.
+description: 'Metal structures made and installed in Barcelona, the Maresme and the Vallès: beams, columns, reinforcement, mezzanines, canopies and pergolas.'
+cardDescription: 'Beams, columns, reinforcement, mezzanines, enclosures, canopies and pergolas for construction, industry and homes.'
 
 coverImage: './cover.webp'
 coverAlt: 'Outdoor metal structure installed next to a residential property'

@@ -1,0 +1,47 @@
+---
+import WhatsappIcon from '@components/icons/WhatsappIcon.astro';
+import businessInfo from '@lib/business/info';
+import { formatWhatsappLink } from '@lib/business/utils';
+import { interpolate, useTranslatedPath, useTranslations, type Language } from '@lib/i18n/utils';
+
+interface Props {
+  projectTitle: string;
+  // En proyectos de industria el formulario se abre con «Empresa» ya marcado
+  isBusiness?: boolean;
+}
+
+const { projectTitle, isBusiness = false } = Astro.props;
+
+const lang = Astro.currentLocale as Language;
+const { t } = useTranslations(lang);
+const trPath = useTranslatedPath(lang);
+
+const contactHref = `${trPath('/contacto')}${isBusiness ? '?tipo=empresa' : ''}`;
+const whatsappLink = formatWhatsappLink(
+  businessInfo.phone,
+  interpolate(t('projects.ctaWhatsapp'), { project: projectTitle }),
+);
+---
+
+<div class="border-border mt-8 border-t pt-6">
+  <p class="text-text text-lg font-semibold">{t('projects.ctaTitle')}</p>
+
+  <div class="mt-4 flex flex-wrap items-center gap-3">
+    <a
+      href={contactHref}
+      class="bg-primary hover:bg-primary-hover text-on-primary inline-flex h-11 items-center justify-center rounded-full px-5 text-sm font-semibold transition-colors"
+      data-umami-event="proyecto-presupuesto"
+    >
+      {t('projects.ctaPrimary')}
+    </a>
+
+    <a
+      href={whatsappLink}
+      class="border-border bg-surface text-text hover:bg-surface-hover inline-flex h-11 items-center justify-center gap-2 rounded-full border px-5 text-sm font-semibold transition-colors"
+      data-umami-event="proyecto-whatsapp"
+    >
+      <WhatsappIcon aria-hidden="true" class="block size-5 shrink-0" />
+      <span>WhatsApp</span>
+    </a>
+  </div>
+</div>

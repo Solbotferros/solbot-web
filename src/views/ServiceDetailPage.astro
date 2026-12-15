@@ -10,6 +10,7 @@ import ServiceNavigationLinks from '@components/services/ServiceNavigationLinks.
 import FaqAccordion from '@components/shared/FaqAccordion.astro';
 import RelatedProjects from '@components/shared/RelatedProjects.astro';
 import Layout from '@layouts/Layout.astro';
+import { getSocialImage } from '@lib/ui/social-image';
 import businessInfo from '@lib/business/info';
 import { interpolate, useTranslatedPath, useTranslations, type Language } from '@lib/i18n/utils';
 
@@ -26,7 +27,7 @@ interface Props {
 
 const { service, Content } = Astro.props;
 
-const { title, description, coverImage, coverAlt, approach, cta, seoTitle } = service.data;
+const { title, heading, description, coverImage, coverAlt, approach, cta, seoTitle } = service.data;
 
 const siteUrl = Astro.site?.origin ?? 'https://solbot-ferros.es';
 const currentUrl = `${siteUrl}${Astro.url.pathname}`;
@@ -89,7 +90,8 @@ const pinnedProjects = service.data.featuredProjects
 
 // En las páginas de trabajos especializados solo salen los proyectos elegidos
 const relatedProjectsToShow =
-  service.data.type === 'service-specialty' && pinnedProjects.length > 0
+  (service.data.type === 'service-specialty' || service.data.serviceKey === 'custom_parts') &&
+  pinnedProjects.length > 0
     ? pinnedProjects.slice(0, 3)
     : [
         ...pinnedProjects,
@@ -105,7 +107,7 @@ const serviceSchema = {
   '@type': 'Service',
   '@id': `${currentUrl}#service`,
 
-  name: title,
+  name: heading ?? title,
   description,
   url: currentUrl,
   inLanguage: lang,
@@ -171,6 +173,8 @@ const breadcrumbs = [
 <Layout
   title={seoTitle ?? title}
   description={description}
+  image={await getSocialImage(coverImage)}
+  imageAlt={coverAlt}
   breadcrumbs={breadcrumbs}
   showBreadcrumbs={false}
 >
@@ -181,7 +185,7 @@ const breadcrumbs = [
 
   <section class="space-y-24">
     <ServiceDetailHero
-      title={title}
+      title={heading ?? title}
       description={description}
       coverImage={coverImage}
       coverAlt={coverAlt}
@@ -216,11 +220,13 @@ const breadcrumbs = [
           />
 
           <CommonJobsList
-            title={service.data.type === 'service-location' && locationLabel
-              ? interpolate(t('services.commonJobsTitleSpecific'), {
-                  workType: lowercaseFirst(title),
-                })
-              : t('services.commonJobsTitle')}
+            title={service.data.commonJobsTitle
+              ? service.data.commonJobsTitle
+              : service.data.type === 'service-location' && locationLabel
+                ? interpolate(t('services.commonJobsTitleSpecific'), {
+                    workType: lowercaseFirst(title),
+                  })
+                : t('services.commonJobsTitle')}
             items={service.data.commonJobs}
           />
 

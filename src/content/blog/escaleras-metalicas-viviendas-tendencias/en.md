@@ -1,7 +1,7 @@
 ---
 title: 'Metal staircase trends for homes'
 localizedSlug: 'metal-staircases-home-trends'
-description: 'Discover which designs, finishes, and material combinations are shaping trends in custom metal staircases.'
+description: 'Discover which designs, finishes and material combinations are shaping trends in custom metal staircases for modern homes.'
 
 pubDate: '2026-04-21'
 updatedDate: '2026-04-22'

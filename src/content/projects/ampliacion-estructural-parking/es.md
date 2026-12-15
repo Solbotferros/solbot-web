@@ -16,13 +16,11 @@ serviceKeys: ['metal_structures', 'welding']
 cover: './cover.webp'
 coverAlt: 'Estructura metálica instalada para ampliación en rampa de parking'
 
-gallery: []
-  # - image: './gallery/01.webp'
-  #   alt: 'Detalle del soporte metálico instalado en rampa de parking'
-  # - image: './gallery/02.webp'
-  #   alt: 'Vista de la estructura metálica anclada a muro de hormigón'
-  # - image: './gallery/03.webp'
-  #   alt: 'Detalle de unión entre vigas metálicas y soporte vertical'
+gallery:
+  - image: './gallery/img1.webp'
+    alt: 'Vista completa de la rampa de parking de Badalona con la estructura metálica ya terminada'
+  - image: './gallery/img2.webp'
+    alt: 'Trabajo en obra sobre un perfil de acero para la ampliación de la rampa'
 
 homePreview: false
 featured: false
@@ -36,4 +34,4 @@ La intervención requería adaptar nuevos elementos estructurales a una base exi
 
 Se prestó especial atención a los puntos de anclaje y a la alineación de los elementos, asegurando un comportamiento estructural fiable en un entorno de uso intensivo. Este tipo de trabajos exige precisión en la ejecución y una correcta adaptación a las condiciones reales de obra.
 
-El resultado es una ampliación estructural sólida y funcional, que permite optimizar el espacio del parking manteniendo la seguridad y la estabilidad del sistema.
+El resultado es una ampliación estructural sólida y funcional: antes los coches pasaban muy justos y ahora el giro en la rampa es mucho más cómodo.
