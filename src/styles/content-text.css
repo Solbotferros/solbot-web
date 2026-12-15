@@ -33,6 +33,11 @@
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1rem;
 }
+@media (min-width: 640px) {
+  .piece-drawings > div {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
 .piece-drawings > div > div {
   border: 1px solid var(--color-border);
   border-radius: 1rem;
@@ -56,6 +61,9 @@
 }
 .piece-drawings .l {
   fill: color-mix(in oklab, var(--color-text) 16%, var(--color-surface));
+}
+.piece-drawings .k {
+  fill: color-mix(in oklab, var(--color-text) 62%, var(--color-surface));
 }
 .piece-drawings .h {
   fill: var(--color-surface);
