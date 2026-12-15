@@ -216,11 +216,13 @@ const breadcrumbs = [
           />
 
           <CommonJobsList
-            title={service.data.type === 'service-location' && locationLabel
-              ? interpolate(t('services.commonJobsTitleSpecific'), {
-                  workType: lowercaseFirst(title),
-                })
-              : t('services.commonJobsTitle')}
+            title={service.data.commonJobsTitle
+              ? service.data.commonJobsTitle
+              : service.data.type === 'service-location' && locationLabel
+                ? interpolate(t('services.commonJobsTitleSpecific'), {
+                    workType: lowercaseFirst(title),
+                  })
+                : t('services.commonJobsTitle')}
             items={service.data.commonJobs}
           />
 

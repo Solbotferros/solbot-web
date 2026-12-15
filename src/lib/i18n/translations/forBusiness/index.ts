@@ -92,6 +92,7 @@ export const forBusinessTranslations = {
         items: [
           {
             title: 'Fabricación a partir de planos',
+            link: 'fabricacion-piezas-metalicas',
             description:
               'Nos pasáis planos, croquis o medidas y lo fabricamos en taller, listo para montar.',
           },

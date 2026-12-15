@@ -26,6 +26,7 @@ const businessInfo = {
     'Estructuras metálicas',
     'Refuerzos estructurales metálicos',
     'Bancadas y soportes metálicos',
+    'Fabricación de piezas metálicas a medida',
     'Carpintería metálica',
     'Soldadura profesional',
     'Rejas metálicas',
