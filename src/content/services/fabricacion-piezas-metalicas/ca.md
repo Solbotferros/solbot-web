@@ -26,6 +26,8 @@ commonJobs:
     description: 'Tallades a mida i foradades on ho necessiteu.'
   - title: 'Escaires, cartel·les i suports'
     description: 'Peces d’unió i de recolzament per a instal·lacions, màquines i estructures.'
+  - title: 'Suports per a canonades'
+    description: 'Per a instal·lacions de gas, aigua, climatització o electricitat, a la mida de cada recorregut.'
   - title: 'Marcs, bastidors i conjunts soldats'
     description: 'Peces formades per diversos perfils, soldades i a punt per muntar.'
   - title: 'Portelles de registre i tapes'

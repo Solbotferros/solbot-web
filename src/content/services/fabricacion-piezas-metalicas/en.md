@@ -26,6 +26,8 @@ commonJobs:
     description: 'Cut to size and drilled where you need it.'
   - title: 'Brackets, gussets and supports'
     description: 'Joining and supporting parts for installations, machines and structures.'
+  - title: 'Pipe supports'
+    description: 'For gas, water, air conditioning or electrical installations, made to fit each pipe run.'
   - title: 'Frames and welded assemblies'
     description: 'Parts made from several sections, welded and ready to install.'
   - title: 'Access doors and covers'

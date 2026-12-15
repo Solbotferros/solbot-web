@@ -26,6 +26,8 @@ commonJobs:
     description: 'Cortadas a medida y taladradas donde lo necesitáis.'
   - title: 'Escuadras, cartelas y soportes'
     description: 'Piezas de unión y de apoyo para instalaciones, máquinas y estructuras.'
+  - title: 'Soportes para tuberías'
+    description: 'Para instalaciones de gas, agua, climatización o electricidad, a la medida de cada recorrido.'
   - title: 'Marcos, bastidores y conjuntos soldados'
     description: 'Piezas formadas por varios perfiles, soldadas y listas para montar.'
   - title: 'Puertas de registro y tapas'
