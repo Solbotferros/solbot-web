@@ -16,7 +16,11 @@ serviceKeys: ['metal_structures', 'welding']
 cover: './cover.jpeg'
 coverAlt: 'Bigues metàl·liques instal·lades al sostre d’un habitatge per a reforç estructural'
 
-gallery: []
+gallery:
+  - image: './gallery/img1.webp'
+    alt: 'Bigues d’acer col·locades sota les antigues bigues de fusta del sostre de l’habitatge'
+  - image: './gallery/img2.webp'
+    alt: 'Detall de la unió entre les bigues d’acer i el seu suport a la paret'
 
 homePreview: false
 featured: false
