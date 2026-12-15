@@ -148,7 +148,10 @@ const lightboxImages = await Promise.all(
           <Content />
         </div>
 
-        <ProjectCta projectTitle={title} isBusiness={sector === 'industry'} />
+        <ProjectCta
+          projectTitle={title}
+          isBusiness={sector === 'industry' || sector === 'hospitality_and_events'}
+        />
       </div>
     </section>
 

@@ -62,7 +62,7 @@ Each piece is designed according to the available space, intended use, structura
 
 ## Metal furniture for businesses, hospitality and retail
 
-We also work with bars, restaurants, terraces, retail spaces and professional environments. We fabricate counters, tables, stools, shelving, partitions and custom metal signage. We also make tables, stools, counters and display units, and pieces in series for chains and franchises with the same finish in every location.
+We also work with bars, restaurants, terraces, retail spaces and professional environments. We fabricate counters, tables, stools, shelving, partitions and custom metal signage. We also make tables, stools, counters and display units, and pieces in series for chains and franchises with the same finish in every location. One example is the [metal display units for an exhibition in Barcelona](/en/projects/custom-metal-display-units-exhibition-barcelona/).
 
 These elements must combine durability, ease of maintenance and visual consistency with the identity of the business.
 
