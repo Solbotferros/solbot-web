@@ -16,13 +16,11 @@ serviceKeys: ['metal_structures', 'welding']
 cover: './cover.webp'
 coverAlt: 'Metal structure installed for the extension of a parking ramp'
 
-gallery: []
-  # - image: './gallery/01.webp'
-  #   alt: 'Detail of the metal support installed on a parking ramp'
-  # - image: './gallery/02.webp'
-  #   alt: 'View of the metal structure anchored to a concrete wall'
-  # - image: './gallery/03.webp'
-  #   alt: 'Detail of the connection between metal beams and vertical support'
+gallery:
+  - image: './gallery/img1.webp'
+    alt: 'Full view of the car park ramp in Badalona with the finished steel structure'
+  - image: './gallery/img2.webp'
+    alt: 'On-site work on a steel section for the ramp extension'
 
 homePreview: false
 featured: false
@@ -36,4 +34,4 @@ The intervention required adapting new structural elements to an existing concre
 
 Special attention was paid to the anchoring points and the alignment of the elements, ensuring reliable structural performance in a high-use environment. This type of work requires precise execution and correct adaptation to the real conditions on site.
 
-The result is a solid and functional structural extension that optimises the parking area while maintaining the safety and stability of the system.
+The result is a solid, functional structural extension: cars used to pass with very little room, and turning on the ramp is now much easier.

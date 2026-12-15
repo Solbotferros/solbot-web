@@ -41,6 +41,7 @@ commonJobs:
     description: 'If there is no drawing, we measure the original part and make it again.'
 featuredProjects:
   - soportes-metalicos-instalacion-gas
+  - puerta-registro-vivienda
 relatedServices:
   - metal_structures
   - welding

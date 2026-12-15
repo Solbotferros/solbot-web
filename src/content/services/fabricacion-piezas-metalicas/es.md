@@ -41,6 +41,7 @@ commonJobs:
     description: 'Si no hay plano, tomamos las medidas de la pieza original y la volvemos a fabricar.'
 featuredProjects:
   - soportes-metalicos-instalacion-gas
+  - puerta-registro-vivienda
 relatedServices:
   - metal_structures
   - welding

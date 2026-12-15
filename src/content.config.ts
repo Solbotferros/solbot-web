@@ -79,7 +79,9 @@ const projects = defineCollection({
         'agriculture',
       ]),
       serviceKeys: z
-        .array(z.enum(['welding', 'metal_structures', 'metalwork', 'metal_furniture']))
+        .array(
+          z.enum(['welding', 'metal_structures', 'metalwork', 'metal_furniture', 'custom_parts']),
+        )
         .default([]),
 
       service: z.string().optional(),

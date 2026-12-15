@@ -41,6 +41,7 @@ commonJobs:
     description: 'Si no hi ha plànol, prenem les mides de la peça original i la tornem a fabricar.'
 featuredProjects:
   - soportes-metalicos-instalacion-gas
+  - puerta-registro-vivienda
 relatedServices:
   - metal_structures
   - welding

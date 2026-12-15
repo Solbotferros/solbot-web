@@ -16,13 +16,11 @@ serviceKeys: ['metal_structures', 'welding']
 cover: './cover.webp'
 coverAlt: 'Estructura metàl·lica instal·lada per a l’ampliació d’una rampa de pàrquing'
 
-gallery: []
-  # - image: './gallery/01.webp'
-  #   alt: 'Detall del suport metàl·lic instal·lat en una rampa de pàrquing'
-  # - image: './gallery/02.webp'
-  #   alt: 'Vista de l’estructura metàl·lica ancorada a un mur de formigó'
-  # - image: './gallery/03.webp'
-  #   alt: 'Detall de la unió entre bigues metàl·liques i suport vertical'
+gallery:
+  - image: './gallery/img1.webp'
+    alt: 'Vista completa de la rampa de pàrquing de Badalona amb l’estructura metàl·lica ja acabada'
+  - image: './gallery/img2.webp'
+    alt: 'Treball a l’obra sobre un perfil d’acer per a l’ampliació de la rampa'
 
 homePreview: false
 featured: false
@@ -36,4 +34,4 @@ La intervenció requeria adaptar nous elements estructurals a una base existent 
 
 Es va prestar una atenció especial als punts d’ancoratge i a l’alineació dels elements, assegurant un comportament estructural fiable en un entorn d’ús intensiu. Aquest tipus de treballs exigeix precisió en l’execució i una correcta adaptació a les condicions reals de l’obra.
 
-El resultat és una ampliació estructural sòlida i funcional, que permet optimitzar l’espai del pàrquing mantenint la seguretat i l’estabilitat del sistema.
+El resultat és una ampliació estructural sòlida i funcional: abans els cotxes passaven molt justos i ara el gir a la rampa és molt més còmode.
