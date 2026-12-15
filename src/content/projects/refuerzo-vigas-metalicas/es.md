@@ -16,7 +16,11 @@ serviceKeys: ['metal_structures', 'welding']
 cover: './cover.jpeg'
 coverAlt: 'Vigas metálicas instaladas en techo de vivienda para refuerzo estructural'
 
-gallery: []
+gallery:
+  - image: './gallery/img1.webp'
+    alt: 'Vigas de acero colocadas bajo las antiguas vigas de madera del techo de la vivienda'
+  - image: './gallery/img2.webp'
+    alt: 'Detalle de la unión entre las vigas de acero y su apoyo en la pared'
 
 homePreview: false
 featured: false

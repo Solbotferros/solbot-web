@@ -16,7 +16,11 @@ serviceKeys: ['metal_structures', 'welding']
 cover: './cover.jpeg'
 coverAlt: 'Metal beams installed on the ceiling of a home for structural reinforcement'
 
-gallery: []
+gallery:
+  - image: './gallery/img1.webp'
+    alt: 'Steel beams fitted beneath the old timber beams in the ceiling of the house'
+  - image: './gallery/img2.webp'
+    alt: 'Close-up of the joint between the steel beams and their support on the wall'
 
 homePreview: false
 featured: false
