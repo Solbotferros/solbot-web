@@ -68,6 +68,8 @@ En Solbot Ferros fabricamos piezas metálicas a medida para instaladoras, indust
 
 Podéis pedirnos una unidad para resolver una avería o una serie para toda una instalación. En las series controlamos que todas las piezas salgan iguales, para que en obra encajen a la primera.
 
+![Tubos de acero cortados a medida en serie sobre la mesa de trabajo del taller](./serie-tubos-cortados.webp)
+
 Si trabajáis con varias entregas, organizamos la fabricación por lotes. Así lo hicimos con los [soportes y bancadas para una instalación de gas industrial](/es/proyectos/soportes-bancadas-metalicas-instalacion-gas-industrial/).
 
 ## Un taller al que volver a llamar

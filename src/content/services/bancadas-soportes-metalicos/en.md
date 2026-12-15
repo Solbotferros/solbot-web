@@ -10,7 +10,7 @@ title: 'Steel bases and supports for installations and machinery'
 internalTitle: 'Steel bases and supports'
 description: 'We fabricate and install custom steel bases and supports for industrial installations, equipment and heavy machinery in Barcelona, the Maresme and the Vallès.'
 coverImage: './cover.webp'
-coverAlt: 'Steel bases in the Solbot Ferros workshop in Vilassar de Mar, ready for installation'
+coverAlt: 'Fabrication of a steel base in the Solbot Ferros workshop in Vilassar de Mar'
 approach:
   title: 'Bases designed for load, anchoring and installation'
   items:
