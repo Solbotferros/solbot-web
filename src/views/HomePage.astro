@@ -8,6 +8,7 @@ import Projects from '@components/home/ProjectsPreview.astro';
 import Sectors from '@components/home/Sectors.astro';
 import WhyUs from '@components/home/WhyUs.astro';
 import ServiceAreas from '@components/sections/serviceArea/ServiceArea.astro';
+import CompanyWorks from '@components/shared/CompanyWorks.astro';
 import ContactCta from '@components/shared/ContactCta.astro';
 import Services from '@components/shared/ServicesGrid.astro';
 
@@ -25,6 +26,7 @@ const { t } = useTranslations(Astro.currentLocale as Language);
   <div class="space-y-24 md:space-y-32">
     <Hero />
     <Services showHeader={true} showViewAll={true} />
+    <CompanyWorks />
     <WhyUs />
     <Sectors />
     <Projects />

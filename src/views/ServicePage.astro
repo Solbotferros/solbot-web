@@ -6,6 +6,7 @@ import ServiceAreas from '@components/sections/serviceArea/ServiceArea.astro';
 import WorkProcess from '@components/sections/WorkProcess.astro';
 import ServiceHero from '@components/services/ServiceHero.astro';
 import ServiceSeoText from '@components/services/ServiceSeoText.astro';
+import CompanyWorks from '@components/shared/CompanyWorks.astro';
 import ContactCta from '@components/shared/ContactCta.astro';
 import Services from '@components/shared/ServicesGrid.astro';
 
@@ -23,6 +24,7 @@ const { t } = useTranslations(Astro.currentLocale as Language);
       <ServiceHero />
       <Services showHeader={false} />
     </div>
+    <CompanyWorks />
     <WorkProcess />
     <Sectors />
     <ServiceAreas />
