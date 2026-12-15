@@ -5,95 +5,91 @@ locationKey: maresme
 
 title: 'Estructures metàl·liques al Maresme'
 internalTitle: 'Estructuras metálicas Maresme'
-description: 'Fabricació i muntatge d’estructures metàl·liques al Maresme per a habitatges, jardins, exteriors, comunitats, reformes i projectes a mida.'
+description: 'Taller propi a Vilassar de Mar. Reforços, bigues, pilars, bancades, ampliacions i pèrgoles a tot el Maresme: fabriquem i muntem nosaltres.'
 localizedSlug: 'estructures-metalliques-maresme'
 
 featured: false
 order: 31
 draft: false
 
-coverImage: '../estructuras-metalicas/cover.webp'
-coverAlt: 'Estructura metàl·lica a mida instal·lada en un espai exterior'
+coverImage: './cover.webp'
+coverAlt: 'Bigues metàl·liques de reforç al sostre d’un habitatge de Cabrils, al Maresme'
 
-intro: 'A Solbot Ferros fabriquem i instal·lem estructures metàl·liques al Maresme per a habitatges, jardins, terrasses, comunitats, finques, reformes i petits projectes professionals. Dissenyem solucions resistents, funcionals i adaptades a l’entorn.'
+intro: 'A Solbot Ferros fabriquem i muntem estructures metàl·liques al Maresme per a constructores, empreses de reformes, indústria, comunitats i habitatges.'
 
 approach:
-  title: 'Estructures metàl·liques resistents per a exterior'
+  title: 'El vostre taller d’estructures metàl·liques al Maresme'
   items:
-    - title: 'Disseny adaptat a l’entorn'
-      description: 'Valorem ubicació, exposició exterior, humitat, ús previst i acabats abans de fabricar.'
-    - title: 'Fabricació robusta'
-      description: 'Treballem amb ferro i acer per crear estructures sòlides, funcionals i ajustades a cada espai.'
-    - title: 'Protecció i durabilitat'
-      description: 'Recomanem acabats i tractaments adequats per millorar la resistència davant el desgast i la intempèrie.'
+    - title: 'Som aquí'
+      description: 'El taller és a Vilassar de Mar. Mesurem, fabriquem i entreguem sense sortir de la comarca.'
+    - title: 'Fabriquem i muntem'
+      description: 'El mateix equip s’encarrega de tot i parleu directament amb el responsable del vostre projecte, sense intermediaris.'
+    - title: 'Documentació al dia'
+      description: 'CAE i PRL al dia i assegurança de responsabilitat civil, per entrar a l’obra o a la planta sense retards.'
 
 localContext:
-  title: 'Estructures metàl·liques per a habitatges i exteriors al Maresme'
-  description: 'Al Maresme moltes estructures s’instal·len en terrasses, patis, jardins o zones exposades a humitat i salnitre. Per això dissenyem cada peça pensant en resistència, evacuació d’aigua, protecció anticorrosió i manteniment.'
+  title: 'Treballem a tot el Maresme'
+  description: 'Des d’una biga per obrir un espai en una reforma fins a les bancades d’una instal·lació industrial. Ens adaptem al plànol del tècnic o prenem mides nosaltres.'
   points:
-    - label: 'Espais'
-      value: 'Habitatges, jardins, terrasses, comunitats, finques i accessos exteriors.'
-    - label: 'Treballs'
-      value: 'Pèrgoles, reforços, suports, escales, tancaments i estructures a mida.'
+    - label: 'Clients'
+      value: 'Constructores, empreses de reformes, arquitectes, administradors de finques, instal·ladores, indústria i particulars.'
+    - label: 'Municipis'
+      value: 'Vilassar de Mar, Vilassar de Dalt, Cabrils, Cabrera de Mar, Premià de Mar, El Masnou, Alella, Argentona, Mataró i rodalies.'
 
 commonJobs:
-  - title: 'Pèrgoles i estructures exteriors'
-    description: 'Fabriquem estructures metàl·liques per a patis, terrasses, jardins i zones exteriors d’habitatges.'
-  - title: 'Reforços i suports metàl·lics'
-    description: 'Creem solucions per reforçar elements existents o afegir suport estructural quan sigui necessari.'
-  - title: 'Estructures per a accessos i desnivells'
-    description: 'Realitzem escales, plataformes, passarel·les i elements metàl·lics adaptats al terreny o a l’espai disponible.'
-  - title: 'Estructures protegides per a la intempèrie'
-    description: 'Plantegem acabats i tractaments adequats per a peces exposades a humitat, sol i ambient costaner.'
+  - title: 'Bigues, pilars i reforços'
+    description: 'Col·locació de bigues i pilars metàl·lics en habitatges, edificis i naus, amb les indicacions del tècnic o de la direcció facultativa.'
+  - title: 'Bancades i suports'
+    description: 'Per a instal·lacions, equips i maquinària pesant. Una sola unitat o una sèrie.'
+  - title: 'Ampliacions i estructures a l’obra'
+    description: 'Estructures per guanyar superfície, resoldre accessos o reforçar el que ja existeix.'
+  - title: 'Pèrgoles i estructures d’exterior'
+    description: 'Per a patis, terrasses, jardins i zones comunes, a la mida de l’espai.'
+  - title: 'Escales, plataformes i passarel·les'
+    description: 'Per salvar desnivells en naus, locals, comunitats i habitatges.'
+
+featuredProjects:
+  - refuerzo-vigas-metalicas
+  - soportes-metalicos-instalacion-gas
+  - muro-contencion-estructura
 
 relatedServices:
   - welding
   - metalwork
+  - custom_parts
 
 relatedLocations:
   - barcelona
   - valles
-  - vilassar
-  - mataro
 
 cta:
-  title: 'Necessites una estructura metàl·lica al Maresme?'
-  description: 'Explica’ns què vols construir, reforçar o protegir i t’orientem amb una solució a mida.'
+  title: 'Necessiteu una estructura metàl·lica al Maresme?'
+  description: 'Envieu-nos el plànol, unes mides o unes fotos i us preparem un pressupost.'
 
 faqs:
-  - question: 'Feu estructures metàl·liques per a exteriors?'
-    answer: 'Sí. Fabriquem estructures per a patis, terrasses, jardins, accessos, pèrgoles, tancaments i altres espais exteriors.'
-  - question: 'Quin acabat recomaneu prop del mar?'
-    answer: 'Depèn de l’exposició, però en ambients costaners convé valorar imprimacions, pintures adequades, galvanitzat o altres tractaments anticorrosió.'
-  - question: 'Podeu adaptar una estructura a un habitatge existent?'
-    answer: 'Sí. Prenem mesures i estudiem l’espai per fabricar una solució ajustada a l’entorn i a l’ús previst.'
-  - question: 'Treballeu en comunitats o finques?'
-    answer: 'Sí. Realitzem estructures metàl·liques per a comunitats, habitatges, finques, accessos i zones exteriors compartides.'
+  - question: 'On és el vostre taller?'
+    answer: 'A Vilassar de Mar. Des d’aquí treballem a tot el Maresme, i també al Barcelonès i al Vallès.'
+  - question: 'Treballeu amb arquitectes i empreses de reformes?'
+    answer: 'Sí. Treballem amb el plànol i les indicacions del tècnic o de la direcció facultativa, i prenem mides a l’obra si cal.'
+  - question: 'Feu treballs per a particulars?'
+    answer: 'Sí. Fem pèrgoles, escales, reforços i altres estructures per a habitatges. En els reforços estructurals cal la indicació d’un tècnic.'
+  - question: 'Quina protecció recomaneu a prop del mar?'
+    answer: 'Depèn de com d’exposada estigui l’estructura. El salnitre accelera la corrosió, així que convé decidir el tractament abans de fabricar: galvanitzat, imprimació i pintura adequada, o una combinació.'
+  - question: 'Podeu ser el nostre taller habitual al Maresme?'
+    answer: 'Sí. És just el que busquem: empreses que confiïn en nosaltres per als seus encàrrecs de manera continuada.'
 
-seoTitle: 'Estructures metàl·liques a mida al Maresme | Solbot Ferros'
+seoTitle: 'Estructures metàl·liques Maresme | Taller propi'
 noindex: false
 ---
 
-## Estructures metàl·liques per a habitatges i exteriors al Maresme
+## Estructures metàl·liques fabricades al Maresme
 
-A Solbot Ferros fabriquem estructures metàl·liques al Maresme per a habitatges, comunitats, jardins, terrasses, finques i projectes exteriors. Treballem amb solucions a mida que combinen resistència, funcionalitat i acabats adequats per a cada entorn.
+A Solbot Ferros fabriquem estructures metàl·liques de ferro i acer al nostre taller de Vilassar de Mar i les muntem a tot el Maresme.
 
-En aquesta zona, moltes estructures estan exposades a humitat, salnitre, pluja, sol i canvis de temperatura. Per això és important pensar no només en la forma de l’estructura, sinó també en la seva protecció, drenatge, manteniment i durabilitat.
+Fem [reforços estructurals](/ca/serveis/reforcos-estructurals-metallics/) amb bigues i pilars, [bancades i suports](/ca/serveis/bancades-suports-metallics/) per a instal·lacions i maquinària, ampliacions, pèrgoles i escales.
 
-## Pèrgoles, suports i estructures auxiliars
+## Alguns treballs al Maresme
 
-Realitzem pèrgoles metàl·liques, suports, escales, plataformes, tancaments, estructures auxiliars i reforços per a espais exteriors. Cada peça es fabrica segons les mesures, l’ús previst i les condicions d’instal·lació.
+Alguns exemples són el [reforç amb bigues metàl·liques d’un habitatge a Cabrils](/ca/projectes/reforc-estructural-bigues-metalliques-cabrils/), el [reforç d’un mur de contenció](/ca/projectes/mur-contencio-reforc-estructura-metallica-cabrils/), també a Cabrils, o els [suports i bancades per a una instal·lació de gas](/ca/projectes/suports-bancades-metalliques-installacio-gas-industrial/) que vam fabricar al nostre taller.
 
-Quan el projecte ho requereix, estudiem com s’integrarà l’estructura amb elements ja existents: murs, paviments, façanes, accessos o zones de jardí.
-
-## Resistència i protecció davant l’ambient costaner
-
-Al Maresme, l’entorn costaner pot accelerar el desgast de les estructures metàl·liques si no es plantegen bé des de l’inici. Una bona fabricació ha d’anar acompanyada d’un acabat adequat i d’un disseny que eviti acumulacions d’aigua o punts crítics d’oxidació.
-
-Per això recomanem tractaments i acabats segons l’exposició real de cada peça.
-
-## Fabricació i muntatge directe
-
-Treballem de manera directa des del mesurament fins al muntatge. Això ens permet ajustar millor l’estructura, controlar l’acabat i resoldre detalls tècnics abans de la instal·lació final.
-
-Si necessites una estructura metàl·lica per a un habitatge, jardí, terrassa o comunitat al Maresme, podem ajudar-te a definir una solució resistent i adaptada a l’entorn.
+Si esteu pensant a treure un mur de càrrega, en aquesta guia expliquem [com es col·loca una biga metàl·lica](/ca/blog/biga-metallica-treure-mur-de-carrega/). I si busqueu un taller habitual per a les vostres obres, a la pàgina [per a empreses](/ca/empreses/) us expliquem com treballem.

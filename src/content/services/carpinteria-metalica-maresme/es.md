@@ -46,6 +46,11 @@ commonJobs:
   - title: 'Reparación o sustitución de piezas dañadas'
     description: 'Valoramos elementos deteriorados por óxido, golpes o desgaste y proponemos reparación, refuerzo o sustitución.'
 
+featuredProjects:
+  - barandilla-metalica-vivienda
+  - puerta-corredera-nave
+  - reja-interior-abatible
+
 relatedServices:
   - welding
   - metal_structures
@@ -91,6 +96,10 @@ También podemos modificar o sustituir elementos existentes cuando han quedado a
 En viviendas del Maresme es habitual trabajar en patios, jardines, terrazas, accesos, piscinas o zonas exteriores. Realizamos piezas metálicas funcionales para organizar, proteger o mejorar estos espacios.
 
 El objetivo es que cada elemento encaje bien con el entorno, resista el uso diario y tenga un acabado adecuado para exterior.
+
+## Algunos trabajos en el Maresme
+
+Tenemos el taller en Vilassar de Mar y trabajamos en toda la comarca: Vilassar de Mar, Vilassar de Dalt, Cabrils, Cabrera de Mar, Premià de Mar, El Masnou, Alella, Argentona, Mataró y alrededores. Algunos ejemplos son una [barandilla para el balcón de una vivienda en Cabrils](/es/proyectos/barandilla-metalica-balcon-vivienda-cabrils/), una [puerta corredera para una nave en Vilassar de Mar](/es/proyectos/puerta-corredera-metalica-a-medida-nave/) o una [reja abatible para una ventana](/es/proyectos/reja-abatible-metalica-ventana-vilassar/).
 
 ## Fabricación directa y acabados adecuados
 

@@ -46,6 +46,11 @@ commonJobs:
   - title: 'Fabricació de peces de substitució'
     description: 'Quan una reparació no és suficient, fabriquem peces noves a mida per recuperar la seguretat i la funcionalitat.'
 
+featuredProjects:
+  - soportes-metalicos-instalacion-gas
+  - refuerzo-vigas-metalicas
+  - muro-contencion-estructura
+
 relatedServices:
   - metalwork
   - metal_structures
@@ -91,6 +96,10 @@ Cada cas s’estudia segons el nivell de deteriorament i l’ús real de l’ele
 Treballem en elements habituals d’habitatges i comunitats del Maresme: reixes, tanques, baranes, tancaments, portes metàl·liques, suports, escales i estructures auxiliars. També fem modificacions quan una peça s’ha d’adaptar a un nou ús o a una reforma.
 
 Quan cal, prenem mides a l’obra, preparem la peça al taller i fem el muntatge final per reduir els temps d’intervenció i millorar l’acabat.
+
+## Alguns treballs al Maresme
+
+Tenim el taller a Vilassar de Mar i treballem a tota la comarca: Vilassar de Mar, Vilassar de Dalt, Cabrils, Cabrera de Mar, Premià de Mar, el Masnou, Alella, Argentona, Mataró i rodalies. Alguns exemples són els [suports i bancades per a una instal·lació de gas](/ca/projectes/suports-bancades-metalliques-installacio-gas-industrial/), soldats al nostre taller, o el [reforç amb bigues metàl·liques d’un habitatge a Cabrils](/ca/projectes/reforc-estructural-bigues-metalliques-cabrils/). Si el treball és per a una obra, també fem [reforços estructurals](/ca/serveis/reforcos-estructurals-metallics/).
 
 ## Servei directe al Maresme
 

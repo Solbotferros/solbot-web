@@ -8,6 +8,10 @@ export const projectsTranslations = {
           'Una selección de proyectos realizados en Barcelona, Maresme y Vallès: escaleras metálicas, barandillas, rejas, cerramientos, estructuras y soluciones metálicas diseñadas para cada espacio.',
       },
       viewProject: 'Ver proyecto',
+      ctaTitle: '¿Necesitas un trabajo parecido?',
+      ctaPrimary: 'Pide presupuesto',
+      ctaWhatsapp:
+        'Hola, he visto este proyecto en vuestra web y necesito algo parecido: {project}',
       moreProjects: 'Otros proyectos realizados',
       relatedProjects: 'Más trabajos similares',
       viewAll: 'Ver todos los proyectos',
@@ -28,6 +32,10 @@ export const projectsTranslations = {
           'Una selecció de projectes realitzats a Barcelona, el Maresme i el Vallès: escales metàl·liques, baranes, reixes, tancaments, estructures i solucions metàl·liques dissenyades per a cada espai.',
       },
       viewProject: 'Veure projecte',
+      ctaTitle: 'Necessites un treball semblant?',
+      ctaPrimary: 'Demana pressupost',
+      ctaWhatsapp:
+        'Hola, he vist aquest projecte a la vostra web i necessito una cosa semblant: {project}',
       moreProjects: 'Altres projectes realitzats',
       relatedProjects: 'Més treballs similars',
       viewAll: 'Veure tots els projectes',
@@ -48,6 +56,10 @@ export const projectsTranslations = {
           'A selection of projects completed in Barcelona, Maresme and Vallès, including metal staircases, railings, grilles, enclosures, structures and bespoke metal solutions for different spaces.',
       },
       viewProject: 'View project',
+      ctaTitle: 'Do you need something similar?',
+      ctaPrimary: 'Request a quote',
+      ctaWhatsapp:
+        'Hello, I have seen this project on your website and I need something similar: {project}',
       moreProjects: 'More projects',
       relatedProjects: 'More similar projects',
       viewAll: 'View all projects',

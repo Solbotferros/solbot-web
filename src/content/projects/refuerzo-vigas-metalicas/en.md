@@ -1,6 +1,6 @@
 ---
 title: 'Structural reinforcement with metal beams in a home in Cabrils'
-description: 'Installation of metal beams for structural reinforcement in a home, integrated with the existing structure in Cabrils.'
+description: 'Old timber ceiling beams reinforced with steel beams in a house in Cabrils, in the Maresme, where there was a risk of collapse.'
 localizedSlug: 'structural-reinforcement-metal-beams-cabrils'
 
 location:
@@ -28,10 +28,10 @@ order: 6
 seoTitle: 'Steel beam reinforcement in a Cabrils home | Solbot Ferros'
 ---
 
-In this project, we carried out the installation of metal beams for the structural reinforcement of a home in Cabrils.
+In a house in Cabrils we reinforced the old timber ceiling beams with steel beams, because there was a risk of collapse.
 
-The intervention was carried out on an existing wooden structure, incorporating metal beams to improve the strength and stability of the whole assembly. This type of work requires proper adaptation to the original structure, respecting its characteristics and ensuring suitable integration of the new elements.
+We fitted a framework of steel beams beneath the timber ones, with plates fixed to the wall, so that the ceiling rests on the new structure. The original timber has been kept and remains visible.
 
-Special attention was paid to the on-site fit and alignment of the beams, ensuring an even distribution of loads and a structurally solid result. In addition, the aim was to maintain the aesthetic coherence of the space, integrating the new metal elements with the original character of the home.
+In this type of work we follow the instructions of the project engineer or site management, and adjust the beams on site so that they are properly supported and aligned.
 
-The result is a safe and durable structural solution that reinforces the stability of the home without altering its essence or interior aesthetics.
+The result is a reinforced ceiling that keeps the character of the house. You can find out more about our [structural reinforcement](/en/services/structural-steel-reinforcement/) work or read our guide to [steel beams for removing a load-bearing wall](/en/blog/steel-beam-remove-load-bearing-wall/).

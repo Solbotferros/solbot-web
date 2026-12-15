@@ -78,7 +78,7 @@ faqs:
   - question: '¿Podéis ser nuestro taller habitual en el Maresme?'
     answer: 'Sí. Es justo lo que buscamos: empresas que confíen en nosotros para sus encargos de forma continuada.'
 
-seoTitle: 'Estructuras metálicas en el Maresme | Taller propio'
+seoTitle: 'Estructuras metálicas Maresme | Taller propio'
 noindex: false
 ---
 

@@ -46,6 +46,9 @@ commonJobs:
   - title: 'Special custom pieces'
     description: 'We fabricate personalised elements when the space requires a specific, durable solution.'
 
+featuredProjects:
+  - mesa-centro-metalica
+
 relatedServices:
   - metalwork
   - welding
@@ -102,6 +105,10 @@ We make metal furniture for hospitality, shops, offices and professional spaces:
 ## We work with designers and interior designers
 
 We design it with you or with your interior designer. We work with interior designers, designers, architects and design studios: we build from your drawings or develop the piece together, so the furniture stays true to the design and stands up to daily use.
+
+## Where we work
+
+Our workshop is in Vilassar de Mar and we work throughout the Maresme: Vilassar de Mar, Vilassar de Dalt, Cabrils, Cabrera de Mar, Premià de Mar, El Masnou, Alella, Argentona, Mataró and nearby towns. One example is this [custom metal coffee table for a home in El Masnou](/en/projects/custom-metal-coffee-table-masnou/).
 
 ## Direct fabrication and durable finishes
 

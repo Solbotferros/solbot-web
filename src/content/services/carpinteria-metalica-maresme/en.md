@@ -5,7 +5,7 @@ locationKey: maresme
 
 title: 'Metalwork in the Maresme'
 internalTitle: 'Carpintería metálica Maresme'
-description: 'Metalwork in the Maresme for grilles, railings, doors, fences, enclosures and custom outdoor metal elements.'
+description: 'Custom metalwork in the Maresme: grilles, railings, doors, fences, enclosures and outdoor metal elements, made in our own workshop.'
 localizedSlug: 'metalwork-maresme'
 
 featured: false
@@ -45,6 +45,11 @@ commonJobs:
     description: 'We fabricate structures, supports, small enclosures and metal pieces adapted to outdoor use.'
   - title: 'Repair or replacement of damaged parts'
     description: 'We assess elements damaged by rust, impacts or wear and propose repair, reinforcement or replacement.'
+
+featuredProjects:
+  - barandilla-metalica-vivienda
+  - puerta-corredera-nave
+  - reja-interior-abatible
 
 relatedServices:
   - welding
@@ -91,6 +96,10 @@ We can also modify or replace existing elements when they have become outdated, 
 In homes across the Maresme, it is common to work on patios, gardens, terraces, access areas, swimming pools or outdoor spaces. We build functional metal pieces to organise, protect or improve these areas.
 
 The goal is for each element to fit well into its surroundings, withstand daily use and have a suitable finish for outdoor conditions.
+
+## Some of our work in the Maresme
+
+Our workshop is in Vilassar de Mar and we work throughout the area: Vilassar de Mar, Vilassar de Dalt, Cabrils, Cabrera de Mar, Premià de Mar, El Masnou, Alella, Argentona, Mataró and nearby towns. Some examples are a [balcony railing for a house in Cabrils](/en/projects/custom-metal-railing-balcony-home-cabrils/), a [sliding door for a warehouse in Vilassar de Mar](/en/projects/custom-steel-sliding-door-warehouse/) and a [hinged window grille](/en/projects/custom-hinged-metal-security-grille-window-vilassar/).
 
 ## Direct fabrication and suitable finishes
 

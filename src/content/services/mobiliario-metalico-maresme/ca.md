@@ -46,6 +46,9 @@ commonJobs:
   - title: 'Peces especials a mida'
     description: 'Fabriquem elements personalitzats quan l’espai requereix una solució concreta i resistent.'
 
+featuredProjects:
+  - mesa-centro-metalica
+
 relatedServices:
   - metalwork
   - welding
@@ -102,6 +105,10 @@ Fabriquem mobles metàl·lics per a hostaleria, botigues, oficines i espais prof
 ## Treballem amb dissenyadors i interioristes
 
 Ho dissenyem amb tu o amb el teu interiorista. Col·laborem amb interioristes, dissenyadors, arquitectes i estudis de disseny: fabriquem a partir dels vostres plànols o desenvolupem la peça junts perquè el moble sigui fidel al disseny i aguanti l’ús diari.
+
+## On treballem
+
+Tenim el taller a Vilassar de Mar i treballem a tot el Maresme: Vilassar de Mar, Vilassar de Dalt, Cabrils, Cabrera de Mar, Premià de Mar, el Masnou, Alella, Argentona, Mataró i rodalies. Un exemple és aquesta [taula de centre metàl·lica a mida per a un habitatge al Masnou](/ca/projectes/taula-centre-metallica-a-mida-masnou/).
 
 ## Fabricació directa i acabats resistents
 

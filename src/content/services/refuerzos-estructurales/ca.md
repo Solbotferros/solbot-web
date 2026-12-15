@@ -9,7 +9,7 @@ draft: false
 title: 'Reforços estructurals metàl·lics: bigues, pilars i ampliacions'
 internalTitle: 'Reforços estructurals metàl·lics'
 shortTitle: 'Reforços estructurals'
-description: 'Reforços estructurals metàl·lics per a constructores, reformes i finques: bigues, pilars, soldadura a la fonamentació i ampliacions a Barcelona i el Vallès.'
+description: 'Reforços estructurals metàl·lics per a constructores, reformes i finques: bigues, pilars, soldadura a la fonamentació i ampliacions a Barcelona, el Maresme i el Vallès.'
 coverImage: './cover.webp'
 coverAlt: 'Bigues metàl·liques de reforç instal·lades sota un sostre de bigues de fusta en un habitatge de Cabrils'
 approach:

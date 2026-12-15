@@ -10,6 +10,7 @@ import { Image, getImage } from 'astro:assets';
 import type { CollectionEntry } from 'astro:content';
 import { getCollection } from 'astro:content';
 
+import ProjectCta from '@components/projects/ProjectCta.astro';
 import ProjectServiceLinks from '@components/projects/ProjectServiceLinks.astro';
 import Lightbox from '@components/shared/Lightbox.astro';
 import SectionTitle from '@components/shared/SectionTitle.astro';
@@ -142,8 +143,12 @@ const lightboxImages = await Promise.all(
         </button>
       </aside>
 
-      <div class="prose prose-content-text max-w-none md:pt-1">
-        <Content />
+      <div class="md:pt-1">
+        <div class="prose prose-content-text max-w-none">
+          <Content />
+        </div>
+
+        <ProjectCta projectTitle={title} isBusiness={sector === 'industry'} />
       </div>
     </section>
 

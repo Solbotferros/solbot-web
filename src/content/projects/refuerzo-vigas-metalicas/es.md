@@ -1,6 +1,6 @@
 ---
 title: 'Refuerzo estructural con vigas metálicas en vivienda en Cabrils'
-description: 'Instalación de vigas metálicas para refuerzo estructural en vivienda, integradas con la estructura existente en Cabrils.'
+description: 'Refuerzo de las antiguas vigas de madera del techo con vigas metálicas de acero en una vivienda de Cabrils, en el Maresme, por riesgo de hundimiento.'
 localizedSlug: 'refuerzo-estructural-vigas-metalicas-cabrils'
 
 location:
@@ -28,10 +28,10 @@ order: 6
 seoTitle: 'Refuerzo con vigas metálicas en Cabrils | Solbot Ferros'
 ---
 
-En este proyecto realizamos la instalación de vigas metálicas para el refuerzo estructural de una vivienda en Cabrils.
+En una vivienda de Cabrils reforzamos las antiguas vigas de madera del techo con vigas metálicas de acero, porque había riesgo de hundimiento.
 
-La intervención se llevó a cabo sobre una estructura existente de madera, incorporando vigas metálicas para mejorar la resistencia y estabilidad del conjunto. Este tipo de trabajos requiere una correcta adaptación a la estructura original, respetando sus características y asegurando una integración adecuada de los nuevos elementos.
+Colocamos un entramado de vigas de acero por debajo de las de madera, con placas fijadas a la pared, para que el techo descanse sobre la estructura nueva. La madera original se conserva y queda a la vista.
 
-Se prestó especial atención al ajuste en obra y a la alineación de las vigas, garantizando un reparto uniforme de cargas y un resultado sólido a nivel estructural. Además, se buscó mantener la coherencia estética del espacio, integrando los nuevos elementos metálicos con el carácter original de la vivienda.
+En este tipo de trabajos seguimos las indicaciones del técnico o de la dirección facultativa, y ajustamos las vigas en obra para que queden bien apoyadas y alineadas.
 
-El resultado es una solución estructural segura y duradera, que refuerza la estabilidad de la vivienda sin alterar su esencia ni su estética interior.
+El resultado es un techo reforzado sin perder el carácter de la casa. Puedes ver más sobre cómo hacemos los [refuerzos estructurales](/es/servicios/refuerzos-estructurales-metalicos/) o leer la guía sobre [vigas metálicas para quitar un muro de carga](/es/blog/viga-metalica-quitar-muro-de-carga/).
