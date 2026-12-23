@@ -86,7 +86,7 @@ Las rejas también se instalan en:
 - Locales comerciales.
 - Puertas comunitarias.
 
-Permiten mejorar la seguridad manteniendo ventilación y visibilidad.
+Permiten mejorar la seguridad manteniendo ventilación y visibilidad. También sirven para aprovechar espacios, como esta [reja con puerta que cierra el hueco de una escalera en Barcelona](/es/proyectos/reja-puerta-hueco-escalera-barcelona/).
 
 ---
 

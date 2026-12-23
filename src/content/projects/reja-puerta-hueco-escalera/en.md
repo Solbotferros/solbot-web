@@ -1,7 +1,7 @@
 ---
-title: 'Steel grille with a gate for an under-stair space at Institut Escola Elisabets in Barcelona'
-description: 'Custom steel grille with a gate to close off the space under an outdoor staircase at Institut Escola Elisabets in Barcelona, painted black.'
-localizedSlug: 'steel-grille-gate-under-stairs-school-barcelona'
+title: 'Custom steel grille with a gate to close off an under-stair space in Barcelona'
+description: 'Custom steel grille with a lockable gate to close off the space under an outdoor staircase at Institut Escola Elisabets in Barcelona.'
+localizedSlug: 'steel-grille-gate-under-stairs-barcelona'
 
 location:
   name: 'Barcelona'
@@ -13,31 +13,37 @@ sector: 'architecture_and_renovations'
 service: 'Metal grilles'
 serviceKeys: ['metalwork', 'welding']
 
-cover: './cover.webp'
-coverAlt: 'Black steel grille with a gate closing off the space under an outdoor staircase'
+cover: './reja-puerta-hueco-escalera-barcelona.webp'
+coverAlt: 'Black steel grille with a gate closing off the space under an outdoor staircase at a Barcelona school'
 
 gallery:
   - image: './gallery/reja-puerta-abierta.webp'
-    alt: 'Under-stair grille with the gate open'
+    alt: 'Custom under-stair grille with the gate open'
   - image: './gallery/hueco-escalera-almacen.webp'
-    alt: 'Tricycles and playground equipment stored behind the grille before it was painted'
+    alt: 'Tricycles and play equipment stored under the stairs behind the grille, not yet painted'
   - image: './gallery/marco-adaptado-escalera.webp'
     alt: 'Steel frame clamped along the curve of the staircase during installation'
   - image: './gallery/reja-imprimada.webp'
-    alt: 'Grille with its grey primer coat before being painted black'
+    alt: 'Grille and gate in grey primer, before being painted black'
 
 homePreview: false
 featured: true
 order: 1
-seoTitle: 'Steel grille with gate for a Barcelona school | Solbot Ferros'
+seoTitle: 'Under-stair steel gate in Barcelona | Solbot Ferros'
 ---
 
-For Institut Escola Elisabets, a school in Barcelona, we fabricated and installed a steel grille with a gate that closes off the space under an outdoor staircase in the playground. The school now uses that space to keep its tricycles and play equipment under lock and key.
+Institut Escola Elisabets, a school in Barcelona, had an open space under an outdoor staircase in its playground. We fabricated and installed a steel grille with a gate to close it off, and the school now keeps its tricycles and play equipment there under lock and key.
 
-What sets this job apart is the shape of the opening: it is full height on one side, follows the curve of the staircase and drops to a low point at the other end. The frame was adapted to that outline, so the grille closes the whole space, and the bars that end at the staircase were each cut to length.
+## A grille shaped to the curve of the staircase
 
-The gate sits at the tallest point, so it is easy to walk in and out, and it has a lock. The vertical bars let the light through and make it possible to see what is inside without opening it.
+The opening is not square: it is full height on one side, follows the curve of the staircase and ends at a low point on the other. The frame was adapted to that outline, and the bars that end at the staircase were each cut to length, so the grille closes the whole space.
+
+## A gate with a lock
+
+The gate sits at the tallest point, so it is easy to walk in and out, and it has a lock. The vertical bars let light and air through and make it possible to see what is inside without opening it.
+
+## Primer and black paint
 
 We did the finish ourselves too: first a coat of primer, then black paint to match the staircase railings.
 
-This is the kind of work we do for schools, residential communities and buildings: custom grilles, gates and enclosures, installed by our own team. [How we work with businesses](/en/business).
+A grille like this works just as well for the space under the stairs in a residential building, a shop or a house. If you need something similar, see our [metalwork in Barcelona](/en/services/metalwork-barcelona/) or our guide to [types of window bars](/en/blog/types-window-bars-materials-styles/). If it is for a school or a company, here is [how we work with businesses](/en/business).

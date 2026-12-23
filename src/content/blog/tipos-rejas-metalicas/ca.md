@@ -73,7 +73,7 @@ El ferro permet crear dissenys clàssics, moderns o totalment personalitzats, ap
 
 ### Reixes per a portes i accessos
 
-També s’instal·len en portes d’entrada, accessos a patis i locals comercials.
+També s’instal·len en portes d’entrada, accessos a patis i locals comercials. També serveixen per aprofitar espais, com aquesta [reixa amb porta que tanca el forat d'una escala a Barcelona](/ca/projectes/reixa-porta-forat-escala-barcelona/).
 
 ---
 

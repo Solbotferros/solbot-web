@@ -73,7 +73,7 @@ Steel allows the creation of traditional, modern and fully customized designs th
 
 ### Security Bars for Doors and Access Points
 
-Security bars can also be installed on front doors, patio entrances and commercial properties.
+Security bars can also be installed on front doors, patio entrances and commercial properties. They can also make use of spare space, like this [grille with a gate that closes off an under-stair space in Barcelona](/en/projects/steel-grille-gate-under-stairs-barcelona/).
 
 ---
 
