@@ -1,4 +1,5 @@
 ---
+import ResponsiveImage from '@components/shared/ResponsiveImage.astro';
 import ContactCta from '@components/shared/ContactCta.astro';
 import RelatedProjects from '@components/shared/RelatedProjects.astro';
 import Layout from '@layouts/Layout.astro';
@@ -8,7 +9,7 @@ import type { translations } from '@lib/i18n/translations';
 import type { Language } from '@lib/i18n/types';
 import { useTranslatedPath, useTranslations } from '@lib/i18n/utils';
 
-import { Image, getImage } from 'astro:assets';
+import { getImage } from 'astro:assets';
 import type { CollectionEntry } from 'astro:content';
 import { getCollection } from 'astro:content';
 
@@ -181,11 +182,12 @@ const lightboxImages = await Promise.all(
           data-lightbox-index="0"
           aria-label={`Abrir imagen: ${coverAlt}`}
         >
-          <Image
+          <ResponsiveImage
             src={cover}
             alt={coverAlt}
             class="aspect-4/3 max-h-170 w-full object-cover transition duration-500 group-hover:scale-[1.03]"
             loading="eager"
+            sizes="(min-width: 1024px) 567px, (min-width: 768px) 48vw, 92vw"
           />
 
           <span
@@ -226,11 +228,12 @@ const lightboxImages = await Promise.all(
                 data-lightbox-index={index + 1}
                 aria-label={`Abrir imagen: ${item.alt}`}
               >
-                <Image
+                <ResponsiveImage
                   src={item.image}
                   alt={item.alt}
                   class="aspect-4/3 w-full object-cover transition duration-500 group-hover:scale-[1.03]"
                   loading="lazy"
+                  sizes="(max-width: 639px) 92vw, 550px"
                 />
 
                 <span class="pointer-events-none absolute inset-0 bg-black/0 transition duration-300 group-hover:bg-black/15" />

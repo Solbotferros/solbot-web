@@ -1,10 +1,11 @@
 ---
+import ResponsiveImage from '@components/shared/ResponsiveImage.astro';
 import SectionTitle from '@components/shared/SectionTitle.astro';
 import { getEntrySlug } from '@lib/content/entries';
 import { formatProjectLocation } from '@lib/content/location';
 import { translations } from '@lib/i18n/translations';
 import { useTranslatedPath, useTranslations, type Language } from '@lib/i18n/utils';
-import { Image } from 'astro:assets';
+import { getImage } from 'astro:assets';
 import { getCollection, type CollectionEntry } from 'astro:content';
 import InlineLink from '../shared/InlineLink.astro';
 
@@ -31,6 +32,23 @@ const homeProjects = (
 
 const featured = homeProjects.find((project) => project.data.featured) ?? homeProjects[0];
 
+// Foto grande de cada proyecto en varios tamaños (se cambia al elegir otro proyecto)
+const PREVIEW_SIZES = '(min-width: 1024px) 700px, 92vw';
+const previewImages = new Map(
+  await Promise.all(
+    homeProjects.map(async (project) => {
+      const { cover } = project.data;
+      const image = await getImage({
+        src: cover,
+        width: Math.min(cover.width, 1200),
+        widths: [320, 480, 640, 800, 1000, 1200, 1600],
+      });
+
+      return [project.id, image] as const;
+    }),
+  ),
+);
+
 // Helper function to generate project URL based on its slug and current language
 const getProjectUrl = (project: CollectionEntry<'projects'>) => {
   return trPath(`/${lang}/projects/${getEntrySlug(project)}`);
@@ -53,7 +71,10 @@ const getProjectUrl = (project: CollectionEntry<'projects'>) => {
           <div class="overflow-hidden">
             <img
               id="project-image"
-              src={featured.data.cover.src}
+              src={previewImages.get(featured.id)?.src}
+              srcset={previewImages.get(featured.id)?.srcSet.attribute}
+              sizes={PREVIEW_SIZES}
+              loading="lazy"
               alt={featured.data.coverAlt}
               class="aspect-video max-h-84 w-full object-cover duration-500 group-hover:scale-105 md:max-h-none"
             />
@@ -87,18 +108,21 @@ const getProjectUrl = (project: CollectionEntry<'projects'>) => {
                 type="button"
                 class="project-preview group border-border hover:border-primary/40 data-[active=true]:border-primary flex min-w-[20rem] snap-start gap-4 border-l-2 py-3 pl-4 text-left transition lg:min-w-0"
                 data-active={project.id === featured.id ? 'true' : 'false'}
-                data-image={project.data.cover.src}
+                data-image={previewImages.get(project.id)?.src}
+                data-srcset={previewImages.get(project.id)?.srcSet.attribute}
                 data-alt={project.data.coverAlt}
                 data-title={project.data.title}
                 data-location={formatProjectLocation(project.data.location)}
                 data-description={project.data.description}
                 data-href={getProjectUrl(project)}
               >
-                <Image
+                <ResponsiveImage
                   src={project.data.cover}
                   alt={project.data.coverAlt}
                   class="aspect-9/12 w-20 rounded-xl object-cover"
-                  loading={index === 0 ? 'eager' : 'lazy'}
+                  sizes="120px"
+                  widths={[160, 240, 320]}
+                  loading="lazy"
                 />
 
                 <span>
@@ -138,6 +162,7 @@ const getProjectUrl = (project: CollectionEntry<'projects'>) => {
       previews.forEach((item) => (item.dataset.active = 'false'));
       preview.dataset.active = 'true';
 
+      image.srcset = preview.dataset.srcset ?? '';
       image.src = preview.dataset.image ?? '';
       image.alt = preview.dataset.alt ?? '';
       title.textContent = preview.dataset.title ?? '';

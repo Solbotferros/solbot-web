@@ -1,8 +1,8 @@
 ---
+import ResponsiveImage from '@components/shared/ResponsiveImage.astro';
 import SectionTitle from '@components/shared/SectionTitle.astro';
 import { getEntrySlug } from '@lib/content/entries';
 import { useTranslatedPath, type Language } from '@lib/i18n/utils';
-import { Image } from 'astro:assets';
 import type { CollectionEntry } from 'astro:content';
 import InlineLink from './InlineLink.astro';
 
@@ -38,11 +38,12 @@ const getProjectUrl = (project: CollectionEntry<'projects'>) => {
         projects.map((project) => (
           <a href={getProjectUrl(project)} class="group bg-muted block overflow-hidden rounded-3xl">
             <div class="relative">
-              <Image
+              <ResponsiveImage
                 src={project.data.cover}
                 alt={project.data.coverAlt}
                 class="aspect-4/3 w-full object-cover transition duration-500 group-hover:scale-105"
                 loading="lazy"
+                sizes="(max-width: 639px) 92vw, 360px"
               />
 
               <div class="absolute inset-0 bg-linear-to-t from-black/75 via-black/20 to-transparent" />

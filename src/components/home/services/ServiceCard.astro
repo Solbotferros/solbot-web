@@ -1,6 +1,6 @@
 ---
+import ResponsiveImage from '@components/shared/ResponsiveImage.astro';
 import { ArrowUpRight } from '@lucide/astro';
-import { Image } from 'astro:assets';
 
 type Props = {
   title: string;
@@ -28,11 +28,12 @@ const {
   <article
     class="service-card border-border relative h-full min-h-80 overflow-hidden shadow-sm transition duration-300 group-hover:shadow-xl md:min-h-95"
   >
-    <Image
+    <ResponsiveImage
       src={image}
       alt={title}
       class="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-105"
       loading="lazy"
+      sizes="(max-width: 767px) 85vw, 600px"
     />
 
     <div class="service-card__overlay"></div>

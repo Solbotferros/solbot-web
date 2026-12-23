@@ -1,7 +1,8 @@
 ---
+import ResponsiveImage from '@components/shared/ResponsiveImage.astro';
 import Pill from '@components/shared/Pill.astro';
 import Layout from '@layouts/Layout.astro';
-import { Image, getImage } from 'astro:assets';
+import { getImage } from 'astro:assets';
 import businessInfo from '@lib/business/info';
 
 import ContactCta from '@components/shared/ContactCta.astro';
@@ -156,7 +157,13 @@ const breadcrumbs = [
     {
       coverImage && (
         <div class="border-border bg-surface mb-10 overflow-hidden rounded-2xl border">
-          <Image src={coverImage} alt={coverAlt} class="h-auto w-full object-cover" />
+          <ResponsiveImage
+            src={coverImage}
+            alt={coverAlt}
+            class="h-auto w-full object-cover"
+            sizes="(min-width: 1024px) 768px, 92vw"
+            loading="eager"
+          />
         </div>
       )
     }

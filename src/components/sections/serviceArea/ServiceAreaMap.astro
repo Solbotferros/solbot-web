@@ -1,7 +1,7 @@
 ---
+import ResponsiveImage from '@components/shared/ResponsiveImage.astro';
 import mapDark from '@assets/map/service-dark.png';
 import mapLight from '@assets/map/service-light.png';
-import { Image } from 'astro:assets';
 
 interface Props {
   title: string;
@@ -18,10 +18,20 @@ const { title } = Astro.props;
   >
   </div>
   <div class="block dark:hidden">
-    <Image src={mapLight} alt={title} class="h-auto w-full" />
+    <ResponsiveImage
+      src={mapLight}
+      alt={title}
+      class="h-auto w-full"
+      sizes="(min-width: 1024px) 500px, 92vw"
+    />
   </div>
 
   <div class="hidden dark:block">
-    <Image src={mapDark} alt={title} class="h-auto w-full" />
+    <ResponsiveImage
+      src={mapDark}
+      alt={title}
+      class="h-auto w-full"
+      sizes="(min-width: 1024px) 500px, 92vw"
+    />
   </div>
 </div>
