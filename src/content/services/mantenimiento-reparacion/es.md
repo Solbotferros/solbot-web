@@ -11,7 +11,7 @@ internalTitle: 'Mantenimiento y reparación metálica'
 shortTitle: 'Mantenimiento y reparación'
 description: 'Mantenimiento y reparación de estructuras metálicas, barandillas, balcones, rejas y puertas para empresas, naves y comunidades en Barcelona, Maresme y Vallès.'
 coverImage: './cover.webp'
-coverAlt: 'Trabajo sobre una viga de acero en la rampa de un parking'
+coverAlt: 'Soldadura de estructuras metálicas en el taller de Solbot Ferros'
 approach:
   title: 'Un solo equipo para todo el metal de vuestro edificio o nave'
   items:
@@ -27,7 +27,7 @@ commonJobs:
   - title: 'Rejas, vallas y cerramientos'
     description: 'Soldaduras rotas, barrotes dañados, anclajes que se han soltado y tramos que hay que sustituir.'
   - title: 'Puertas metálicas'
-    description: 'Puertas de comunidad, garaje, local o nave que rozan, no cierran bien o tienen las bisagras o la cerradura gastadas.'
+    description: 'Puertas de comunidad, garaje, local o nave que rozan, no cierran bien o tienen los pernios, las bisagras o la cerradura gastados.'
   - title: 'Escaleras y pasarelas'
     description: 'Peldaños, barandillas, soldaduras y apoyos de escaleras metálicas interiores y exteriores.'
   - title: 'Vigas, pilares y estructuras'

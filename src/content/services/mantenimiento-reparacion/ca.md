@@ -11,7 +11,7 @@ internalTitle: 'Manteniment i reparació metàl·lica'
 shortTitle: 'Manteniment i reparació'
 description: 'Manteniment i reparació d’estructures metàl·liques, baranes, balcons, reixes i portes per a empreses, naus i comunitats a Barcelona, Maresme i Vallès.'
 coverImage: './cover.webp'
-coverAlt: 'Treball sobre una biga d’acer a la rampa d’un pàrquing'
+coverAlt: 'Soldadura d’estructures metàl·liques al taller de Solbot Ferros'
 approach:
   title: 'Un sol equip per a tot el metall del vostre edifici o nau'
   items:
@@ -27,7 +27,7 @@ commonJobs:
   - title: 'Reixes, tanques i tancaments'
     description: 'Soldadures trencades, barrots malmesos, ancoratges que s’han deixat anar i trams que cal substituir.'
   - title: 'Portes metàl·liques'
-    description: 'Portes de comunitat, garatge, local o nau que freguen, no tanquen bé o tenen les frontisses o el pany gastats.'
+    description: 'Portes de comunitat, garatge, local o nau que freguen, no tanquen bé o tenen els pernis, les frontisses o el pany gastats.'
   - title: 'Escales i passarel·les'
     description: 'Graons, baranes, soldadures i suports d’escales metàl·liques interiors i exteriors.'
   - title: 'Bigues, pilars i estructures'

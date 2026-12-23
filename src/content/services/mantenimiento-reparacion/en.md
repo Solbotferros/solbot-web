@@ -11,7 +11,7 @@ internalTitle: 'Metalwork maintenance and repair'
 shortTitle: 'Maintenance and repair'
 description: 'Maintenance and repair of steel structures, railings, balconies, grilles and doors for companies, warehouses and residential buildings in Barcelona.'
 coverImage: './cover.webp'
-coverAlt: 'Work on a steel beam on a car park ramp'
+coverAlt: 'Welding steel structures in the Solbot Ferros workshop'
 approach:
   title: 'One team for all the metalwork in your building or warehouse'
   items:
@@ -27,7 +27,7 @@ commonJobs:
   - title: 'Grilles, fences and enclosures'
     description: 'Broken welds, damaged bars, fixings that have come loose and sections that need replacing.'
   - title: 'Metal doors'
-    description: 'Residential, garage, shop or warehouse doors that rub, do not close properly or have worn hinges or locks.'
+    description: 'Residential, garage, shop or warehouse doors that rub, do not close properly or have worn weld-on hinges, butt hinges or locks.'
   - title: 'Staircases and walkways'
     description: 'Treads, railings, welds and supports on indoor and outdoor metal staircases.'
   - title: 'Beams, columns and structures'
