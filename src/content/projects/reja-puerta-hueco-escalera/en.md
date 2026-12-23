@@ -1,6 +1,6 @@
 ---
-title: 'Steel grille with a gate for an under-stair space at Escola Elisabets in Barcelona'
-description: 'Custom steel grille with a gate to close off the space under an outdoor staircase at Escola Elisabets in Barcelona, painted black.'
+title: 'Steel grille with a gate for an under-stair space at Institut Escola Elisabets in Barcelona'
+description: 'Custom steel grille with a gate to close off the space under an outdoor staircase at Institut Escola Elisabets in Barcelona, painted black.'
 localizedSlug: 'steel-grille-gate-under-stairs-school-barcelona'
 
 location:
@@ -32,7 +32,7 @@ order: 1
 seoTitle: 'Steel grille with gate for a Barcelona school | Solbot Ferros'
 ---
 
-For Escola Elisabets, a school in Barcelona, we fabricated and installed a steel grille with a gate that closes off the space under an outdoor staircase in the playground. The school now uses that space to keep its tricycles and play equipment under lock and key.
+For Institut Escola Elisabets, a school in Barcelona, we fabricated and installed a steel grille with a gate that closes off the space under an outdoor staircase in the playground. The school now uses that space to keep its tricycles and play equipment under lock and key.
 
 What sets this job apart is the shape of the opening: it is full height on one side, follows the curve of the staircase and drops to a low point at the other end. The frame was adapted to that outline, so the grille closes the whole space, and the bars that end at the staircase were each cut to length.
 

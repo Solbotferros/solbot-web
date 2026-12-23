@@ -1,6 +1,6 @@
 ---
-title: 'Reja metálica con puerta para el hueco de una escalera en la Escola Elisabets de Barcelona'
-description: 'Reja con puerta a medida para cerrar el hueco de debajo de una escalera exterior en la Escola Elisabets de Barcelona, pintada en negro.'
+title: 'Reja metálica con puerta para el hueco de una escalera en el Institut Escola Elisabets de Barcelona'
+description: 'Reja con puerta a medida para cerrar el hueco de debajo de una escalera exterior en el Institut Escola Elisabets de Barcelona, pintada en negro.'
 localizedSlug: 'reja-puerta-hueco-escalera-escuela-barcelona'
 
 location:
@@ -32,7 +32,7 @@ order: 1
 seoTitle: 'Reja con puerta para una escuela de Barcelona | Solbot Ferros'
 ---
 
-Para la Escola Elisabets, en Barcelona, fabricamos e instalamos una reja con puerta que cierra el hueco de debajo de una escalera exterior, en el patio. Con ella, el centro aprovecha ese espacio para guardar los triciclos y el material de juego, bajo llave.
+Para el Institut Escola Elisabets, en Barcelona, fabricamos e instalamos una reja con puerta que cierra el hueco de debajo de una escalera exterior, en el patio. Con ella, el centro aprovecha ese espacio para guardar los triciclos y el material de juego, bajo llave.
 
 Lo particular de este trabajo es la forma del hueco: en un lado llega hasta arriba, sigue la curva de la escalera y baja hasta quedar a poca altura en el otro extremo. El marco se adaptó a ese contorno, así que la reja cierra el espacio entero, y los barrotes que acaban en la escalera se cortaron cada uno a su medida.
 

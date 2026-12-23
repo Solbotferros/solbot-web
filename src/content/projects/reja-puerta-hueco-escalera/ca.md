@@ -1,6 +1,6 @@
 ---
-title: "Reixa metàl·lica amb porta per al forat d'una escala a l'Escola Elisabets de Barcelona"
-description: "Reixa amb porta a mida per tancar el forat de sota d'una escala exterior a l'Escola Elisabets de Barcelona, pintada en negre."
+title: "Reixa metàl·lica amb porta per al forat d'una escala a l'Institut Escola Elisabets de Barcelona"
+description: "Reixa amb porta a mida per tancar el forat de sota d'una escala exterior a l'Institut Escola Elisabets de Barcelona, pintada en negre."
 localizedSlug: 'reixa-porta-forat-escala-escola-barcelona'
 
 location:
@@ -32,7 +32,7 @@ order: 1
 seoTitle: 'Reixa amb porta per a una escola de Barcelona | Solbot Ferros'
 ---
 
-Per a l'Escola Elisabets, a Barcelona, vam fabricar i instal·lar una reixa amb porta que tanca el forat de sota d'una escala exterior, al pati. Així, el centre aprofita aquest espai per desar-hi els tricicles i el material de joc, amb pany i clau.
+Per a l'Institut Escola Elisabets, a Barcelona, vam fabricar i instal·lar una reixa amb porta que tanca el forat de sota d'una escala exterior, al pati. Així, el centre aprofita aquest espai per desar-hi els tricicles i el material de joc, amb pany i clau.
 
 El que fa particular aquesta feina és la forma del forat: en un costat arriba fins a dalt, segueix la corba de l'escala i baixa fins a quedar a poca alçada a l'altre extrem. El marc es va adaptar a aquest contorn, de manera que la reixa tanca tot l'espai, i els barrots que acaben a l'escala es van tallar cadascun a la seva mida.
 
