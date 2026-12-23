@@ -40,9 +40,9 @@ relatedLocations:
   - valles
 
 cta:
-  title: 'Need a welding or metal repair service?'
+  title: 'Need welding work?'
 
-  description: Tell us what you need to repair, reinforce or manufacture and we will advise you without obligation.
+  description: Tell us what you need to reinforce, repair or fabricate. If you have several repairs, send us the list and we will quote them together.
 
 seoTitle: 'Welding Services in Barcelona | Solbot Ferros'
 
@@ -57,12 +57,12 @@ We work with iron and steel to solve needs such as structural reinforcements, ra
 
 ## Common welding works
 
-Our welding services include punctual repairs, workshop fabrication and on-site interventions when the project requires it. Before starting any work, we assess the condition of the piece, accessibility, material type and required finish to ensure a strong, functional and durable result.
+Our welding services include reinforcements, structural repairs, workshop fabrication and on-site interventions when the project requires it. Before starting any work, we assess the condition of the piece, accessibility, material type and required finish to ensure a strong, functional and durable result.
 
 ## Repair of rusted or damaged elements
 
-Oxidation is common in outdoor metal structures, especially in coastal areas such as Maresme. When a piece shows rust, looseness or structural weakness, we evaluate whether it should be repaired, reinforced or replaced with a new metal element.
+Oxidation is common in outdoor metal structures, especially in coastal areas such as Maresme. When a piece shows rust, looseness or structural weakness, we evaluate whether it should be repaired, reinforced or replaced with a new metal element. For warehouses, buildings and residential communities we organise it as [steel structure maintenance and repair](/en/services/steel-structure-maintenance-repair/).
 
 ## Service in Barcelona, Maresme and Vallès
 
-We work across Barcelona, Maresme and Vallès with direct service and no intermediaries. We can carry out technical visits, take measurements and recommend the best solution depending on the type of work, location and urgency.
+We work across Barcelona, Maresme and Vallès with direct service and no intermediaries. We can carry out technical visits, take measurements and recommend the best solution depending on the type of work, location and schedule.

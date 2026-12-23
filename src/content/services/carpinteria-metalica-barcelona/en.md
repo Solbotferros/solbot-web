@@ -69,7 +69,7 @@ faqs:
   - question: 'Can you coordinate with a renovation company?'
     answer: 'Yes. We work with private clients, renovation companies, architects, interior designers and other professionals when the project requires it.'
   - question: 'Do you also carry out repairs?'
-    answer: 'Yes. We can repair, reinforce, modify or replace existing metal elements.'
+    answer: 'Yes, mainly for companies, buildings and residential communities: larger repairs, or several grouped into a single visit.'
 
 seoTitle: 'Iron and steel metalwork in Barcelona | Solbot Ferros'
 noindex: false

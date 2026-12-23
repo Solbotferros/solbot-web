@@ -69,7 +69,7 @@ faqs:
   - question: '¿Podéis coordinaros con una empresa de reformas?'
     answer: 'Sí. Trabajamos con particulares, reformas, arquitectos, interioristas y otros profesionales cuando el proyecto lo requiere.'
   - question: '¿También hacéis reparaciones?'
-    answer: 'Sí. Podemos reparar, reforzar, modificar o sustituir elementos metálicos existentes.'
+    answer: 'Sí, sobre todo para empresas, edificios y comunidades: reparaciones de cierta envergadura o varias agrupadas en una misma intervención.'
 
 seoTitle: 'Carpintería metálica de hierro en Barcelona | Solbot Ferros'
 noindex: false

@@ -69,7 +69,7 @@ faqs:
   - question: 'Podeu coordinar-vos amb una empresa de reformes?'
     answer: 'Sí. Treballem amb particulars, empreses de reformes, arquitectes, interioristes i altres professionals quan el projecte ho requereix.'
   - question: 'També feu reparacions?'
-    answer: 'Sí. Podem reparar, reforçar, modificar o substituir elements metàl·lics existents.'
+    answer: 'Sí, sobretot per a empreses, edificis i comunitats: reparacions d’una certa envergadura o diverses agrupades en una mateixa intervenció.'
 
 seoTitle: 'Fusteria metàl·lica de ferro a Barcelona | Solbot Ferros'
 noindex: false

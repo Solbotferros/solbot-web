@@ -117,7 +117,9 @@ const services = defineCollection({
         type: z.enum(['service', 'service-location', 'service-specialty']),
 
         // Páginas de trabajos concretos (p. ej. bancadas, refuerzos) colgadas de un servicio
-        specialtyKey: z.enum(['industrial_bases', 'structural_reinforcement']).optional(),
+        specialtyKey: z
+          .enum(['industrial_bases', 'structural_reinforcement', 'maintenance_repair'])
+          .optional(),
 
         // Proyectos (carpeta en src/content/projects) que se muestran primero en la página
         featuredProjects: z.array(z.string()).default([]),

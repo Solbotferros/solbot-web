@@ -73,7 +73,7 @@ export const forBusinessTranslations = {
           {
             title: 'Administradores de fincas y comunidades',
             description:
-              'Reparaciones de barandillas, puertas, rejas y escaleras, refuerzos y pequeñas intervenciones en edificios, con un único interlocutor.',
+              'Mantenimiento y reparación de barandillas, puertas, rejas y escaleras, y refuerzos en edificios, con un único interlocutor.',
           },
           {
             title: 'Industria y naves',
@@ -116,10 +116,11 @@ export const forBusinessTranslations = {
           {
             title: 'Reparaciones y soldadura',
             description:
-              'Reparación de elementos metálicos dañados o deteriorados, en taller o directamente en el lugar.',
+              'Reparación de estructuras y elementos metálicos dañados. Si tenéis varias cosas pendientes, las agrupamos en una misma intervención.',
           },
           {
             title: 'Mantenimiento recurrente',
+            link: 'mantenimiento-reparacion',
             description:
               'Si vuestra empresa o vuestros edificios necesitan intervenciones periódicas, nos encargamos con el mismo equipo y unas condiciones acordadas.',
           },
@@ -316,7 +317,7 @@ export const forBusinessTranslations = {
           {
             title: 'Administradors de finques i comunitats',
             description:
-              'Reparacions de baranes, portes, reixes i escales, reforços i petites intervencions en edificis, amb un únic interlocutor.',
+              'Manteniment i reparació de baranes, portes, reixes i escales, i reforços en edificis, amb un únic interlocutor.',
           },
           {
             title: 'Indústria i naus',
@@ -359,10 +360,11 @@ export const forBusinessTranslations = {
           {
             title: 'Reparacions i soldadura',
             description:
-              "Reparació d'elements metàl·lics danyats o deteriorats, al taller o directament al lloc.",
+              "Reparació d'estructures i elements metàl·lics danyats. Si teniu diverses coses pendents, les agrupem en una mateixa intervenció.",
           },
           {
             title: 'Manteniment recurrent',
+            link: 'mantenimiento-reparacion',
             description:
               "Si la vostra empresa o els vostres edificis necessiten intervencions periòdiques, ens n'encarreguem amb el mateix equip i unes condicions acordades.",
           },
@@ -559,7 +561,7 @@ export const forBusinessTranslations = {
           {
             title: 'Property managers and owners’ associations',
             description:
-              'Repairs to railings, doors, grilles and stairs, reinforcements and small jobs in buildings, with a single point of contact.',
+              'Maintenance and repair of railings, doors, grilles and stairs, and reinforcements in buildings, with a single point of contact.',
           },
           {
             title: 'Industry and warehouses',
@@ -602,10 +604,11 @@ export const forBusinessTranslations = {
           {
             title: 'Repairs and welding',
             description:
-              'Repair of damaged or worn metal elements, in our workshop or directly on site.',
+              'Repair of damaged metal structures and elements. If you have several things pending, we group them into one visit.',
           },
           {
             title: 'Recurring maintenance',
+            link: 'mantenimiento-reparacion',
             description:
               'If your company or your buildings need regular work, we take care of it with the same team and agreed terms.',
           },

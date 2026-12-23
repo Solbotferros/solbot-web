@@ -94,7 +94,7 @@ In Barcelona, where many interventions take place in occupied buildings or opera
 
 ## Metal structure repair in Barcelona
 
-We repair and reinforce metal structures damaged by rust, impacts, overloading or age: beams, columns, staircases, mezzanines, supports and structures in warehouses and commercial premises. We check the condition of the structure, replace or reinforce what is needed and, where required, work to the instructions of the engineer or site supervisor.
+We repair and reinforce metal structures damaged by rust, impacts, overloading or age: beams, columns, staircases, mezzanines, supports and structures in warehouses and commercial premises. We check the condition of the structure, replace or reinforce what is needed and, where required, work to the instructions of the engineer or site supervisor. More details in [steel structure maintenance and repair](/en/services/steel-structure-maintenance-repair/).
 
 ## Custom metal structures
 

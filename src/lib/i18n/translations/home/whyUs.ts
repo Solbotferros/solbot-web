@@ -31,9 +31,9 @@ export const whyUsTranslations = {
             'Te ayudamos a elegir materiales, diseño y acabados para conseguir un resultado funcional, seguro y duradero.',
         },
         {
-          title: 'Servicio rápido y trabajos urgentes',
+          title: 'Mantenimiento y reparaciones',
           description:
-            'Atendemos reparaciones, modificaciones y trabajos de soldadura urgente en Barcelona, Maresme y Vallès.',
+            'Nos ocupamos del mantenimiento metálico de naves, edificios y comunidades, y agrupamos las reparaciones en una sola intervención.',
         },
       ],
     },
@@ -69,9 +69,9 @@ export const whyUsTranslations = {
             "T'ajudem a escollir materials, disseny i acabats perquè el resultat sigui funcional, segur i durador.",
         },
         {
-          title: 'Servei ràpid i treballs urgents',
+          title: 'Manteniment i reparacions',
           description:
-            'Atenem reparacions, modificacions i treballs de soldadura urgent a Barcelona, Maresme i Vallès.',
+            'Ens ocupem del manteniment metàl·lic de naus, edificis i comunitats, i agrupem les reparacions en una sola intervenció.',
         },
       ],
     },
@@ -107,9 +107,9 @@ export const whyUsTranslations = {
             'We help you choose materials, design and finishes to achieve a safe, functional and long-lasting result.',
         },
         {
-          title: 'Fast service and urgent work',
+          title: 'Maintenance and repairs',
           description:
-            'We handle repairs, modifications and urgent welding work in Barcelona, Maresme and Vallès.',
+            'We look after the metalwork in warehouses, buildings and residential communities, and group repairs into a single visit.',
         },
       ],
     },

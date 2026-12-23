@@ -40,9 +40,9 @@ relatedLocations:
   - valles
 
 cta:
-  title: 'Necessites una reparació o un treball de soldadura?'
+  title: 'Necessites un treball de soldadura?'
 
-  description: Explica’ns què necessites reparar, reforçar o fabricar i t’assessorarem sense compromís.
+  description: Explica’ns què necessites reforçar, reparar o fabricar. Si són diverses reparacions, envia’ns la llista i les pressupostem juntes.
 
 seoTitle: 'Serveis de soldadura a Barcelona | Solbot Ferros'
 
@@ -57,12 +57,12 @@ Treballem amb ferro i acer per resoldre necessitats com reforços estructurals, 
 
 ## Treballs habituals de soldadura
 
-Els nostres serveis de soldadura inclouen reparacions puntuals, treballs en taller i actuacions en obra quan el projecte ho requereix. Abans d’intervenir, valorem l’estat de la peça, l’accés, el tipus de material i l’acabat necessari perquè el resultat sigui resistent, funcional i durador.
+Els nostres serveis de soldadura inclouen reforços, reparacions d’estructures, treballs en taller i actuacions en obra quan el projecte ho requereix. Abans d’intervenir, valorem l’estat de la peça, l’accés, el tipus de material i l’acabat necessari perquè el resultat sigui resistent, funcional i durador.
 
 ## Reparació d’elements oxidats o danyats
 
-L’oxidació és habitual en estructures metàl·liques exteriors, especialment en zones costaneres com el Maresme. Quan una peça presenta òxid, holgures o pèrdua de resistència, estudiem si convé reparar-la, reforçar-la o substituir-la per un nou element metàl·lic.
+L’oxidació és habitual en estructures metàl·liques exteriors, especialment en zones costaneres com el Maresme. Quan una peça presenta òxid, holgures o pèrdua de resistència, estudiem si convé reparar-la, reforçar-la o substituir-la per un nou element metàl·lic. Per a naus, edificis i comunitats ho organitzem com a [manteniment i reparació d’estructures metàl·liques](/ca/serveis/manteniment-reparacio-estructures-metalliques/).
 
 ## Servei a Barcelona, Maresme i Vallès
 
-Treballem a Barcelona, Maresme i Vallès, amb servei directe i sense intermediaris. Podem realitzar visites tècniques, prendre mides i valorar la millor solució segons el tipus de treball, ubicació i urgència.
+Treballem a Barcelona, Maresme i Vallès, amb servei directe i sense intermediaris. Podem realitzar visites tècniques, prendre mides i valorar la millor solució segons el tipus de treball, ubicació i termini.
