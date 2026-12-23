@@ -11,7 +11,7 @@ internalTitle: 'Metalwork maintenance and repair'
 shortTitle: 'Maintenance and repair'
 description: 'Maintenance and repair of steel structures, railings, balconies, grilles and doors for companies, warehouses and residential buildings in Barcelona.'
 coverImage: './cover.webp'
-coverAlt: 'Welding steel structures in the Solbot Ferros workshop'
+coverAlt: 'Cutting a steel beam on a Solbot Ferros site'
 approach:
   title: 'One team for all the metalwork in your building or warehouse'
   items:
