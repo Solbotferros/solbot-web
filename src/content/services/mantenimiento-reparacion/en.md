@@ -20,10 +20,10 @@ approach:
     - title: 'Agreed maintenance'
       description: 'If work comes up regularly, we agree on terms and you always deal with the same team.'
     - title: 'Major repairs'
-      description: 'Structures damaged by rust, impacts or overloading: we replace or reinforce whatever is needed.'
+      description: 'Structures damaged by rust or age: we replace or reinforce whatever is needed.'
 commonJobs:
   - title: 'Warehouses and industrial sites'
-    description: 'Columns and beams hit by vehicles, mezzanines, staircases, walkways, guards, supports and warehouse doors.'
+    description: 'Beams, columns, mezzanines, staircases, walkways, guards, supports and warehouse doors.'
   - title: 'Residential and other buildings'
     description: 'Railings, doors, grilles, staircases and shared-area elements, grouped into a single job.'
   - title: 'Rusted structures'
@@ -45,12 +45,12 @@ cta:
   title: 'Do you have several things pending?'
   description: 'Send us the list with photos and we will prepare one joint quote.'
 faqs:
-  - question: 'Do you offer maintenance contracts?'
+  - question: 'Do you take on regular maintenance work?'
     answer: 'Yes. If your company or the buildings you manage need regular work, we agree on terms based on the jobs and how often they come up.'
   - question: 'Can you do several repairs in one visit?'
     answer: 'Yes, that is what works best. Send us the full list with photos and approximate measurements, and we plan the work to solve as much as possible in the same visit.'
   - question: 'Do you take on small one-off repairs?'
-    answer: 'Not usually: the call-out ends up costing more than the fix. If you have several, put them together and we will quote them all at once.'
+    answer: 'It depends on the type of job, the area and our schedule. Tell us what you need, with photos, and we will let you know if we can do it. If you have several things pending, send them together: it works out better.'
   - question: 'Do you have the paperwork to work on our premises?'
     answer: 'Yes. Our contractor safety documentation is up to date, we have experience with several documentation platforms and we hold civil liability insurance.'
   - question: 'Do you repair machinery?'
@@ -65,17 +65,17 @@ noindex: false
 
 At Solbot Ferros we maintain and repair iron and steel structures in warehouses, buildings, residential communities and commercial premises. We work for companies, industry, property managers and centres that prefer to have a single workshop to call.
 
-We carry out major repairs, such as a column hit by a vehicle, a rusted staircase or a structure that needs reinforcing, and also lists of smaller jobs for the same client, which we group into one visit.
+We carry out major repairs, such as a rusted staircase or a structure that needs reinforcing, and also lists of smaller jobs for the same client, which we group into one visit.
 
 ## Maintenance: fewer visits, everything solved at once
 
-In a warehouse or a building there is always more than one thing pending: a loose railing, a door that rubs, a rusty support, a bent guard. Calling someone out for each one is expensive and never ends.
+In a warehouse or a building there is always more than one thing pending: a loose railing, a door that rubs, a rusty support, a bent guard. Solving them together works out better than going one by one.
 
 You send us the list, we look at what each point needs and give you one joint quote. Whatever can be prepared in our workshop arrives ready made, so only the essential fitting and [welding](/en/services/welding/) is done on your premises.
 
 ## Repair, reinforce or replace
 
-Not everything that is damaged has to be changed. We look at how far the rust or the impact has gone and tell you what makes sense: repairing the part, reinforcing it or making a new one. When the repair affects the structure of the building, we work to the instructions of the engineer or site supervisor, as we do in [structural reinforcement](/en/services/structural-steel-reinforcement/).
+Not everything that is damaged has to be changed. We look at the condition it is in and tell you what makes sense: repairing the part, reinforcing it or making a new one. When the repair affects the structure of the building, we work to the instructions of the engineer or site supervisor, as we do in [structural reinforcement](/en/services/structural-steel-reinforcement/).
 
 If a broken part has to be made again, we can copy it from a sample. We explain it in [custom metal parts](/en/services/custom-metal-parts-fabrication/).
 

@@ -20,10 +20,10 @@ approach:
     - title: 'Manteniment acordat'
       description: 'Si hi ha feines cada cert temps, acordem unes condicions i us atén sempre el mateix equip.'
     - title: 'Reparacions d’envergadura'
-      description: 'Estructures malmeses per òxid, cops o sobrecàrregues: substituïm o reforcem el que calgui.'
+      description: 'Estructures malmeses per l’òxid o el pas del temps: substituïm o reforcem el que calgui.'
 commonJobs:
   - title: 'Naus i instal·lacions industrials'
-    description: 'Pilars i bigues colpejats, altells, escales, passarel·les, proteccions, suports i portes de nau.'
+    description: 'Bigues, pilars, altells, escales, passarel·les, proteccions, suports i portes de nau.'
   - title: 'Comunitats i edificis'
     description: 'Baranes, portes, reixes, escales i elements de zones comunes, agrupats en una mateixa intervenció.'
   - title: 'Estructures amb òxid'
@@ -45,12 +45,12 @@ cta:
   title: 'Teniu diverses coses pendents?'
   description: 'Envieu-nos la llista amb fotos i us preparem un pressupost conjunt.'
 faqs:
-  - question: 'Feu contractes de manteniment?'
+  - question: 'Feu treballs de manteniment periòdics?'
     answer: 'Sí. Si la vostra empresa o els edificis que gestioneu necessiten intervencions periòdiques, acordem unes condicions segons les feines i la freqüència.'
   - question: 'Podeu fer diverses reparacions en una sola visita?'
     answer: 'Sí, és com funciona millor. Envieu-nos la llista completa amb fotos i mides aproximades, i organitzem la feina per resoldre tant com es pugui en la mateixa intervenció.'
   - question: 'Feu reparacions petites soltes?'
-    answer: 'Normalment no: el desplaçament acaba costant més que l’arranjament. Si en teniu unes quantes, ajunteu-les i us les pressupostem totes alhora.'
+    answer: 'Depèn del tipus de feina, de la zona i de la nostra agenda. Expliqueu-nos què necessiteu, amb fotos, i us diem si ho podem fer. Si teniu diverses coses pendents, envieu-nos-les juntes: surt més a compte.'
   - question: 'Teniu la documentació per entrar a les nostres instal·lacions?'
     answer: 'Sí. Tenim la documentació CAE i PRL al dia, experiència amb diverses plataformes i assegurança de responsabilitat civil.'
   - question: 'Repareu maquinària?'
@@ -65,17 +65,17 @@ noindex: false
 
 A Solbot Ferros ens ocupem del manteniment i la reparació d’estructures metàl·liques de ferro i acer en naus, edificis, comunitats i locals. Treballem per a empreses, indústria, administradors de finques i centres que prefereixen tenir un sol taller a qui trucar.
 
-Fem reparacions d’envergadura, com un pilar colpejat, una escala rovellada o una estructura que cal reforçar, i també llistes de feines més petites d’un mateix client, que agrupem en una intervenció.
+Fem reparacions d’envergadura, com una escala rovellada o una estructura que cal reforçar, i també llistes de feines més petites d’un mateix client, que agrupem en una intervenció.
 
 ## Manteniment: menys visites i tot resolt alhora
 
-En una nau o en un edifici sempre hi ha diverses coses pendents: una barana solta, una porta que frega, un suport amb òxid, una protecció doblegada. Trucar per cadascuna surt car i no s’acaba mai.
+En una nau o en un edifici sempre hi ha diverses coses pendents: una barana solta, una porta que frega, un suport amb òxid, una protecció doblegada. Resoldre-les juntes surt més a compte que anar d’una en una.
 
 Ens envieu la llista, veiem què necessita cada punt i us passem un pressupost conjunt. El que es pot preparar al nostre taller arriba ja fabricat, i a les vostres instal·lacions només es fa el muntatge i la [soldadura](/ca/serveis/soldadura/) imprescindibles.
 
 ## Reparar, reforçar o substituir
 
-No tot el que està malmès s’ha de canviar. Mirem fins on ha afectat l’òxid o el cop i us diem què surt a compte: reparar la peça, reforçar-la o fer-la nova. Quan la reparació afecta l’estructura de l’edifici, treballem amb les indicacions del tècnic o de la direcció facultativa, igual que en els [reforços estructurals](/ca/serveis/reforcos-estructurals-metallics/).
+No tot el que està malmès s’ha de canviar. Mirem en quin estat està i us diem què surt a compte: reparar la peça, reforçar-la o fer-la nova. Quan la reparació afecta l’estructura de l’edifici, treballem amb les indicacions del tècnic o de la direcció facultativa, igual que en els [reforços estructurals](/ca/serveis/reforcos-estructurals-metallics/).
 
 Si cal fabricar una peça igual que la que s’ha trencat, la podem copiar d’una mostra. Ho expliquem a [peces metàl·liques a mida](/ca/serveis/fabricacio-peces-metalliques-a-mida/).
 
