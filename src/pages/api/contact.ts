@@ -1,5 +1,6 @@
 export const prerender = false;
 
+import { getSafeImage } from '@lib/security/safe-image';
 import type { APIRoute } from 'astro';
 import { Resend } from 'resend';
 
@@ -7,50 +8,6 @@ const resend = new Resend(import.meta.env.RESEND_API_KEY);
 
 const MAX_FILES = 4;
 const MAX_TOTAL_SIZE_MB = 10;
-
-const ALLOWED_IMAGE_MIME_TYPES = [
-  'image/jpeg',
-  'image/png',
-  'image/webp',
-  'image/heic',
-  'image/heif',
-];
-
-const ALLOWED_IMAGE_EXTENSIONS = [
-  '.jpg',
-  '.jpeg',
-  '.jfif',
-  '.pjpeg',
-  '.pjp',
-  '.png',
-  '.webp',
-  '.heic',
-  '.heif',
-];
-
-const isAllowedImageFile = (file: File) => {
-  const fileName = file.name.toLowerCase();
-
-  return (
-    ALLOWED_IMAGE_MIME_TYPES.includes(file.type) ||
-    ALLOWED_IMAGE_EXTENSIONS.some((extension) => fileName.endsWith(extension))
-  );
-};
-
-const getContentType = (file: File) => {
-  if (file.type) return file.type;
-
-  const name = file.name.toLowerCase();
-
-  if (name.endsWith('.heic')) return 'image/heic';
-  if (name.endsWith('.heif')) return 'image/heif';
-  if (name.endsWith('.jpg') || name.endsWith('.jpeg') || name.endsWith('.jfif'))
-    return 'image/jpeg';
-  if (name.endsWith('.png')) return 'image/png';
-  if (name.endsWith('.webp')) return 'image/webp';
-
-  return 'application/octet-stream';
-};
 
 const MAX_FIELD_LENGTHS = {
   name: 100,
@@ -62,7 +19,14 @@ const MAX_FIELD_LENGTHS = {
   message: 3000,
   measurements: 1000,
   installationPlace: 100,
+  service: 150,
 };
+
+const MAX_ACCESS_CONDITIONS = 10;
+const MAX_ACCESS_CONDITION_LENGTH = 150;
+
+// El asunto del correo va en una sola línea, sin caracteres de control
+const toSingleLine = (value: string) => value.replace(/[\p{Cc}\p{Cf}\s]+/gu, ' ').trim();
 
 export const POST: APIRoute = async ({ request }) => {
   // Basic check for required environment variables
@@ -76,7 +40,13 @@ export const POST: APIRoute = async ({ request }) => {
   }
 
   // Parse form data and validate fields
-  const formData = await request.formData();
+  let formData: FormData;
+
+  try {
+    formData = await request.formData();
+  } catch {
+    return Response.json({ error: 'Invalid form data' }, { status: 400 });
+  }
 
   // Check honeypot field to prevent spam
   const website = formData.get('website')?.toString().trim();
@@ -157,7 +127,10 @@ export const POST: APIRoute = async ({ request }) => {
     return Response.json({ error: 'Missing custom service' }, { status: 400 });
   }
 
-  const accessConditions = formData.getAll('access').map(String);
+  const accessConditions = formData
+    .getAll('access')
+    .slice(0, MAX_ACCESS_CONDITIONS)
+    .map((value) => toSingleLine(String(value)).slice(0, MAX_ACCESS_CONDITION_LENGTH));
 
   const measurements = formData.get('measurements')?.toString().trim() ?? '';
 
@@ -172,7 +145,8 @@ export const POST: APIRoute = async ({ request }) => {
     email.length > MAX_FIELD_LENGTHS.email ||
     message.length > MAX_FIELD_LENGTHS.message ||
     measurements.length > MAX_FIELD_LENGTHS.measurements ||
-    installationPlace.length > MAX_FIELD_LENGTHS.installationPlace
+    installationPlace.length > MAX_FIELD_LENGTHS.installationPlace ||
+    service.length > MAX_FIELD_LENGTHS.service
   ) {
     return Response.json({ error: 'Field too long' }, { status: 400 });
   }
@@ -198,11 +172,15 @@ export const POST: APIRoute = async ({ request }) => {
     );
   }
 
-  const invalidFiles = files.filter((file) => !isAllowedImageFile(file));
+  // Solo pasan los archivos que son una imagen de verdad. Los demás se descartan sin perder la
+  // solicitud. El nombre original no se usa: cada foto lleva uno nuevo según su formato real.
+  const images = (
+    await Promise.all(
+      files.map(async (file) => getSafeImage(Buffer.from(await file.arrayBuffer()))),
+    )
+  ).filter((image) => image !== null);
 
-  if (invalidFiles.length > 0) {
-    return Response.json({ error: 'Invalid file type' }, { status: 400 });
-  }
+  const discardedFiles = files.length - images.length;
 
   const submittedAt = new Date().toLocaleString('es-ES', {
     dateStyle: 'full',
@@ -237,34 +215,30 @@ ${installationPlace || 'No indicado'}
 
 Condiciones de acceso:
 ${accessConditions.length ? accessConditions.map((x) => `- ${x}`).join('\n') : 'No indicado'}
-`.trim();
+${
+  discardedFiles > 0
+    ? `\nAVISO DE SEGURIDAD:\nSe han descartado ${discardedFiles} archivo(s) adjuntos porque no eran imágenes válidas.\n`
+    : ''
+}`.trim();
 
-  // Create attachments if there are files
-  const attachments =
-    files.length > 0
-      ? await Promise.all(
-          files.map(async (file) => {
-            const buffer = Buffer.from(await file.arrayBuffer());
-
-            return {
-              filename: file.name,
-              content: buffer.toString('base64'),
-              contentType: getContentType(file),
-            };
-          }),
-        )
-      : undefined;
+  const attachments = images.map((image, index) => ({
+    filename: `foto-${index + 1}.${image.extension}`,
+    content: image.bytes.toString('base64'),
+    contentType: image.contentType,
+  }));
 
   // Send email using Resend
   const { error } = await resend.emails.send({
     from: contactFromEmail,
     to: [contactToEmail],
-    subject: isBusiness
-      ? `[Web Empresa] ${companyType} · ${company} - ${service} (${name})`
-      : `[Web Particular] ${service} - ${name}`,
+    subject: toSingleLine(
+      isBusiness
+        ? `[Web Empresa] ${companyType} · ${company} - ${service} (${name})`
+        : `[Web Particular] ${service} - ${name}`,
+    ),
     text: emailMessage,
     replyTo: email || undefined,
-    attachments,
+    attachments: attachments.length > 0 ? attachments : undefined,
   });
 
   // Log error if email sending fails
