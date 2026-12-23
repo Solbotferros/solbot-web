@@ -10,6 +10,7 @@ import ServiceNavigationLinks from '@components/services/ServiceNavigationLinks.
 import FaqAccordion from '@components/shared/FaqAccordion.astro';
 import RelatedProjects from '@components/shared/RelatedProjects.astro';
 import Layout from '@layouts/Layout.astro';
+import { getSchemaImage } from '@lib/ui/schema-image';
 import { getSocialImage } from '@lib/ui/social-image';
 import businessInfo from '@lib/business/info';
 import { interpolate, useTranslatedPath, useTranslations, type Language } from '@lib/i18n/utils';
@@ -102,6 +103,16 @@ const allServices = await getCollection('services', (entry) =>
   entry.id.endsWith(`/${Astro.currentLocale}`),
 );
 
+// Tipo de servicio en el idioma de la página: las páginas por zona usan el nombre del servicio
+// principal (la zona ya va en areaServed)
+const mainService = allServices.find(
+  (entry) => entry.data.type === 'service' && entry.data.serviceKey === service.data.serviceKey,
+);
+const serviceType =
+  service.data.type === 'service-specialty'
+    ? (service.data.internalTitle ?? title)
+    : (mainService?.data.title ?? title);
+
 const serviceSchema = {
   '@context': 'https://schema.org',
   '@type': 'Service',
@@ -111,12 +122,13 @@ const serviceSchema = {
   description,
   url: currentUrl,
   inLanguage: lang,
+  image: await getSchemaImage(coverImage, siteUrl),
 
   provider: {
     '@id': `${siteUrl}/#localbusiness`,
   },
 
-  serviceType: service.data.internalTitle ?? title,
+  serviceType,
 
   areaServed:
     service.data.type === 'service-location' && locationLabel
@@ -147,13 +159,7 @@ const faqSchema =
       }
     : null;
 
-const parentService =
-  service.data.type === 'service-specialty'
-    ? allServices.find(
-        (entry) =>
-          entry.data.type === 'service' && entry.data.serviceKey === service.data.serviceKey,
-      )
-    : undefined;
+const parentService = service.data.type === 'service-specialty' ? mainService : undefined;
 
 const breadcrumbs = [
   { label: t('nav.home'), href: trPath('/') },

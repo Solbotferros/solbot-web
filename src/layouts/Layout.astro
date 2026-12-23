@@ -2,6 +2,7 @@
 import Footer from '@components/layout/Footer.astro';
 import Header from '@components/layout/header/Header.astro';
 import businessInfo from '@lib/business/info';
+import { businessSchemaText } from '@lib/business/schema-text';
 import { analyticsConfig } from '@lib/analytics/config';
 
 import '@styles/global.css';
@@ -90,10 +91,10 @@ const localBusinessSchema = {
   },
 
   url: siteUrl,
-  description: businessInfo.description,
+  description: businessSchemaText[lang].description,
 
   logo: absoluteUrl(businessInfo.logo),
-  image: absoluteUrl(businessInfo.image),
+  image: [...businessInfo.schemaImages, businessInfo.image].map(absoluteUrl),
 
   telephone: phoneNumber,
   email: businessInfo.email,
@@ -121,7 +122,7 @@ const localBusinessSchema = {
     name: area,
   })),
 
-  knowsAbout: businessInfo.services,
+  knowsAbout: businessSchemaText[lang].services,
 
   openingHoursSpecification,
 
@@ -136,7 +137,7 @@ const localBusinessSchema = {
   foundingDate: businessInfo.foundingDate,
 
   currenciesAccepted: 'EUR',
-  paymentAccepted: 'Cash, Credit Card, Bank Transfer',
+  paymentAccepted: 'Cash, Bank Transfer',
 
   sameAs: [businessInfo.googleBusinessProfile, businessInfo.socialMedia.instagram.url].filter(
     Boolean,

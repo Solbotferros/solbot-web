@@ -53,7 +53,7 @@ const formattedUpdatedDate =
 const siteUrl = Astro.site?.origin ?? 'https://www.solbotferros.es';
 const absoluteUrl = (path: string) => (path.startsWith('http') ? path : `${siteUrl}${path}`);
 const socialImage = coverImage
-  ? await getImage({ src: coverImage, format: 'jpg', width: 1200 })
+  ? await getImage({ src: coverImage, format: 'jpg', width: Math.min(1200, coverImage.width) })
   : undefined;
 const socialImageUrl = socialImage ? absoluteUrl(socialImage.src) : undefined;
 
@@ -89,7 +89,7 @@ const blogPostingSchema = {
 
 const breadcrumbs = [
   { label: trUI('nav.home'), href: trPath('/') },
-  { label: trUI('nav.blog'), href: trPath('/blog') },
+  { label: trUI('nav.blog'), href: trPath('/blog/') },
   { label: title },
 ];
 ---

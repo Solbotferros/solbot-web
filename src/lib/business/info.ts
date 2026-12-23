@@ -9,6 +9,12 @@ const businessInfo = {
 
   logo: '/brand/logo.png',
   image: '/images/og-solbot-ferros.jpg',
+  // Fotos para los datos estructurados (Google recomienda 16:9, 4:3 y 1:1)
+  schemaImages: [
+    '/images/taller-solbot-ferros-16x9.jpg',
+    '/images/taller-solbot-ferros-4x3.jpg',
+    '/images/taller-solbot-ferros-1x1.jpg',
+  ],
 
   address: 'Camí del Crist, 08339 Vilassar de Mar, Barcelona, España',
   googleMapsUrl:

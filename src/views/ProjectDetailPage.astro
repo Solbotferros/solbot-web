@@ -2,6 +2,7 @@
 import ContactCta from '@components/shared/ContactCta.astro';
 import RelatedProjects from '@components/shared/RelatedProjects.astro';
 import Layout from '@layouts/Layout.astro';
+import { getSchemaImage } from '@lib/ui/schema-image';
 import { getSocialImage } from '@lib/ui/social-image';
 import type { translations } from '@lib/i18n/translations';
 import type { Language } from '@lib/i18n/types';
@@ -55,6 +56,51 @@ const breadcrumbs = [
 
 const galleryItems = gallery ?? [];
 
+const siteUrl = Astro.site?.origin ?? 'https://www.solbotferros.es';
+const currentUrl = `${siteUrl}${Astro.url.pathname}`;
+
+// Servicios aplicados en el proyecto, enlazados con la página de cada servicio
+const appliedServices = project.data.serviceKeys
+  .map((key) =>
+    allServices.find((entry) => entry.data.type === 'service' && entry.data.serviceKey === key),
+  )
+  .filter((entry): entry is CollectionEntry<'services'> => Boolean(entry))
+  .map((entry) => {
+    const url = `${siteUrl}${trPath(`/servicios/${entry.data.localizedSlug}/`)}`;
+
+    return { '@type': 'Service', '@id': `${url}#service`, name: entry.data.title, url };
+  });
+
+const projectSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'CreativeWork',
+  '@id': `${currentUrl}#project`,
+  name: title,
+  description,
+  url: currentUrl,
+  inLanguage: lang,
+  image: await Promise.all(
+    [cover, ...galleryItems.map((item) => item.image)].map((src) => getSchemaImage(src, siteUrl)),
+  ),
+  creator: { '@id': `${siteUrl}/#localbusiness` },
+
+  ...(location
+    ? {
+        contentLocation: {
+          '@type': 'Place',
+          name: location.name,
+          address: {
+            '@type': 'PostalAddress',
+            addressLocality: location.name,
+            addressRegion: location.province ?? 'Barcelona',
+            addressCountry: 'ES',
+          },
+        },
+      }
+    : {}),
+  ...(appliedServices.length > 0 ? { about: appliedServices } : {}),
+};
+
 const lightboxId = `project-lightbox-${project.id}`;
 
 const lightboxImages = await Promise.all(
@@ -80,6 +126,10 @@ const lightboxImages = await Promise.all(
   imageAlt={coverAlt}
   breadcrumbs={breadcrumbs}
 >
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify(projectSchema)} />
+  </Fragment>
+
   <article>
     <section class="mx-auto max-w-6xl px-4 pt-16 pb-10 md:pt-24 md:pb-16">
       <header class="max-w-5xl">
