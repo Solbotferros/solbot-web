@@ -99,7 +99,7 @@ In the Mediterranean in general, and in Catalonia in particular, working with ir
 
 A **rusted metal railing** is not merely an aesthetic problem. Over time, corrosion can affect the material itself, welds, joints and anchors, which is why protection against rust should be considered from the outset.
 
-Choosing the right materials, finishes and even the design itself is essential to keeping rust at bay. Si quieres saber más sobre cómo proteger una estructura metálica del salitre, te recomendamos nuestro artículo [Cómo proteger estructuras metálicas en zonas costeras como el Maresme](https://www.solbotferros.es/en/blog/proteger-estructuras-metalicas-zonas-costeras-maresme/), donde explicamos con más detalle las diferentes opciones de protección y mantenimiento.
+Choosing the right materials, finishes and even the design itself is essential to keeping rust at bay. To find out more about protecting a metal structure from salt air, read our article on [how to protect metal structures in coastal areas](/en/blog/protect-metal-structures-coastal-areas-maresme/).
 
 ## Latest trends in metal railings
 
@@ -107,7 +107,7 @@ A **custom-designed metal railing** can completely transform the appearance of a
 
 Current trends seek to combine **safety, visual lightness and personality**. Simple lines and slimmer profiles are increasingly popular in contemporary homes, although traditional and decorative designs remain highly popular, especially when renovating houses and buildings with their own distinctive character.
 
-Si lo que te interesa es fabricar una escalera, no dudes en visitar nuestro artículo [Tendencias en escaleras metálicas para viviendas](https://www.solbotferros.es/en/blog/escaleras-metalicas-viviendas-tendencias/).
+If you are interested in having a staircase made, see our article on [metal staircase trends for homes](/en/blog/metal-staircases-home-trends/).
 
 ### Minimalist railings
 

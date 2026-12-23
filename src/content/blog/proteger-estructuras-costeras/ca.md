@@ -114,6 +114,8 @@ Quan una estructura ja està instal·lada i necessita restauració, la pintura e
 - Pèrdua de rigidesa.
 - Canvis en l’aspecte o l’estabilitat.
 
+Si ja hi ha peces malmeses, mireu el nostre servei de [manteniment i reparació d’estructures metàl·liques](/ca/serveis/manteniment-reparacio-estructures-metalliques/).
+
 ---
 
 ## El metall funciona perfectament a la costa si es treballa correctament

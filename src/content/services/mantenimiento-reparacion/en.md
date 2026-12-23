@@ -27,7 +27,7 @@ commonJobs:
   - title: 'Grilles, fences and enclosures'
     description: 'Broken welds, damaged bars, fixings that have come loose and sections that need replacing.'
   - title: 'Metal doors'
-    description: 'Residential, garage, shop or warehouse doors that rub, do not close properly or have worn weld-on hinges, butt hinges or locks.'
+    description: 'Residential, garage, shop or warehouse doors that rub, do not close properly or have worn hinges, weld-on hinges or locks.'
   - title: 'Staircases and walkways'
     description: 'Treads, railings, welds and supports on indoor and outdoor metal staircases.'
   - title: 'Beams, columns and structures'
@@ -54,6 +54,8 @@ faqs:
     answer: 'Yes. For companies, residential communities and property managers who need regular work, we agree on a contract based on the elements to be maintained and how often.'
   - question: 'Can you do several repairs in one visit?'
     answer: 'Yes, that is what works best. Send us the full list with photos and approximate measurements, and we plan the work to solve as much as possible in the same visit.'
+  - question: 'Do you replace hinges and locks on metal doors?'
+    answer: 'Yes, on iron and steel doors, including weld-on hinges. Send us a photo of the whole door and a close-up of the hinge or lock, and we will tell you whether it can be repaired or needs replacing.'
   - question: 'Do you take on small one-off repairs?'
     answer: 'It depends on the type of job, the area and our schedule. Tell us what you need, with photos, and we will let you know if we can do it. If you have several things pending, send them together.'
   - question: 'Do you have the paperwork to work on our premises?'
@@ -71,6 +73,18 @@ noindex: false
 At Solbot Ferros we maintain and repair everything made of iron and steel in a building or warehouse: structures, railings, balconies, grilles, doors, staircases and enclosures. We work for companies, industry, residential communities, property managers and centres that prefer to have a single workshop to call.
 
 Our work ranges from repairing a rusted staircase or reinforcing a structure to lists of smaller jobs for the same client, which we group into one visit.
+
+## Railing, balcony and grille repair
+
+On railings and balconies we check the bars, the handrail and, above all, the fixings and the spots where water collects, which is where rust usually starts. On grilles and fences we repair broken welds and replace the sections that no longer hold.
+
+If only one part is in poor condition, we replace that part and keep the same design. For buildings near the sea, see how to [protect metal structures from rust](/en/blog/protect-metal-structures-coastal-areas-maresme/).
+
+## Metal door repair: hinges and locks
+
+When a steel door rubs, has dropped or does not close, the cause is usually worn hinges, the frame or the lock. We check what is failing before touching anything: sometimes replacing the weld-on hinges and adjusting the door is enough, and sometimes the frame needs repairing or a new door has to be made.
+
+We work on residential, garage, shop and warehouse doors.
 
 ## Metalwork maintenance for buildings and warehouses
 

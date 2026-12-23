@@ -54,6 +54,8 @@ faqs:
     answer: 'Sí. Para empresas, comunidades y administradores de fincas que necesitan trabajos periódicos, acordamos un contrato según los elementos que haya que mantener y la frecuencia.'
   - question: '¿Podéis hacer varias reparaciones en una sola visita?'
     answer: 'Sí, es como mejor funciona. Enviadnos la lista completa con fotos y medidas aproximadas, y organizamos el trabajo para resolver todo lo posible en la misma intervención.'
+  - question: '¿Cambiáis pernios, bisagras y cerraduras de puertas metálicas?'
+    answer: 'Sí, en puertas de hierro y acero. Enviadnos una foto de la puerta entera y otra de cerca del pernio, la bisagra o la cerradura, y os decimos si se puede reparar o hay que cambiarlo.'
   - question: '¿Hacéis reparaciones pequeñas sueltas?'
     answer: 'Depende del tipo de trabajo, de la zona y de nuestra agenda. Contadnos qué necesitáis, con fotos, y os decimos si podemos hacerlo. Si tenéis varias cosas pendientes, enviádnoslas juntas.'
   - question: '¿Tenéis la documentación para entrar en nuestras instalaciones?'
@@ -71,6 +73,18 @@ noindex: false
 En Solbot Ferros nos ocupamos del mantenimiento y la reparación de todo lo que hay de hierro y acero en un edificio o una nave: estructuras, barandillas, balcones, rejas, puertas, escaleras y cerramientos. Trabajamos para empresas, industria, comunidades, administradores de fincas y centros que prefieren tener un solo taller al que llamar.
 
 Hacemos desde la reparación de una escalera oxidada o el refuerzo de una estructura hasta listas de trabajos más pequeños de un mismo cliente, que agrupamos en una intervención.
+
+## Reparación de barandillas, balcones y rejas
+
+En barandillas y balcones miramos los barrotes, el pasamanos y, sobre todo, los anclajes y las zonas donde se acumula agua, que es donde suele empezar el óxido. En rejas y vallas reparamos soldaduras rotas y cambiamos los tramos que ya no aguantan.
+
+Si solo está mal una parte, sustituimos esa parte y mantenemos el mismo diseño. Para edificios cerca del mar tenéis más detalles en cómo [proteger las estructuras metálicas del óxido](/es/blog/proteger-estructuras-metalicas-zonas-costeras-maresme/).
+
+## Reparación de puertas metálicas: pernios, bisagras y cerraduras
+
+Cuando una puerta de hierro roza, se ha descolgado o no cierra, la causa suele estar en los pernios o las bisagras gastados, en el marco o en la cerradura. Miramos qué falla antes de tocar nada: a veces basta con cambiar los pernios y ajustar la hoja, y otras hay que reparar el marco o hacer una puerta nueva.
+
+Trabajamos en puertas de comunidad, de garaje, de local y de nave.
 
 ## Mantenimiento metálico para edificios y naves
 

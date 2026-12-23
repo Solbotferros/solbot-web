@@ -27,7 +27,7 @@ commonJobs:
   - title: 'Reixes, tanques i tancaments'
     description: 'Soldadures trencades, barrots malmesos, ancoratges que s’han deixat anar i trams que cal substituir.'
   - title: 'Portes metàl·liques'
-    description: 'Portes de comunitat, garatge, local o nau que freguen, no tanquen bé o tenen els pernis, les frontisses o el pany gastats.'
+    description: 'Portes de comunitat, garatge, local o nau que freguen, no tanquen bé o tenen els perns, les frontisses o el pany gastats.'
   - title: 'Escales i passarel·les'
     description: 'Graons, baranes, soldadures i suports d’escales metàl·liques interiors i exteriors.'
   - title: 'Bigues, pilars i estructures'
@@ -54,6 +54,8 @@ faqs:
     answer: 'Sí. Per a empreses, comunitats i administradors de finques que necessiten feines periòdiques, acordem un contracte segons els elements que calgui mantenir i la freqüència.'
   - question: 'Podeu fer diverses reparacions en una sola visita?'
     answer: 'Sí, és com funciona millor. Envieu-nos la llista completa amb fotos i mides aproximades, i organitzem la feina per resoldre tant com es pugui en la mateixa intervenció.'
+  - question: 'Canvieu perns, frontisses i panys de portes metàl·liques?'
+    answer: 'Sí, en portes de ferro i acer. Envieu-nos una foto de la porta sencera i una altra de prop del pern, la frontissa o el pany, i us diem si es pot reparar o cal canviar-lo.'
   - question: 'Feu reparacions petites soltes?'
     answer: 'Depèn del tipus de feina, de la zona i de la nostra agenda. Expliqueu-nos què necessiteu, amb fotos, i us diem si ho podem fer. Si teniu diverses coses pendents, envieu-nos-les juntes.'
   - question: 'Teniu la documentació per entrar a les nostres instal·lacions?'
@@ -71,6 +73,18 @@ noindex: false
 A Solbot Ferros ens ocupem del manteniment i la reparació de tot el que hi ha de ferro i acer en un edifici o una nau: estructures, baranes, balcons, reixes, portes, escales i tancaments. Treballem per a empreses, indústria, comunitats, administradors de finques i centres que prefereixen tenir un sol taller a qui trucar.
 
 Fem des de la reparació d’una escala rovellada o el reforç d’una estructura fins a llistes de feines més petites d’un mateix client, que agrupem en una intervenció.
+
+## Reparació de baranes, balcons i reixes
+
+En baranes i balcons mirem els barrots, el passamà i, sobretot, els ancoratges i les zones on s’acumula aigua, que és on sol començar l’òxid. En reixes i tanques reparem soldadures trencades i canviem els trams que ja no aguanten.
+
+Si només està malament una part, substituïm aquella part i mantenim el mateix disseny. Per a edificis a prop del mar teniu més detalls a com [protegir les estructures metàl·liques de l’òxid](/ca/blog/protegir-estructures-metalliques-zones-costaneres-maresme/).
+
+## Reparació de portes metàl·liques: perns, frontisses i panys
+
+Quan una porta de ferro frega, s’ha despenjat o no tanca, la causa sol ser als perns o les frontisses gastats, al marc o al pany. Mirem què falla abans de tocar res: de vegades n’hi ha prou de canviar els perns i ajustar la fulla, i d’altres cal reparar el marc o fer una porta nova.
+
+Treballem en portes de comunitat, de garatge, de local i de nau.
 
 ## Manteniment metàl·lic per a edificis i naus
 
