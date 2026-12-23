@@ -62,7 +62,10 @@ const mapId = `map-${Math.random().toString(36).slice(2, 9)}`;
         popupAnchor: [0, -36],
       });
 
-      const marker = L.marker([latNum, lngNum], { icon: markerIcon }).addTo(map);
+      const marker = L.marker([latNum, lngNum], {
+        icon: markerIcon,
+        title: label || 'Solbot Ferros',
+      }).addTo(map);
 
       if (label) {
         marker.bindPopup(label);

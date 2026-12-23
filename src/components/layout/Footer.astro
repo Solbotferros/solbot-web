@@ -63,7 +63,7 @@ const navTranslations = tn<navTranslationType>('nav');
             <li>
               <a
                 href={`tel:${businessInfo.phone.number}`}
-                class="text-text-muted/85 hover:text-primary transition-colors"
+                class="text-text-muted/85 hover:text-primary inline-block py-1 transition-colors"
               >
                 {getPhoneDisplay(businessInfo.phone)}
               </a>
@@ -72,7 +72,7 @@ const navTranslations = tn<navTranslationType>('nav');
             <li>
               <a
                 href={`mailto:${businessInfo.email}`}
-                class="text-text-muted/85 hover:text-primary transition-colors"
+                class="text-text-muted/85 hover:text-primary inline-block py-1 transition-colors"
               >
                 {businessInfo.email}
               </a>

@@ -51,16 +51,27 @@ const trPath = useTranslatedPath(lang);
     <div
       class="lg:border-border/50 absolute inset-0 row-start-1 overflow-hidden lg:relative lg:col-start-2 lg:col-end-4 lg:h-[72vh] lg:rounded-2xl lg:border lg:shadow-xl"
     >
+      <img
+        src="/media/video-soldar-poster.webp"
+        alt=""
+        width="1280"
+        height="720"
+        fetchpriority="high"
+        class="absolute inset-0 h-full w-full object-cover object-center brightness-70 contrast-105 saturate-90 lg:brightness-90"
+      />
+
+      <!-- El vídeo (2,8 MB) solo se descarga en pantallas grandes: en el móvil queda la imagen fija -->
       <video
-        autoplay
+        id="hero-video"
+        data-src="/media/video-soldar.mp4"
         loop
         muted
         playsinline
-        poster="/media/video-soldar-poster.webp"
-        class="h-full w-full object-cover object-center brightness-70 contrast-105 saturate-90 lg:brightness-90"
+        preload="none"
+        aria-hidden="true"
+        tabindex="-1"
+        class="absolute inset-0 hidden h-full w-full object-cover object-center opacity-0 brightness-70 contrast-105 saturate-90 transition-opacity duration-700 lg:block lg:brightness-90"
       >
-        <source src="/media/video-soldar.mp4" type="video/mp4" />
-        Your browser does not support the video tag.
       </video>
 
       <div
@@ -70,3 +81,28 @@ const trPath = useTranslatedPath(lang);
     </div>
   </div>
 </section>
+
+<script>
+  const video = document.querySelector<HTMLVideoElement>('#hero-video');
+  const connection = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection;
+
+  const largeScreen = window.matchMedia('(min-width: 1024px)');
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+  const startVideo = () => {
+    if (!video || video.src || !largeScreen.matches) return;
+    if (reducedMotion.matches || connection?.saveData) return;
+
+    video.addEventListener('playing', () => video.classList.remove('opacity-0'), { once: true });
+    video.src = video.dataset.src ?? '';
+    video.play().catch(() => {
+      // Si el navegador no permite reproducirlo, queda la imagen fija
+    });
+  };
+
+  // Después de cargar la página, para no competir con el contenido
+  if (document.readyState === 'complete') startVideo();
+  else window.addEventListener('load', startVideo, { once: true });
+
+  largeScreen.addEventListener('change', startVideo);
+</script>
