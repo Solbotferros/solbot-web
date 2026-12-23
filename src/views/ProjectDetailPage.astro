@@ -180,7 +180,7 @@ const lightboxImages = await Promise.all(
           class="group relative block w-full cursor-zoom-in overflow-hidden rounded-3xl text-left"
           data-lightbox-trigger={lightboxId}
           data-lightbox-index="0"
-          aria-label={`Abrir imagen: ${coverAlt}`}
+          aria-label={`${t('projects.openImage')}: ${coverAlt}`}
         >
           <ResponsiveImage
             src={cover}
@@ -197,7 +197,7 @@ const lightboxImages = await Promise.all(
           <span
             class="pointer-events-none absolute right-4 bottom-4 rounded-full bg-black/70 px-4 py-2 text-sm font-semibold text-white opacity-0 transition duration-300 group-hover:opacity-100"
           >
-            Ver galería
+            {t('projects.viewGallery')}
           </span>
         </button>
       </aside>
@@ -226,7 +226,7 @@ const lightboxImages = await Promise.all(
                 class="group relative block cursor-zoom-in overflow-hidden rounded-3xl text-left"
                 data-lightbox-trigger={lightboxId}
                 data-lightbox-index={index + 1}
-                aria-label={`Abrir imagen: ${item.alt}`}
+                aria-label={`${t('projects.openImage')}: ${item.alt}`}
               >
                 <ResponsiveImage
                   src={item.image}
@@ -239,7 +239,7 @@ const lightboxImages = await Promise.all(
                 <span class="pointer-events-none absolute inset-0 bg-black/0 transition duration-300 group-hover:bg-black/15" />
 
                 <span class="pointer-events-none absolute right-4 bottom-4 rounded-full bg-black/70 px-4 py-2 text-sm font-semibold text-white opacity-0 transition duration-300 group-hover:opacity-100">
-                  Ampliar
+                  {t('projects.enlarge')}
                 </span>
               </button>
             ))}

@@ -1,6 +1,7 @@
 export const commonTranslations = {
   es: {
     theme: {
+      label: 'Seleccionar tema',
       'aria-dark': 'Cambiar a modo oscuro',
       'aria-light': 'Cambiar a modo claro',
     },
@@ -33,6 +34,7 @@ export const commonTranslations = {
     dayRangeConnector: 'a',
     closed: 'Cerrado',
     seo: {
+      defaultImageAlt: 'estructuras metálicas y soldadura en Barcelona',
       defaultDescription:
         'Estructuras metálicas, carpintería metálica y soldadura profesional en Barcelona, Maresme y Vallès.',
     },
@@ -46,6 +48,7 @@ export const commonTranslations = {
 
   ca: {
     theme: {
+      label: 'Seleccionar tema',
       'aria-dark': 'Canviar a mode fosc',
       'aria-light': 'Canviar a mode clar',
     },
@@ -77,6 +80,7 @@ export const commonTranslations = {
     dayRangeConnector: 'a',
     closed: 'Tancat',
     seo: {
+      defaultImageAlt: 'estructures metàl·liques i soldadura a Barcelona',
       defaultDescription:
         'Estructures metàl·liques, fusteria metàl·lica i soldadura professional a Barcelona, Maresme i Vallès.',
     },
@@ -90,6 +94,7 @@ export const commonTranslations = {
 
   en: {
     theme: {
+      label: 'Select theme',
       'aria-dark': 'Switch to dark mode',
       'aria-light': 'Switch to light mode',
     },
@@ -121,6 +126,7 @@ export const commonTranslations = {
     dayRangeConnector: 'to',
     closed: 'Closed',
     seo: {
+      defaultImageAlt: 'metal structures and welding in Barcelona',
       defaultDescription:
         'Custom metal structures, metal carpentry and professional welding in Barcelona, Maresme and Vallès.',
     },
