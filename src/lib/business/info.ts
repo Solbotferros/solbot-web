@@ -16,7 +16,10 @@ const businessInfo = {
     '/images/taller-solbot-ferros-1x1.jpg',
   ],
 
+  // Taller (contacto y mapa)
   address: 'Camí del Crist, 08339 Vilassar de Mar, Barcelona, España',
+  // Domicilio social (textos legales)
+  registeredAddress: 'Carrer Sant Jaume, 3, 08911 Badalona, Barcelona, España',
   googleMapsUrl:
     'https://www.google.com/maps/search/?api=1&query=Solbot%20Ferros%20S.L.&query_place_id=ChIJQR6DVFG3pBIR3StC47RfeB4',
   googleBusinessProfile: 'https://share.google/PvFumdu05GmasncEs',
