@@ -94,7 +94,7 @@ A Barcelona, on moltes intervencions es realitzen en edificis ocupats o locals e
 
 ## Reparació d’estructures metàl·liques a Barcelona
 
-Reparem i reforcem estructures metàl·liques malmeses per l’òxid, cops, sobrecàrregues o el pas del temps: bigues, pilars, escales, altells, suports i estructures de naus i locals. Revisem l’estat de l’estructura, substituïm o reforcem el que calgui i, quan cal, treballem amb les indicacions del tècnic o la direcció facultativa. Més detalls a [manteniment i reparació d’estructures metàl·liques](/ca/serveis/manteniment-reparacio-estructures-metalliques/).
+Reparem i reforcem estructures metàl·liques malmeses per l’òxid o el pas del temps: bigues, pilars, escales, altells, suports i estructures de naus i locals. Revisem l’estat de l’estructura, substituïm o reforcem el que calgui i, quan cal, treballem amb les indicacions del tècnic o la direcció facultativa. Més detalls a [manteniment i reparació d’estructures metàl·liques](/ca/serveis/manteniment-reparacio-estructures-metalliques/).
 
 ## Estructures metàl·liques a mida
 
