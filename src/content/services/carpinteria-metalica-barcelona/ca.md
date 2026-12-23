@@ -46,6 +46,9 @@ commonJobs:
   - title: 'Peces metàl·liques a mida'
     description: 'Creem solucions personalitzades per a reformes, locals, habitatges o necessitats específiques de construcció.'
 
+featuredProjects:
+  - reja-puerta-hueco-escalera
+
 relatedServices:
   - welding
   - metal_structures

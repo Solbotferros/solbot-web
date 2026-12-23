@@ -46,6 +46,9 @@ commonJobs:
   - title: 'Custom metal pieces'
     description: 'We create personalised solutions for renovations, commercial premises, homes or specific construction needs.'
 
+featuredProjects:
+  - reja-puerta-hueco-escalera
+
 relatedServices:
   - welding
   - metal_structures

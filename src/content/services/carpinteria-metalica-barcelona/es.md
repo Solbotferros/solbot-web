@@ -46,6 +46,9 @@ commonJobs:
   - title: 'Piezas metálicas a medida'
     description: 'Creamos soluciones personalizadas para reformas, locales, viviendas o necesidades específicas de construcción.'
 
+featuredProjects:
+  - reja-puerta-hueco-escalera
+
 relatedServices:
   - welding
   - metal_structures
