@@ -112,6 +112,8 @@ Ideal for restoring existing structures and extending their service life.
 - Loss of rigidity.
 - Changes in appearance or stability.
 
+If some parts are already damaged, see our [steel structure maintenance and repair](/en/services/steel-structure-maintenance-repair/) service.
+
 ---
 
 ## Metal Performs Excellent Near the Sea When Properly Protected

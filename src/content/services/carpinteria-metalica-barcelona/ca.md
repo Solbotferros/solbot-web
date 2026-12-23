@@ -46,6 +46,9 @@ commonJobs:
   - title: 'Peces metàl·liques a mida'
     description: 'Creem solucions personalitzades per a reformes, locals, habitatges o necessitats específiques de construcció.'
 
+featuredProjects:
+  - reja-puerta-hueco-escalera
+
 relatedServices:
   - welding
   - metal_structures
@@ -66,7 +69,7 @@ faqs:
   - question: 'Podeu coordinar-vos amb una empresa de reformes?'
     answer: 'Sí. Treballem amb particulars, empreses de reformes, arquitectes, interioristes i altres professionals quan el projecte ho requereix.'
   - question: 'També feu reparacions?'
-    answer: 'Sí. Podem reparar, reforçar, modificar o substituir elements metàl·lics existents.'
+    answer: 'Sí. Podem reparar, reforçar, modificar o substituir elements metàl·lics existents. Si tens diverses coses pendents, envia’ns la llista i les valorem juntes.'
 
 seoTitle: 'Fusteria metàl·lica de ferro a Barcelona | Solbot Ferros'
 noindex: false

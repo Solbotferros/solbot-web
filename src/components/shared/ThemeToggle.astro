@@ -6,7 +6,7 @@ import { useTranslations, type Language } from '@lib/i18n/utils';
 const { t } = useTranslations(Astro.currentLocale as Language);
 ---
 
-<div class="theme-toggle" data-theme-toggle aria-label="Seleccionar tema">
+<div class="theme-toggle" data-theme-toggle role="group" aria-label={t('theme.label')}>
   <button
     type="button"
     class="theme-toggle__option"

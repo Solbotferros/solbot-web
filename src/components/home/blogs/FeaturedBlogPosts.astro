@@ -1,9 +1,9 @@
 ---
+import ResponsiveImage from '@components/shared/ResponsiveImage.astro';
 import InlineLink from '@components/shared/InlineLink.astro';
 import { getEntryLang, getEntrySlug } from '@lib/content/entries';
 import type { Language } from '@lib/i18n/types';
 import { formatLongDate, useTranslations } from '@lib/i18n/utils';
-import { Image } from 'astro:assets';
 import { getCollection, type CollectionEntry } from 'astro:content';
 
 interface Props {
@@ -43,10 +43,11 @@ const getPostUrl = (post: CollectionEntry<'blog'>) => {
           )}
           {post.data.coverImage && (
             <div class="overflow-hidden rounded-t-2xl">
-              <Image
+              <ResponsiveImage
                 src={post.data.coverImage}
                 alt={post.data.coverAlt ?? post.data.title}
                 class="aspect-16/10 w-full object-cover transition duration-500 group-hover:scale-105"
+                sizes="(max-width: 700px) 92vw, 350px"
               />
             </div>
           )}

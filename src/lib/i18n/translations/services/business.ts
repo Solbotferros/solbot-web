@@ -9,6 +9,7 @@ type ServiceKey =
   | 'metal_furniture'
   | 'industrial_bases'
   | 'structural_reinforcement'
+  | 'maintenance_repair'
   | 'custom_parts';
 
 interface ServiceBusinessCopy {
@@ -122,6 +123,19 @@ export const serviceBusinessTranslations: Record<'es' | 'ca' | 'en', ServiceBusi
         ],
         exampleProjects: [],
       },
+      maintenance_repair: {
+        eyebrow: 'Para empresas y fincas',
+        title: 'Un taller fijo para vuestras naves y edificios',
+        description:
+          'Trabajamos para empresas, industria y administradores de fincas que quieren resolver el mantenimiento metálico con un único interlocutor y la documentación al día.',
+        jobs: [
+          'Industria y naves',
+          'Administradores de fincas y comunidades',
+          'Centros educativos y equipamientos',
+          'Empresas con varios locales',
+        ],
+        exampleProjects: [],
+      },
       metal_furniture: {
         eyebrow: 'Para empresas y negocios',
         title: 'Mobiliario metálico para negocios y hostelería',
@@ -227,6 +241,19 @@ export const serviceBusinessTranslations: Record<'es' | 'ca' | 'en', ServiceBusi
         ],
         exampleProjects: [],
       },
+      maintenance_repair: {
+        eyebrow: 'Per a empreses i finques',
+        title: 'Un taller fix per a les vostres naus i edificis',
+        description:
+          'Treballem per a empreses, indústria i administradors de finques que volen resoldre el manteniment metàl·lic amb un únic interlocutor i la documentació al dia.',
+        jobs: [
+          'Indústria i naus',
+          'Administradors de finques i comunitats',
+          'Centres educatius i equipaments',
+          'Empreses amb diversos locals',
+        ],
+        exampleProjects: [],
+      },
       metal_furniture: {
         eyebrow: 'Per a empreses i negocis',
         title: 'Mobiliari metàl·lic per a negocis i hostaleria',
@@ -329,6 +356,19 @@ export const serviceBusinessTranslations: Record<'es' | 'ca' | 'en', ServiceBusi
           'Property managers and residential communities',
           'Architects and engineering firms',
           'Industry and industrial warehouses',
+        ],
+        exampleProjects: [],
+      },
+      maintenance_repair: {
+        eyebrow: 'For companies and property managers',
+        title: 'A regular workshop for your warehouses and buildings',
+        description:
+          'We work for companies, industry and property managers who want to sort out their metal maintenance with a single point of contact and all the paperwork up to date.',
+        jobs: [
+          'Industry and warehouses',
+          'Property managers and residential communities',
+          'Schools and public facilities',
+          'Companies with several premises',
         ],
         exampleProjects: [],
       },

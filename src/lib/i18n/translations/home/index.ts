@@ -2,6 +2,7 @@ import { blogTranslations } from './blog';
 import { heroTranslations } from './hero';
 import { projectsTranslations } from './projects';
 import { sectorsTranslations } from './sectors';
+import { seoTextTranslations } from './seoText';
 import { serviceAreasTranslations } from './serviceArea';
 import { servicesTranslations } from './services';
 import { testimonialsTranslations } from './testimonials';
@@ -22,6 +23,7 @@ export const homeTranslations = {
       ...whyUsTranslations.es,
       ...serviceAreasTranslations.es,
       ...testimonialsTranslations.es,
+      ...seoTextTranslations.es,
     },
   },
 
@@ -39,6 +41,7 @@ export const homeTranslations = {
       ...whyUsTranslations.ca,
       ...serviceAreasTranslations.ca,
       ...testimonialsTranslations.ca,
+      ...seoTextTranslations.ca,
     },
   },
 
@@ -56,6 +59,7 @@ export const homeTranslations = {
       ...whyUsTranslations.en,
       ...serviceAreasTranslations.en,
       ...testimonialsTranslations.en,
+      ...seoTextTranslations.en,
     },
   },
 } as const;

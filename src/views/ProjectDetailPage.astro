@@ -1,13 +1,15 @@
 ---
+import ResponsiveImage from '@components/shared/ResponsiveImage.astro';
 import ContactCta from '@components/shared/ContactCta.astro';
 import RelatedProjects from '@components/shared/RelatedProjects.astro';
 import Layout from '@layouts/Layout.astro';
+import { getSchemaImage } from '@lib/ui/schema-image';
 import { getSocialImage } from '@lib/ui/social-image';
 import type { translations } from '@lib/i18n/translations';
 import type { Language } from '@lib/i18n/types';
 import { useTranslatedPath, useTranslations } from '@lib/i18n/utils';
 
-import { Image, getImage } from 'astro:assets';
+import { getImage } from 'astro:assets';
 import type { CollectionEntry } from 'astro:content';
 import { getCollection } from 'astro:content';
 
@@ -55,6 +57,51 @@ const breadcrumbs = [
 
 const galleryItems = gallery ?? [];
 
+const siteUrl = Astro.site?.origin ?? 'https://www.solbotferros.es';
+const currentUrl = `${siteUrl}${Astro.url.pathname}`;
+
+// Servicios aplicados en el proyecto, enlazados con la página de cada servicio
+const appliedServices = project.data.serviceKeys
+  .map((key) =>
+    allServices.find((entry) => entry.data.type === 'service' && entry.data.serviceKey === key),
+  )
+  .filter((entry): entry is CollectionEntry<'services'> => Boolean(entry))
+  .map((entry) => {
+    const url = `${siteUrl}${trPath(`/servicios/${entry.data.localizedSlug}/`)}`;
+
+    return { '@type': 'Service', '@id': `${url}#service`, name: entry.data.title, url };
+  });
+
+const projectSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'CreativeWork',
+  '@id': `${currentUrl}#project`,
+  name: title,
+  description,
+  url: currentUrl,
+  inLanguage: lang,
+  image: await Promise.all(
+    [cover, ...galleryItems.map((item) => item.image)].map((src) => getSchemaImage(src, siteUrl)),
+  ),
+  creator: { '@id': `${siteUrl}/#localbusiness` },
+
+  ...(location
+    ? {
+        contentLocation: {
+          '@type': 'Place',
+          name: location.name,
+          address: {
+            '@type': 'PostalAddress',
+            addressLocality: location.name,
+            addressRegion: location.province ?? 'Barcelona',
+            addressCountry: 'ES',
+          },
+        },
+      }
+    : {}),
+  ...(appliedServices.length > 0 ? { about: appliedServices } : {}),
+};
+
 const lightboxId = `project-lightbox-${project.id}`;
 
 const lightboxImages = await Promise.all(
@@ -80,6 +127,10 @@ const lightboxImages = await Promise.all(
   imageAlt={coverAlt}
   breadcrumbs={breadcrumbs}
 >
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify(projectSchema)} />
+  </Fragment>
+
   <article>
     <section class="mx-auto max-w-6xl px-4 pt-16 pb-10 md:pt-24 md:pb-16">
       <header class="max-w-5xl">
@@ -129,13 +180,14 @@ const lightboxImages = await Promise.all(
           class="group relative block w-full cursor-zoom-in overflow-hidden rounded-3xl text-left"
           data-lightbox-trigger={lightboxId}
           data-lightbox-index="0"
-          aria-label={`Abrir imagen: ${coverAlt}`}
+          aria-label={`${t('projects.openImage')}: ${coverAlt}`}
         >
-          <Image
+          <ResponsiveImage
             src={cover}
             alt={coverAlt}
             class="aspect-4/3 max-h-170 w-full object-cover transition duration-500 group-hover:scale-[1.03]"
             loading="eager"
+            sizes="(min-width: 1024px) 567px, (min-width: 768px) 48vw, 92vw"
           />
 
           <span
@@ -145,7 +197,7 @@ const lightboxImages = await Promise.all(
           <span
             class="pointer-events-none absolute right-4 bottom-4 rounded-full bg-black/70 px-4 py-2 text-sm font-semibold text-white opacity-0 transition duration-300 group-hover:opacity-100"
           >
-            Ver galería
+            {t('projects.viewGallery')}
           </span>
         </button>
       </aside>
@@ -174,19 +226,20 @@ const lightboxImages = await Promise.all(
                 class="group relative block cursor-zoom-in overflow-hidden rounded-3xl text-left"
                 data-lightbox-trigger={lightboxId}
                 data-lightbox-index={index + 1}
-                aria-label={`Abrir imagen: ${item.alt}`}
+                aria-label={`${t('projects.openImage')}: ${item.alt}`}
               >
-                <Image
+                <ResponsiveImage
                   src={item.image}
                   alt={item.alt}
                   class="aspect-4/3 w-full object-cover transition duration-500 group-hover:scale-[1.03]"
                   loading="lazy"
+                  sizes="(max-width: 639px) 92vw, 550px"
                 />
 
                 <span class="pointer-events-none absolute inset-0 bg-black/0 transition duration-300 group-hover:bg-black/15" />
 
                 <span class="pointer-events-none absolute right-4 bottom-4 rounded-full bg-black/70 px-4 py-2 text-sm font-semibold text-white opacity-0 transition duration-300 group-hover:opacity-100">
-                  Ampliar
+                  {t('projects.enlarge')}
                 </span>
               </button>
             ))}

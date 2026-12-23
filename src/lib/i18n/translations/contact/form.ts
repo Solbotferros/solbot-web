@@ -143,6 +143,7 @@ export const formTranslations = {
         maxExceeded: 'Solo puedes subir hasta {max} imágenes.',
         maxTotalSizeExceeded: 'Las imágenes no pueden superar {max} MB en total.',
         removeImage: 'Eliminar imagen',
+        processing: 'Preparando las imágenes…',
       },
 
       privacy: {
@@ -307,6 +308,7 @@ export const formTranslations = {
         maxExceeded: 'Només pots pujar fins a {max} imatges.',
         maxTotalSizeExceeded: 'Les imatges no poden superar els {max} MB en total.',
         removeImage: 'Eliminar imatge',
+        processing: 'Preparant les imatges…',
       },
 
       privacy: {
@@ -475,6 +477,7 @@ export const formTranslations = {
         maxExceeded: 'You can only upload up to {max} images.',
         maxTotalSizeExceeded: 'Images cannot exceed {max} MB in total.',
         removeImage: 'Remove image',
+        processing: 'Preparing your images…',
       },
 
       privacy: {

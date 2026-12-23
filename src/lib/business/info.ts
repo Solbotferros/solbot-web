@@ -9,8 +9,17 @@ const businessInfo = {
 
   logo: '/brand/logo.png',
   image: '/images/og-solbot-ferros.jpg',
+  // Fotos para los datos estructurados (Google recomienda 16:9, 4:3 y 1:1)
+  schemaImages: [
+    '/images/pergola-metalica-solbot-ferros-16x9.jpg',
+    '/images/pergola-metalica-solbot-ferros-4x3.jpg',
+    '/images/pergola-metalica-solbot-ferros-1x1.jpg',
+  ],
 
+  // Taller (contacto y mapa)
   address: 'Camí del Crist, 08339 Vilassar de Mar, Barcelona, España',
+  // Domicilio social (textos legales)
+  registeredAddress: 'Carrer Sant Jaume, 3, 08911 Badalona, Barcelona, España',
   googleMapsUrl:
     'https://www.google.com/maps/search/?api=1&query=Solbot%20Ferros%20S.L.&query_place_id=ChIJQR6DVFG3pBIR3StC47RfeB4',
   googleBusinessProfile: 'https://share.google/PvFumdu05GmasncEs',

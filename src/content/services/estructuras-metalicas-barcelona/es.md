@@ -94,7 +94,7 @@ En Barcelona, donde muchas intervenciones se realizan en edificios ocupados o lo
 
 ## Reparación de estructuras metálicas en Barcelona
 
-Reparamos y reforzamos estructuras metálicas dañadas por óxido, golpes, sobrecargas o el paso del tiempo: vigas, pilares, escaleras, altillos, soportes y estructuras de naves y locales. Revisamos el estado de la estructura, sustituimos o reforzamos lo necesario y, cuando hace falta, trabajamos con las indicaciones del técnico o la dirección facultativa.
+Reparamos y reforzamos estructuras metálicas dañadas por el óxido o el paso del tiempo: vigas, pilares, escaleras, altillos, soportes y estructuras de naves y locales. Revisamos el estado de la estructura, sustituimos o reforzamos lo necesario y, cuando hace falta, trabajamos con las indicaciones del técnico o la dirección facultativa. Más detalles en [mantenimiento y reparación de estructuras metálicas](/es/servicios/mantenimiento-reparacion-estructuras-metalicas/).
 
 ## Estructuras metálicas a medida
 

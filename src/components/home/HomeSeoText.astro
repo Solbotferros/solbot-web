@@ -1,16 +1,11 @@
 ---
 import SectionTitle from '@components/shared/SectionTitle.astro';
+import { useTranslations, type Language } from '@lib/i18n/utils';
+
+const { t } = useTranslations(Astro.currentLocale as Language);
 ---
 
 <section class="mx-auto max-w-6xl px-8">
-  <SectionTitle title="Carpintería metálica a medida en Barcelona" />
-  <p class="max-w-4xl">
-    En Solbot Ferros estamos especializados en carpintería metálica y fabricación de estructuras
-    metálicas a medida en Barcelona y alrededores. Diseñamos, fabricamos e instalamos todo tipo de
-    soluciones en hierro y acero para viviendas, negocios e industria, adaptándonos a las
-    necesidades de cada proyecto. Realizamos trabajos de puertas metálicas, rejas de seguridad,
-    barandillas, cerramientos, pérgolas y mobiliario metálico, siempre con materiales de alta
-    calidad y acabados duraderos. Trabajamos en Barcelona, Maresme y Vallès, ofreciendo un servicio
-    cercano, profesional y con presupuesto sin compromiso.
-  </p>
+  <SectionTitle title={t('home.seoText.title')} />
+  <p class="max-w-4xl">{t('home.seoText.text')}</p>
 </section>

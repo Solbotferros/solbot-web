@@ -46,6 +46,9 @@ commonJobs:
   - title: 'Piezas metálicas a medida'
     description: 'Creamos soluciones personalizadas para reformas, locales, viviendas o necesidades específicas de construcción.'
 
+featuredProjects:
+  - reja-puerta-hueco-escalera
+
 relatedServices:
   - welding
   - metal_structures
@@ -66,7 +69,7 @@ faqs:
   - question: '¿Podéis coordinaros con una empresa de reformas?'
     answer: 'Sí. Trabajamos con particulares, reformas, arquitectos, interioristas y otros profesionales cuando el proyecto lo requiere.'
   - question: '¿También hacéis reparaciones?'
-    answer: 'Sí. Podemos reparar, reforzar, modificar o sustituir elementos metálicos existentes.'
+    answer: 'Sí. Podemos reparar, reforzar, modificar o sustituir elementos metálicos existentes. Si tienes varias cosas pendientes, envíanos la lista y las valoramos juntas.'
 
 seoTitle: 'Carpintería metálica de hierro en Barcelona | Solbot Ferros'
 noindex: false

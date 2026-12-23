@@ -1,9 +1,9 @@
 ---
+import ResponsiveImage from '@components/shared/ResponsiveImage.astro';
 import Breadcrumbs from '@components/shared/Breadcrumbs.astro';
 import ButtonLink from '@components/shared/ButtonLink.astro';
 import SectionTitle from '@components/shared/SectionTitle.astro';
 import { useTranslatedPath, useTranslations, type Language } from '@lib/i18n/utils';
-import { Image } from 'astro:assets';
 
 type Props = {
   title: string;
@@ -24,10 +24,12 @@ const { title, description, coverImage, coverAlt, breadcrumbs } = Astro.props;
   <div class="relative min-h-170 overflow-hidden md:min-h-180">
     {
       coverImage && (
-        <Image
+        <ResponsiveImage
           src={coverImage}
           alt={coverAlt ?? title}
           class="absolute inset-0 h-full w-full object-cover"
+          sizes="(max-width: 767px) 500px, 100vw"
+          widths={[800, 1200, 1600, 1920]}
           loading="eager"
         />
       )

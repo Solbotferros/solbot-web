@@ -26,7 +26,8 @@ const fileMessages = formTranslations.files;
 const submitFeedbackMessages = formTranslations.submit.feedback;
 
 const MAX_IMAGES = 4;
-const MAX_TOTAL_SIZE_MB = 10;
+// Netlify admite unos 4,5 MB reales por envío; las fotos se reducen antes de enviarlas
+const MAX_TOTAL_SIZE_MB = 4;
 
 const ALLOWED_IMAGE_MIME_TYPES = [
   'image/jpeg',
@@ -521,6 +522,8 @@ const ALLOWED_IMAGE_EXTENSIONS = [
 </style>
 
 <script>
+  import { compressImage } from '@lib/ui/compress-image';
+
   // Toast
   const toast = document.querySelector<HTMLElement>('#toast');
   const toastMessage = document.querySelector<HTMLElement>('#toast-message');
@@ -667,11 +670,12 @@ const ALLOWED_IMAGE_EXTENSIONS = [
     maxExceeded: string;
     removeImage: string;
     maxTotalSizeExceeded: string;
+    processing: string;
   };
 
   const maxFiles = Number(fileInput?.dataset.maxFiles ?? 4);
 
-  const maxTotalSizeMb = Number(fileInput?.dataset.maxTotalSizeMb ?? 10);
+  const maxTotalSizeMb = Number(fileInput?.dataset.maxTotalSizeMb ?? 4);
 
   const allowedMimeTypes = JSON.parse(fileInput?.dataset.allowedMimeTypes ?? '[]') as string[];
   const allowedExtensions = JSON.parse(fileInput?.dataset.allowedExtensions ?? '[]') as string[];
@@ -746,7 +750,7 @@ const ALLOWED_IMAGE_EXTENSIONS = [
       />
 
       <div class="min-w-0 flex-1">
-        <p class="text-text truncate text-sm font-semibold">${file.name}</p>
+        <p class="text-text truncate text-sm font-semibold" data-file-name></p>
 
         <p class="text-text-muted mt-1 text-xs">
           ${(file.size / 1024 / 1024).toFixed(1)} MB
@@ -780,6 +784,10 @@ const ALLOWED_IMAGE_EXTENSIONS = [
         </button>
       `;
 
+      // El nombre lo pone quien sube el archivo: se escribe como texto, nunca como HTML
+      const fileName = item.querySelector<HTMLElement>('[data-file-name]');
+      if (fileName) fileName.textContent = file.name;
+
       fileList.appendChild(item);
 
       const previewImage = item.querySelector<HTMLImageElement>('[data-preview-image]');
@@ -797,23 +805,43 @@ const ALLOWED_IMAGE_EXTENSIONS = [
     });
   };
 
-  const handleIncomingFiles = (incomingFiles: File[]) => {
+  // Identifica cada foto por su archivo original, para no añadir dos veces la misma
+  const originalKeys = new WeakMap<File, string>();
+  const getFileKey = (file: File) =>
+    originalKeys.get(file) ?? `${file.name}|${file.size}|${file.lastModified}`;
+
+  const addFiles = async (incomingFiles: File[]) => {
     const invalidFiles = incomingFiles.filter((file) => !isAllowedFile(file));
 
     const validFiles = incomingFiles.filter((file) => isAllowedFile(file));
 
-    const nextFiles = [...selectedFiles, ...validFiles];
+    const selectedKeys = new Set(selectedFiles.map(getFileKey));
+    const newFiles = validFiles.filter((file) => {
+      const key = getFileKey(file);
+      if (selectedKeys.has(key)) return false;
+      selectedKeys.add(key);
+      return true;
+    });
 
-    const uniqueFiles = nextFiles.filter(
-      (file, index, self) =>
-        index ===
-        self.findIndex(
-          (f) =>
-            f.name === file.name && f.size === file.size && f.lastModified === file.lastModified,
-        ),
-    );
+    const filesToAdd = newFiles.slice(0, Math.max(0, maxFiles - selectedFiles.length));
 
-    const limitedFiles = uniqueFiles.slice(0, maxFiles);
+    if (filesToAdd.length > 0 && fileSummary) {
+      fileSummary.textContent = fileMessages.processing;
+      fileSummary.classList.remove('hidden');
+    }
+
+    // De una en una, para no agotar la memoria del móvil
+    const maxFileBytes = (maxTotalSizeMb * 1024 * 1024) / maxFiles;
+    const compressedFiles: File[] = [];
+
+    for (const file of filesToAdd) {
+      const compressedFile = await compressImage(file, maxFileBytes);
+      originalKeys.set(compressedFile, getFileKey(file));
+      compressedFiles.push(compressedFile);
+    }
+
+    // Se lee otra vez selectedFiles: se puede haber quitado una foto mientras tanto
+    const limitedFiles = [...selectedFiles, ...compressedFiles];
 
     const totalSize = limitedFiles.reduce((sum, file) => sum + file.size, 0);
 
@@ -830,7 +858,7 @@ const ALLOWED_IMAGE_EXTENSIONS = [
         fileError.classList.remove('hidden');
       }
 
-      if (uniqueFiles.length > maxFiles) {
+      if (newFiles.length > filesToAdd.length) {
         fileError.textContent = interpolateClient(fileMessages.maxExceeded, {
           max: maxFiles,
         });
@@ -855,6 +883,13 @@ const ALLOWED_IMAGE_EXTENSIONS = [
 
     syncFileInput();
     renderFileFeedback();
+  };
+
+  // Las fotos se preparan en orden; el envío espera a que terminen
+  let pendingFiles: Promise<void> = Promise.resolve();
+
+  const handleIncomingFiles = (incomingFiles: File[]) => {
+    pendingFiles = pendingFiles.then(() => addFiles(incomingFiles)).catch(console.error);
   };
 
   fileInput?.addEventListener('change', () => {
@@ -923,6 +958,8 @@ const ALLOWED_IMAGE_EXTENSIONS = [
     }
 
     try {
+      await pendingFiles;
+
       const formData = new FormData(contactForm);
 
       const response = await fetch('/api/contact', {

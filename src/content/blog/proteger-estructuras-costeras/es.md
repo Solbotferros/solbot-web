@@ -142,7 +142,7 @@ Conviene inspeccionar una estructura metálica si observas:
 - Pérdida de rigidez o movimiento.
 - Cambios en el aspecto o la estabilidad.
 
-Detectar estos síntomas a tiempo permite realizar reparaciones sencillas antes de que el problema se agrave.
+Detectar estos síntomas a tiempo permite realizar reparaciones sencillas antes de que el problema se agrave. Si ya hay piezas dañadas, mirad nuestro servicio de [mantenimiento y reparación de estructuras metálicas](/es/servicios/mantenimiento-reparacion-estructuras-metalicas/).
 
 ---
 

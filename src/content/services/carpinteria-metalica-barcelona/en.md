@@ -46,6 +46,9 @@ commonJobs:
   - title: 'Custom metal pieces'
     description: 'We create personalised solutions for renovations, commercial premises, homes or specific construction needs.'
 
+featuredProjects:
+  - reja-puerta-hueco-escalera
+
 relatedServices:
   - welding
   - metal_structures
@@ -66,7 +69,7 @@ faqs:
   - question: 'Can you coordinate with a renovation company?'
     answer: 'Yes. We work with private clients, renovation companies, architects, interior designers and other professionals when the project requires it.'
   - question: 'Do you also carry out repairs?'
-    answer: 'Yes. We can repair, reinforce, modify or replace existing metal elements.'
+    answer: 'Yes. We can repair, reinforce, modify or replace existing metal elements. If you have several things pending, send us the list and we will assess them together.'
 
 seoTitle: 'Iron and steel metalwork in Barcelona | Solbot Ferros'
 noindex: false
