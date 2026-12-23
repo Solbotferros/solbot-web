@@ -11,7 +11,7 @@ internalTitle: 'Manteniment i reparació metàl·lica'
 shortTitle: 'Manteniment i reparació'
 description: 'Manteniment i reparació d’estructures metàl·liques, baranes, balcons, reixes i portes per a empreses, naus i comunitats a Barcelona, Maresme i Vallès.'
 coverImage: './cover.webp'
-coverAlt: 'Tall d’una biga d’acer en una obra de Solbot Ferros'
+coverAlt: 'Soldadura i tall amb radial d’estructures metàl·liques al taller de Solbot Ferros'
 approach:
   title: 'Un sol equip per a tot el metall del vostre edifici o nau'
   items:

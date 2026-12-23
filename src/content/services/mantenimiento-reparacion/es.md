@@ -11,7 +11,7 @@ internalTitle: 'Mantenimiento y reparación metálica'
 shortTitle: 'Mantenimiento y reparación'
 description: 'Mantenimiento y reparación de estructuras metálicas, barandillas, balcones, rejas y puertas para empresas, naves y comunidades en Barcelona, Maresme y Vallès.'
 coverImage: './cover.webp'
-coverAlt: 'Corte de una viga de acero en una obra de Solbot Ferros'
+coverAlt: 'Soldadura y corte con radial de estructuras metálicas en el taller de Solbot Ferros'
 approach:
   title: 'Un solo equipo para todo el metal de vuestro edificio o nave'
   items:
