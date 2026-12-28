@@ -36,13 +36,19 @@ gallery:
     alt: 'Puerta del contador de gas pintada de blanco en la fachada'
     caption: 'Pintada'
 
-coverRatio: 'portrait'
 galleryLayout: 'grid'
 
 homePreview: false
 featured: false
 order: 10
 seoTitle: 'Puerta para contador de gas a medida | Solbot Ferros'
+faqs:
+  - question: '¿Hacéis puertas para otros armarios de suministros?'
+    answer: 'Fabricamos puertas de registro a la medida del hueco. Si es para un contador de gas, agua o luz, conviene confirmar antes con la compañía o el instalador qué requisitos pide.'
+  - question: '¿Qué necesitáis para presupuestarla?'
+    answer: 'Una foto del hueco, el ancho, el alto y el fondo, y la localidad. Trabajamos en el Maresme, el Barcelonès y el Vallès.'
+  - question: '¿Se puede reparar una puerta que ya no cierra?'
+    answer: 'Sí, si es de hierro o acero. Hacemos mantenimiento y reparación de puertas metálicas.'
 ---
 
 Para una casa de Badalona fabricamos e instalamos una puerta de registro metálica que cierra el hueco del contador de gas en el zócalo de la fachada. La hicimos a medida en nuestro taller.
@@ -55,18 +61,4 @@ Para una casa de Badalona fabricamos e instalamos una puerta de registro metáli
 - **Taladros de ventilación** en la chapa.
 - **Acabado blanco**, pintada una vez colocada.
 
-## Preguntas frecuentes
-
-### ¿Hacéis puertas para otros armarios de suministros?
-
-Fabricamos puertas de registro a la medida del hueco. Si es para un contador de gas, agua o luz, conviene confirmar antes con la compañía o el instalador qué requisitos pide.
-
-### ¿Qué necesitáis para presupuestarla?
-
-Una foto del hueco, el ancho, el alto y el fondo, y la localidad. Trabajamos en el Maresme, el Barcelonès y el Vallès.
-
-### ¿Se puede reparar una puerta que ya no cierra?
-
-Sí, si es de hierro o acero. Lo vemos en [mantenimiento y reparación metálica](/es/servicios/mantenimiento-reparacion-estructuras-metalicas/).
-
-Es un ejemplo de las [piezas metálicas a medida](/es/servicios/fabricacion-piezas-metalicas-a-medida/) que hacemos, aunque sea una sola unidad.
+Es un ejemplo de las [piezas metálicas a medida](/es/servicios/fabricacion-piezas-metalicas-a-medida/) que hacemos, aunque sea una sola unidad. También hacemos [mantenimiento y reparación metálica](/es/servicios/mantenimiento-reparacion-estructuras-metalicas/).

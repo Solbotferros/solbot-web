@@ -36,13 +36,19 @@ gallery:
     alt: 'Gas meter door painted white in the facade'
     caption: 'Painted'
 
-coverRatio: 'portrait'
 galleryLayout: 'grid'
 
 homePreview: false
 featured: false
 order: 10
 seoTitle: 'Custom gas meter door in Badalona | Solbot Ferros'
+faqs:
+  - question: 'Do you make doors for other utility cabinets?'
+    answer: 'We make access doors to the size of the opening. For a gas, water or electricity meter, check the requirements with the utility company or installer first.'
+  - question: 'What do you need for a quote?'
+    answer: 'A photo of the opening, its width, height and depth, and the town. We work in the Maresme, Barcelonès and Vallès areas.'
+  - question: 'Can a door that no longer closes be repaired?'
+    answer: 'Yes, if it is iron or steel. We maintain and repair steel doors.'
 ---
 
 For a house in Badalona we made and fitted a steel access door that closes the gas meter opening in the plinth of the facade. We built it to measure in our workshop.
@@ -55,18 +61,4 @@ For a house in Badalona we made and fitted a steel access door that closes the g
 - **Ventilation holes** in the sheet.
 - **White finish**, painted once fitted.
 
-## Frequently asked questions
-
-### Do you make doors for other utility cabinets?
-
-We make access doors to the size of the opening. For a gas, water or electricity meter, check the requirements with the utility company or installer first.
-
-### What do you need for a quote?
-
-A photo of the opening, its width, height and depth, and the town. We work in the Maresme, Barcelonès and Vallès areas.
-
-### Can a door that no longer closes be repaired?
-
-Yes, if it is iron or steel. See [steel maintenance and repair](/en/services/steel-structure-maintenance-repair/).
-
-It is an example of our [custom metal parts](/en/services/custom-metal-parts-fabrication/), even as a single unit.
+It is an example of our [custom metal parts](/en/services/custom-metal-parts-fabrication/), even as a single unit. We also do [steel maintenance and repair](/en/services/steel-structure-maintenance-repair/).

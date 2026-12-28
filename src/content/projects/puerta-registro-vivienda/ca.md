@@ -36,13 +36,19 @@ gallery:
     alt: 'Porta del comptador de gas pintada de blanc a la façana'
     caption: 'Pintada'
 
-coverRatio: 'portrait'
 galleryLayout: 'grid'
 
 homePreview: false
 featured: false
 order: 10
 seoTitle: 'Porta per a comptador de gas a mida | Solbot Ferros'
+faqs:
+  - question: 'Feu portes per a altres armaris de subministraments?'
+    answer: "Fabriquem portes de registre a la mida del forat. Si és per a un comptador de gas, aigua o llum, convé confirmar abans amb la companyia o l'instal·lador quins requisits demana."
+  - question: 'Què necessiteu per pressupostar-la?'
+    answer: "Una foto del forat, l'amplada, l'alçada i el fons, i la població. Treballem al Maresme, el Barcelonès i el Vallès."
+  - question: 'Es pot reparar una porta que ja no tanca?'
+    answer: 'Sí, si és de ferro o acer. Fem manteniment i reparació de portes metàl·liques.'
 ---
 
 Per a una casa de Badalona vam fabricar i instal·lar una porta de registre metàl·lica que tanca el forat del comptador de gas al sòcol de la façana. La vam fer a mida al nostre taller.
@@ -55,18 +61,4 @@ Per a una casa de Badalona vam fabricar i instal·lar una porta de registre met�
 - **Forats de ventilació** a la xapa.
 - **Acabat blanc**, pintada un cop col·locada.
 
-## Preguntes freqüents
-
-### Feu portes per a altres armaris de subministraments?
-
-Fabriquem portes de registre a la mida del forat. Si és per a un comptador de gas, aigua o llum, convé confirmar abans amb la companyia o l'instal·lador quins requisits demana.
-
-### Què necessiteu per pressupostar-la?
-
-Una foto del forat, l'amplada, l'alçada i el fons, i la població. Treballem al Maresme, el Barcelonès i el Vallès.
-
-### Es pot reparar una porta que ja no tanca?
-
-Sí, si és de ferro o acer. Ho veiem a [manteniment i reparació metàl·lica](/ca/serveis/manteniment-reparacio-estructures-metalliques/).
-
-És un exemple de les [peces metàl·liques a mida](/ca/serveis/fabricacio-peces-metalliques-a-mida/) que fem, encara que sigui una sola unitat.
+És un exemple de les [peces metàl·liques a mida](/ca/serveis/fabricacio-peces-metalliques-a-mida/) que fem, encara que sigui una sola unitat. També fem [manteniment i reparació metàl·lica](/ca/serveis/manteniment-reparacio-estructures-metalliques/).

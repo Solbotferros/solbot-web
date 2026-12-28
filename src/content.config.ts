@@ -104,6 +104,8 @@ const projects = defineCollection({
       // Portada vertical y galería en tres columnas, para trabajos con muchas fotos verticales
       coverRatio: z.enum(['landscape', 'portrait']).default('landscape'),
       galleryLayout: z.enum(['pairs', 'grid']).default('pairs'),
+      // Preguntas frecuentes, debajo de la galería
+      faqs: z.array(z.object({ question: z.string(), answer: z.string() })).default([]),
 
       homePreview: z.boolean().default(false),
       featured: z.boolean().default(false),
