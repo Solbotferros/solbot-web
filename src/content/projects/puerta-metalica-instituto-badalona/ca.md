@@ -1,6 +1,6 @@
 ---
-title: "Porta batent de gran format amb accés per a vianants integrat a l'Institut Júlia Minguell de Badalona"
-description: "Porta batent de gran format a mida per a l'Institut Júlia Minguell de Badalona, amb pas de vehicles i accés per a vianants integrat."
+title: "Gran porta metàl·lica batent amb accés per a vianants a l'Institut Júlia Minguell de Badalona"
+description: "Porta metàl·lica batent de grans dimensions per a l'Institut Júlia Minguell de Badalona, amb pas de vehicles i accés per a vianants."
 localizedSlug: 'porta-metallica-institut-julia-minguell-badalona'
 
 location:
@@ -14,7 +14,7 @@ service: 'Portes metàl·liques'
 serviceKeys: ['metalwork', 'metal_structures', 'welding']
 
 cover: './puerta-metalica-instituto-julia-minguell-badalona.webp'
-coverAlt: "Porta batent de gran format de xapa perforada a l'Institut Júlia Minguell de Badalona"
+coverAlt: "Gran porta metàl·lica batent de xapa perforada a l'Institut Júlia Minguell de Badalona"
 
 gallery:
   - image: './gallery/puerta-chapa-perforada-puerta-peatonal.webp'
@@ -33,14 +33,14 @@ gallery:
 homePreview: false
 featured: true
 order: 1
-seoTitle: 'Porta batent de gran format a Badalona | Solbot Ferros'
+seoTitle: 'Gran porta metàl·lica batent a Badalona | Solbot Ferros'
 ---
 
 A l'Institut Júlia Minguell, al barri de Llefià de Badalona, vam desmuntar la porta antiga i la vam substituir per una porta metàl·lica nova, fabricada a mida al nostre taller a partir del disseny que ens va demanar el client.
 
-## Porta per a vehicles amb porta per a vianants integrada
+## Porta batent per a vehicles amb porta per a vianants integrada
 
-L'accés havia de resoldre dos usos. És una porta de gran format, batent en la seva totalitat: s'obre sencera perquè hi puguin entrar grups grans de persones i vehicles. Per al dia a dia porta integrada una porta de mida normal, així es pot passar a peu sense obrir tot el conjunt.
+L'accés havia de resoldre dos usos. És una porta de grans dimensions, batent en la seva totalitat: s'obre sencera perquè hi puguin entrar grups grans de persones i vehicles. Per al dia a dia porta integrada una porta de mida normal, així es pot passar a peu sense obrir tot el conjunt.
 
 ## Porta de xapa perforada amb bastidor d'acer
 
