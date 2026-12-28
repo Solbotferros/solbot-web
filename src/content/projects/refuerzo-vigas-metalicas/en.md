@@ -35,3 +35,5 @@ We fitted a framework of steel beams beneath the timber ones, with plates fixed 
 In this type of work we follow the instructions of the project engineer or site management, and adjust the beams on site so that they are properly supported and aligned.
 
 The result is a reinforced ceiling that keeps the character of the house. You can find out more about our [structural reinforcement](/en/services/structural-steel-reinforcement/) work or read our guide to [steel beams for removing a load-bearing wall](/en/blog/steel-beam-remove-load-bearing-wall/).
+
+Another example: our [steel beam reinforcement under a Catalan vault in Badalona](/en/projects/steel-beam-reinforcement-badalona/).

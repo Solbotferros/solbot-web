@@ -84,7 +84,7 @@ Cada projecte comença amb una valoració tècnica: mesures, ús previst, condic
 
 ## Reforços i estructures per a reformes
 
-En reformes i edificis existents, les estructures metàl·liques solen utilitzar-se per reforçar elements, crear nous suports, resoldre canvis de distribució o adaptar un espai a un nou ús. Treballem amb ferro i acer per fabricar peces robustes i ajustades al projecte.
+En reformes i edificis existents, les estructures metàl·liques solen utilitzar-se per reforçar elements, crear nous suports, resoldre canvis de distribució o adaptar un espai a un nou ús. Treballem amb ferro i acer per fabricar peces robustes i ajustades al projecte. A Badalona, per exemple, vam reforçar una [volta catalana amb bigues d’acer](/ca/projectes/reforc-bigues-metalliques-badalona/).
 
 Quan la intervenció ho requereix, coordinem la fabricació al taller amb el muntatge en obra per reduir temps d’instal·lació i facilitar el treball amb altres professionals.
 

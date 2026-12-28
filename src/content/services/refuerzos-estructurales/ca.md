@@ -31,6 +31,7 @@ commonJobs:
   - title: 'Ampliacions estructurals'
     description: 'Estructures metàl·liques per ampliar superfícies o accessos, com l’ampliació d’una rampa d’aparcament.'
 featuredProjects:
+  - refuerzo-vigas-metalicas-badalona
   - refuerzo-vigas-metalicas
   - ampliacion-estructural-parking
   - muro-contencion-estructura
@@ -73,6 +74,7 @@ Cuidem especialment l’alineació de les peces i els punts de recolzament, que 
 
 ## Alguns treballs que hem fet
 
+- Reforç d’una [volta catalana amb bigues metàl·liques a Badalona](/ca/projectes/reforc-bigues-metalliques-badalona/).
 - Reforç amb [bigues metàl·liques en un habitatge de Cabrils](/ca/projectes/reforc-estructural-bigues-metalliques-cabrils/).
 - [Ampliació estructural d’una rampa d’aparcament a Badalona](/ca/projectes/ampliacio-estructural-metallica-parquing-badalona/).
 - [Reforç d’un mur de contenció amb estructura metàl·lica a Cabrils](/ca/projectes/mur-contencio-reforc-estructura-metallica-cabrils/).

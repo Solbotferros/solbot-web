@@ -31,6 +31,7 @@ commonJobs:
   - title: 'Structural extensions'
     description: 'Steel structures to extend floor areas or access routes, such as extending a car park ramp.'
 featuredProjects:
+  - refuerzo-vigas-metalicas-badalona
   - refuerzo-vigas-metalicas
   - ampliacion-estructural-parking
   - muro-contencion-estructura
@@ -73,6 +74,7 @@ We pay particular attention to the alignment of each part and to the support poi
 
 ## Some of our work
 
+- Reinforcement of a [Catalan vault with steel beams in Badalona](/en/projects/steel-beam-reinforcement-badalona/).
 - Reinforcement with [steel beams in a house in Cabrils](/en/projects/structural-reinforcement-metal-beams-cabrils/).
 - [Structural extension of a car park ramp in Badalona](/en/projects/structural-metal-extension-parking-ramp-badalona/).
 - [Reinforcement of a retaining wall with a steel structure in Cabrils](/en/projects/retaining-wall-reinforcement-metal-structure-cabrils/).

@@ -35,3 +35,5 @@ Colocamos un entramado de vigas de acero por debajo de las de madera, con placas
 En este tipo de trabajos seguimos las indicaciones del técnico o de la dirección facultativa, y ajustamos las vigas en obra para que queden bien apoyadas y alineadas.
 
 El resultado es un techo reforzado sin perder el carácter de la casa. Puedes ver más sobre cómo hacemos los [refuerzos estructurales](/es/servicios/refuerzos-estructurales-metalicos/) o leer la guía sobre [vigas metálicas para quitar un muro de carga](/es/blog/viga-metalica-quitar-muro-de-carga/).
+
+Otro ejemplo: el [refuerzo con vigas metálicas bajo bóveda catalana en Badalona](/es/proyectos/refuerzo-vigas-metalicas-badalona/).

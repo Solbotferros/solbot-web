@@ -35,3 +35,5 @@ Vam col·locar un entramat de bigues d’acer per sota de les de fusta, amb plaq
 En aquest tipus de treballs seguim les indicacions del tècnic o de la direcció facultativa, i ajustem les bigues a l’obra perquè quedin ben recolzades i alineades.
 
 El resultat és un sostre reforçat sense perdre el caràcter de la casa. Pots veure més sobre com fem els [reforços estructurals](/ca/serveis/reforcos-estructurals-metallics/) o llegir la guia sobre [bigues metàl·liques per treure un mur de càrrega](/ca/blog/biga-metallica-treure-mur-de-carrega/).
+
+Un altre exemple: el [reforç amb bigues metàl·liques sota volta catalana a Badalona](/ca/projectes/reforc-bigues-metalliques-badalona/).

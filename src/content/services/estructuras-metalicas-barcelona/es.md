@@ -84,7 +84,7 @@ Cada proyecto empieza con una valoración técnica: medidas, uso previsto, condi
 
 ## Refuerzos y estructuras para reformas
 
-En reformas y edificios existentes, las estructuras metálicas suelen utilizarse para reforzar elementos, crear nuevos soportes, resolver cambios de distribución o adaptar un espacio a un nuevo uso. Trabajamos con hierro y acero para fabricar piezas robustas y ajustadas al proyecto.
+En reformas y edificios existentes, las estructuras metálicas suelen utilizarse para reforzar elementos, crear nuevos soportes, resolver cambios de distribución o adaptar un espacio a un nuevo uso. Trabajamos con hierro y acero para fabricar piezas robustas y ajustadas al proyecto. En Badalona, por ejemplo, reforzamos una [bóveda catalana con vigas de acero](/es/proyectos/refuerzo-vigas-metalicas-badalona/).
 
 Cuando la intervención lo requiere, coordinamos la fabricación en taller con el montaje en obra para reducir tiempos de instalación y facilitar el trabajo con otros profesionales.
 

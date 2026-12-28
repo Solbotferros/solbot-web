@@ -31,6 +31,7 @@ commonJobs:
   - title: 'Ampliaciones estructurales'
     description: 'Estructuras metálicas para ampliar superficies o accesos, como la ampliación de una rampa de parking.'
 featuredProjects:
+  - refuerzo-vigas-metalicas-badalona
   - refuerzo-vigas-metalicas
   - ampliacion-estructural-parking
   - muro-contencion-estructura
@@ -73,6 +74,7 @@ Cuidamos especialmente la alineación de las piezas y los puntos de apoyo, que s
 
 ## Algunos trabajos que hemos hecho
 
+- Refuerzo de una [bóveda catalana con vigas metálicas en Badalona](/es/proyectos/refuerzo-vigas-metalicas-badalona/).
 - Refuerzo con [vigas metálicas en una vivienda de Cabrils](/es/proyectos/refuerzo-estructural-vigas-metalicas-cabrils/).
 - [Ampliación estructural de una rampa de parking en Badalona](/es/proyectos/ampliacion-estructural-metalica-parking-badalona/).
 - [Refuerzo de un muro de contención con estructura metálica en Cabrils](/es/proyectos/muro-contencion-refuerzo-estructura-metalica-cabrils/).
