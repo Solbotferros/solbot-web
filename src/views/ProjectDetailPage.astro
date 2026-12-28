@@ -56,6 +56,18 @@ const breadcrumbs = [
 ];
 
 const galleryItems = gallery ?? [];
+const isGrid = project.data.galleryLayout === 'grid';
+const positionClasses = {
+  center: 'object-center',
+  top: 'object-top',
+  bottom: 'object-bottom',
+  left: 'object-left',
+  right: 'object-right',
+};
+const coverClasses =
+  project.data.coverRatio === 'portrait'
+    ? 'aspect-4/5 max-h-170 md:max-h-[min(42.5rem,calc(100vh-15rem))]'
+    : 'aspect-4/3 max-h-170';
 
 const siteUrl = Astro.site?.origin ?? 'https://www.solbotferros.es';
 const currentUrl = `${siteUrl}${Astro.url.pathname}`;
@@ -185,7 +197,7 @@ const lightboxImages = await Promise.all(
           <ResponsiveImage
             src={cover}
             alt={coverAlt}
-            class="aspect-4/3 max-h-170 w-full object-cover transition duration-500 group-hover:scale-[1.03]"
+            class={`${coverClasses} w-full object-cover transition duration-500 group-hover:scale-[1.03]`}
             loading="eager"
             sizes="(min-width: 1024px) 567px, (min-width: 768px) 48vw, 92vw"
           />
@@ -219,7 +231,7 @@ const lightboxImages = await Promise.all(
         <section class="mx-auto max-w-6xl px-4 pb-20">
           <SectionTitle titleTag="h2" title={t('projects.gallery')} />
 
-          <div class="grid gap-5 sm:grid-cols-2">
+          <div class={`grid ${isGrid ? 'gap-4 sm:grid-cols-3' : 'gap-5 sm:grid-cols-2'}`}>
             {galleryItems.map((item, index) => (
               <button
                 type="button"
@@ -231,10 +243,18 @@ const lightboxImages = await Promise.all(
                 <ResponsiveImage
                   src={item.image}
                   alt={item.alt}
-                  class="aspect-4/3 w-full object-cover transition duration-500 group-hover:scale-[1.03]"
+                  class={`${isGrid ? 'aspect-square' : 'aspect-4/3'} ${positionClasses[item.position]} w-full object-cover transition duration-500 group-hover:scale-[1.03]`}
                   loading="lazy"
-                  sizes="(max-width: 639px) 92vw, 550px"
+                  sizes={
+                    isGrid ? '(max-width: 639px) 92vw, 370px' : '(max-width: 639px) 92vw, 550px'
+                  }
                 />
+
+                {item.caption && (
+                  <span class="pointer-events-none absolute top-3 left-3 rounded-full bg-black/70 px-3 py-1 text-xs font-semibold text-white">
+                    {item.caption}
+                  </span>
+                )}
 
                 <span class="pointer-events-none absolute inset-0 bg-black/0 transition duration-300 group-hover:bg-black/15" />
 

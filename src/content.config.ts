@@ -94,9 +94,16 @@ const projects = defineCollection({
           z.object({
             image: image(),
             alt: z.string(),
+            // Etiqueta visible sobre la foto (p. ej. «Antes», «Taller»)
+            caption: z.string().optional(),
+            // Qué parte se conserva al recortar la miniatura
+            position: z.enum(['center', 'top', 'bottom', 'left', 'right']).default('center'),
           }),
         )
         .default([]),
+      // Portada vertical y galería en tres columnas, para trabajos con muchas fotos verticales
+      coverRatio: z.enum(['landscape', 'portrait']).default('landscape'),
+      galleryLayout: z.enum(['pairs', 'grid']).default('pairs'),
 
       homePreview: z.boolean().default(false),
       featured: z.boolean().default(false),
