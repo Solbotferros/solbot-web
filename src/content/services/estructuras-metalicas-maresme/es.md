@@ -86,7 +86,7 @@ noindex: false
 
 En Solbot Ferros fabricamos estructuras metálicas de hierro y acero en nuestro taller de Vilassar de Mar y las montamos en todo el Maresme.
 
-Hacemos [refuerzos estructurales](/es/servicios/refuerzos-estructurales-metalicos/) con vigas y pilares, [bancadas y soportes](/es/servicios/bancadas-soportes-metalicos/) para instalaciones y maquinaria, ampliaciones, pérgolas y escaleras.
+Hacemos [refuerzos estructurales](/es/servicios/refuerzos-estructurales-metalicos/) con vigas y pilares, [bancadas y soportes](/es/servicios/bancadas-soportes-metalicos/) para instalaciones y maquinaria, ampliaciones, pérgolas y [escaleras metálicas](/es/proyectos/escalera-metalica-altillo-vilassar-de-mar/).
 
 ## Algunos trabajos en el Maresme
 

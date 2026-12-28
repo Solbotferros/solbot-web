@@ -50,6 +50,7 @@ featuredProjects:
   - barandilla-metalica-vivienda
   - puerta-corredera-nave
   - reja-interior-abatible
+  - escalera-metalica-altillo
 
 relatedServices:
   - welding

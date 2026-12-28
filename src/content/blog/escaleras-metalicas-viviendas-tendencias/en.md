@@ -94,4 +94,6 @@ The manufacturing process is similar, but finishing requirements differ greatly.
 
 At Solbot Ferros, we manufacture custom metal staircases from our workshop in Vilassar de Mar.
 
+If you need access to a loft, take a look at the [L-shaped metal staircase we made in Vilassar de Mar](/en/projects/custom-steel-loft-staircase-vilassar-de-mar/).
+
 If you are considering installing one, we can help you define the best solution based on your space and budget.

@@ -104,4 +104,6 @@ No cal arribar amb els plànols sota el braç, però sí amb algunes idees clare
 
 En Solbot Ferros fabriquem escales metàl·liques a mida des del nostre taller a Vilassar de Mar. Treballem amb ferro i acer, amb acabats lacats i galvanitzats, i adaptem cada escala a la geometria i l’estil de cada projecte.
 
+Si busques un accés a un altell, mira l’[escala metàl·lica en L que vam fer a Vilassar de Mar](/ca/projectes/escala-metallica-altell-vilassar-de-mar/).
+
 Si estàs valorant instal·lar una escala metàl·lica al teu habitatge, podem ajudar-te a definir la millor solució segons el teu espai i pressupost.

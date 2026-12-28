@@ -106,4 +106,6 @@ En Solbot Ferros fabricamos escaleras metálicas a medida desde nuestro taller e
 
 Ofrecemos nuestros servicios en el Maresme, Barcelona y Vallès Oriental y Occidental, realizando proyectos de escaleras metálicas a medida en locales comerciales y viviendas particulares en reformas y obra nueva.
 
+Si buscas un acceso a un altillo, mira la [escalera metálica en L que hicimos en Vilassar de Mar](/es/proyectos/escalera-metalica-altillo-vilassar-de-mar/).
+
 Si estás valorando instalar una escalera metálica en tu vivienda, podemos ayudarte a definir la mejor solución según tu espacio y tu presupuesto.

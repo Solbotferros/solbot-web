@@ -86,7 +86,7 @@ noindex: false
 
 At Solbot Ferros we fabricate iron and steel structures in our workshop in Vilassar de Mar and install them throughout the Maresme.
 
-We carry out [structural reinforcement](/en/services/structural-steel-reinforcement/) with beams and columns, [bases and supports](/en/services/steel-bases-supports-machinery/) for installations and machinery, extensions, pergolas and stairs.
+We carry out [structural reinforcement](/en/services/structural-steel-reinforcement/) with beams and columns, [bases and supports](/en/services/steel-bases-supports-machinery/) for installations and machinery, extensions, pergolas and [metal staircases](/en/projects/custom-steel-loft-staircase-vilassar-de-mar/).
 
 ## Some of our work in the Maresme
 

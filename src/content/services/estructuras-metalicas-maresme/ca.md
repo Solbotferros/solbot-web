@@ -86,7 +86,7 @@ noindex: false
 
 A Solbot Ferros fabriquem estructures metàl·liques de ferro i acer al nostre taller de Vilassar de Mar i les muntem a tot el Maresme.
 
-Fem [reforços estructurals](/ca/serveis/reforcos-estructurals-metallics/) amb bigues i pilars, [bancades i suports](/ca/serveis/bancades-suports-metallics/) per a instal·lacions i maquinària, ampliacions, pèrgoles i escales.
+Fem [reforços estructurals](/ca/serveis/reforcos-estructurals-metallics/) amb bigues i pilars, [bancades i suports](/ca/serveis/bancades-suports-metallics/) per a instal·lacions i maquinària, ampliacions, pèrgoles i [escales metàl·liques](/ca/projectes/escala-metallica-altell-vilassar-de-mar/).
 
 ## Alguns treballs al Maresme
 
