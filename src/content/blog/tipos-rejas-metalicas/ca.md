@@ -81,7 +81,7 @@ També s’instal·len en portes d’entrada, accessos a patis i locals comercia
 
 ### Ferro massís vs. perfil buit
 
-El ferro massís ofereix molta més resistència a talls i deformacions, i és la millor opció quan la seguretat és prioritària.
+El ferro massís ofereix molta més resistència a talls i deformacions, i és la millor opció quan la seguretat és prioritària. Un exemple són aquestes [reixes de ferro massís amb forma de sol a Cardedeu](/ca/projectes/reixes-ferro-massis-a-mida-cardedeu/).
 
 **Un element de seguretat és tan segur com la seva part més feble.**
 

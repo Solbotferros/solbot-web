@@ -1,0 +1,51 @@
+---
+title: 'Rejas de hierro macizo a medida con forma de sol en Cardedeu'
+description: 'Rejas de hierro macizo a medida para una vivienda en Cardedeu, con un diseño en forma de sol, fabricadas en nuestro taller e instaladas en obra.'
+localizedSlug: 'rejas-hierro-macizo-a-medida-cardedeu'
+
+location:
+  name: 'Cardedeu'
+  province: 'Barcelona'
+  area: 'Vallès Oriental'
+  slug: 'cardedeu'
+
+sector: 'private_clients'
+service: 'Rejas metálicas'
+serviceKeys: ['metalwork', 'welding']
+
+cover: './rejas-hierro-macizo-sol-cardedeu.webp'
+coverAlt: 'Reja de hierro macizo con forma de sol en la ventana de una vivienda en Cardedeu'
+
+gallery:
+  - image: './gallery/fabricacion-reja-hierro-macizo-taller.webp'
+    alt: 'Fabricación de una reja de hierro macizo con forma de sol en el taller'
+  - image: './gallery/barrotes-reja-hierro-macizo.webp'
+    alt: 'Detalle del aro central y los barrotes de una reja de hierro macizo'
+  - image: './gallery/reja-a-medida-vivienda-ladrillo.webp'
+    alt: 'Reja a medida en la ventana de una vivienda de ladrillo visto'
+  - image: './gallery/reja-ventana-forma-sol.webp'
+    alt: 'Vista frontal de una reja de ventana con diseño en forma de sol'
+
+homePreview: false
+featured: true
+order: 1
+seoTitle: 'Rejas de hierro macizo a medida en Cardedeu | Solbot Ferros'
+---
+
+Fabricamos e instalamos unas rejas de hierro macizo a medida para las ventanas de una vivienda en Cardedeu. El diseño es un sol: un aro central del que salen los rayos, sobre una base de barrotes horizontales.
+
+## Rejas para ventanas con un diseño propio
+
+Una reja no tiene por qué ser una fila de barrotes iguales. En este caso, los rayos del sol forman parte de la propia reja: decoran la fachada y cierran el hueco a la vez.
+
+## Rejas de hierro macizo fabricadas en nuestro taller
+
+Las rejas se han hecho por completo en nuestro taller, a la medida de las ventanas: corte de los barrotes, montaje del dibujo, soldadura y repaso. Después las colocamos en la vivienda.
+
+El hierro macizo resiste mejor que el tubo hueco los intentos de corte o de doblar los barrotes. Si estás comparando opciones, lo explicamos en la guía de [tipos de rejas para ventanas](/es/blog/tipos-rejas-ventanas-materiales-estilos/).
+
+## Rejas a medida en Cardedeu y el Vallès
+
+Hacemos rejas de hierro a medida para viviendas, comunidades y locales en Cardedeu y el resto del Vallès, el Maresme y Barcelona. Mira otros trabajos de [carpintería metálica en el Vallès](/es/servicios/carpinteria-metalica-valles/).
+
+¿Tienes un diseño en mente? Envíanos una foto o un dibujo y las medidas de la ventana, y te preparamos un presupuesto.

@@ -34,7 +34,7 @@ localContext:
     - label: 'Clients'
       value: 'Constructores, administradors de finques, centres educatius, indústria i particulars.'
     - label: 'Municipis'
-      value: 'Granollers, Mollet del Vallès, Montcada i Reixac, Ripollet, Cerdanyola del Vallès, Sant Cugat del Vallès, Sant Fost de Campsentelles, Sabadell i rodalies.'
+      value: 'Granollers, Cardedeu, Mollet del Vallès, Montcada i Reixac, Ripollet, Cerdanyola del Vallès, Sant Cugat del Vallès, Sant Fost de Campsentelles, Sabadell i rodalies.'
 
 commonJobs:
   - title: 'Portes per a naus'
@@ -90,5 +90,6 @@ Treballem a tot el Vallès: Granollers, Mollet del Vallès, Sabadell, Sant Cugat
 - [Baranes de les rampes d’accés de l’European International School of Barcelona](/ca/projectes/baranes-metalliques-rampes-centre-educatiu-sant-cugat/), a Sant Cugat del Vallès.
 - [Escala metàl·lica a mida](/ca/projectes/escala-metallica-a-mida-habitatge/) a Cerdanyola del Vallès.
 - [Tancament metàl·lic a mida amb malla i portes](/ca/projectes/tancament-metallic-animals-granollers/) a Granollers.
+- [Reixes de ferro massís a mida](/ca/projectes/reixes-ferro-massis-a-mida-cardedeu/) a Cardedeu.
 
 Si sou una empresa i busqueu un taller habitual, a la pàgina [per a empreses](/ca/empreses/) us expliquem com treballem. També podeu veure tots els nostres treballs de [fusteria metàl·lica](/ca/serveis/fusteria-metal-lica/).

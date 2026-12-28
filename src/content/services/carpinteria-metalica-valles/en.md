@@ -34,7 +34,7 @@ localContext:
     - label: 'Clients'
       value: 'Construction companies, property managers, schools, industry and private clients.'
     - label: 'Towns'
-      value: 'Granollers, Mollet del Vallès, Montcada i Reixac, Ripollet, Cerdanyola del Vallès, Sant Cugat del Vallès, Sant Fost de Campsentelles, Sabadell and surrounding areas.'
+      value: 'Granollers, Cardedeu, Mollet del Vallès, Montcada i Reixac, Ripollet, Cerdanyola del Vallès, Sant Cugat del Vallès, Sant Fost de Campsentelles, Sabadell and surrounding areas.'
 
 commonJobs:
   - title: 'Warehouse doors'
@@ -90,5 +90,6 @@ We work throughout the Vallès: Granollers, Mollet del Vallès, Sabadell, Sant C
 - [Railings for the access ramps of the European International School of Barcelona](/en/projects/steel-railings-access-ramps-school-sant-cugat/), in Sant Cugat del Vallès.
 - [Custom metal staircase](/en/projects/custom-metal-staircase-home/) in Cerdanyola del Vallès.
 - [Custom metal enclosure with mesh panels and gates](/en/projects/custom-metal-enclosure-animals-granollers/) in Granollers.
+- [Custom solid steel window bars](/en/projects/custom-solid-steel-window-bars-cardedeu/) in Cardedeu.
 
 If you are a company looking for a regular workshop, our [business page](/en/business/) explains how we work. You can also see all our [metalwork](/en/services/metalwork/) projects.

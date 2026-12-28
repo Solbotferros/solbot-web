@@ -34,7 +34,7 @@ localContext:
     - label: 'Clientes'
       value: 'Constructoras, administradores de fincas, centros educativos, industria y particulares.'
     - label: 'Municipios'
-      value: 'Granollers, Mollet del Vallès, Montcada i Reixac, Ripollet, Cerdanyola del Vallès, Sant Cugat del Vallès, Sant Fost de Campsentelles, Sabadell y alrededores.'
+      value: 'Granollers, Cardedeu, Mollet del Vallès, Montcada i Reixac, Ripollet, Cerdanyola del Vallès, Sant Cugat del Vallès, Sant Fost de Campsentelles, Sabadell y alrededores.'
 
 commonJobs:
   - title: 'Puertas para naves'
@@ -90,5 +90,6 @@ Trabajamos en todo el Vallès: Granollers, Mollet del Vallès, Sabadell, Sant Cu
 - [Barandillas de las rampas de acceso del European International School of Barcelona](/es/proyectos/barandillas-metalicas-rampas-centro-educativo-sant-cugat/), en Sant Cugat del Vallès.
 - [Escalera metálica a medida](/es/proyectos/escalera-metalica-a-medida-vivienda/) en Cerdanyola del Vallès.
 - [Cerramiento metálico a medida con malla y puertas](/es/proyectos/cerramiento-metalico-animales-granollers/) en Granollers.
+- [Rejas de hierro macizo a medida](/es/proyectos/rejas-hierro-macizo-a-medida-cardedeu/) en Cardedeu.
 
 Si sois una empresa y buscáis un taller habitual, en la página [para empresas](/es/empresas/) os explicamos cómo trabajamos. También podéis ver todos nuestros trabajos de [carpintería metálica](/es/servicios/carpinteria-metalica/).

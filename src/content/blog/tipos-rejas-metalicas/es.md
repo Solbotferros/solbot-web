@@ -116,7 +116,7 @@ En elementos destinados a proteger una vivienda, la diferencia es crítica.
 
 **Un elemento de seguridad es tan seguro como su parte más débil.**
 
-Por este motivo, en Solbot Ferros trabajamos con hierro macizo en la mayoría de nuestros proyectos.
+Por este motivo, en Solbot Ferros trabajamos con hierro macizo en la mayoría de nuestros proyectos, como estas [rejas de hierro macizo con forma de sol en Cardedeu](/es/proyectos/rejas-hierro-macizo-a-medida-cardedeu/).
 
 ---
 

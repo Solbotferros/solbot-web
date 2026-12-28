@@ -133,4 +133,4 @@ The best solution depends on:
 
 At Solbot Ferros, we manufacture custom-made window bars from our workshop in Vilassar de Mar, as part of our [metalwork](/en/services/metalwork/) service in [Barcelona](/en/services/metalwork-barcelona/), the [Maresme](/en/services/metalwork-maresme/) and the [Vallès](/en/services/metalwork-valles/).
 
-We work with solid steel, galvanized and powder-coated finishes, and fully customized designs to deliver secure, durable and visually refined solutions.
+We work with solid steel, galvanized and powder-coated finishes, and fully customized designs to deliver secure, durable and visually refined solutions. One example is these [solid steel window bars with a sun design in Cardedeu](/en/projects/custom-solid-steel-window-bars-cardedeu/).
