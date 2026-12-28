@@ -42,7 +42,7 @@ commonJobs:
   - title: 'Barandillas y rejas'
     description: 'Para edificios, comunidades, centros educativos y viviendas.'
   - title: 'Vallados y cerramientos'
-    description: 'Cerramientos metálicos de parcelas y espacios exteriores.'
+    description: 'Cerramientos metálicos a medida, con malla y puertas, para naves, almacenes, parcelas y espacios exteriores.'
   - title: 'Escaleras metálicas'
     description: 'Escaleras interiores y exteriores a medida.'
 
@@ -89,6 +89,6 @@ Trabajamos en todo el Vallès: Granollers, Mollet del Vallès, Sabadell, Sant Cu
 
 - [Barandillas de las rampas de acceso del European International School of Barcelona](/es/proyectos/barandillas-metalicas-rampas-centro-educativo-sant-cugat/), en Sant Cugat del Vallès.
 - [Escalera metálica a medida](/es/proyectos/escalera-metalica-a-medida-vivienda/) en Cerdanyola del Vallès.
-- [Cerramiento metálico a medida](/es/proyectos/cerramiento-metalico-animales-granollers/) en Granollers.
+- [Cerramiento metálico a medida con malla y puertas](/es/proyectos/cerramiento-metalico-animales-granollers/) en Granollers.
 
 Si sois una empresa y buscáis un taller habitual, en la página [para empresas](/es/empresas/) os explicamos cómo trabajamos. También podéis ver todos nuestros trabajos de [carpintería metálica](/es/servicios/carpinteria-metalica/).

@@ -42,7 +42,7 @@ commonJobs:
   - title: 'Railings and grilles'
     description: 'For buildings, residential communities, schools and homes.'
   - title: 'Fencing and enclosures'
-    description: 'Metal enclosures for plots and outdoor spaces.'
+    description: 'Custom metal enclosures with mesh and gates for industrial buildings, warehouses, plots and outdoor spaces.'
   - title: 'Steel stairs'
     description: 'Custom indoor and outdoor stairs.'
 
@@ -89,6 +89,6 @@ We work throughout the Vallès: Granollers, Mollet del Vallès, Sabadell, Sant C
 
 - [Railings for the access ramps of the European International School of Barcelona](/en/projects/steel-railings-access-ramps-school-sant-cugat/), in Sant Cugat del Vallès.
 - [Custom metal staircase](/en/projects/custom-metal-staircase-home/) in Cerdanyola del Vallès.
-- [Custom metal enclosure](/en/projects/custom-metal-enclosure-animals-granollers/) in Granollers.
+- [Custom metal enclosure with mesh panels and gates](/en/projects/custom-metal-enclosure-animals-granollers/) in Granollers.
 
 If you are a company looking for a regular workshop, our [business page](/en/business/) explains how we work. You can also see all our [metalwork](/en/services/metalwork/) projects.

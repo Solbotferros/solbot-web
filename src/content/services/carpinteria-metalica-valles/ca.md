@@ -42,7 +42,7 @@ commonJobs:
   - title: 'Baranes i reixes'
     description: 'Per a edificis, comunitats, centres educatius i habitatges.'
   - title: 'Tanques i tancaments'
-    description: 'Tancaments metàl·lics de parcel·les i espais exteriors.'
+    description: 'Tancaments metàl·lics a mida, amb malla i portes, per a naus, magatzems, parcel·les i espais exteriors.'
   - title: 'Escales metàl·liques'
     description: 'Escales interiors i exteriors a mida.'
 
@@ -89,6 +89,6 @@ Treballem a tot el Vallès: Granollers, Mollet del Vallès, Sabadell, Sant Cugat
 
 - [Baranes de les rampes d’accés de l’European International School of Barcelona](/ca/projectes/baranes-metalliques-rampes-centre-educatiu-sant-cugat/), a Sant Cugat del Vallès.
 - [Escala metàl·lica a mida](/ca/projectes/escala-metallica-a-mida-habitatge/) a Cerdanyola del Vallès.
-- [Tancament metàl·lic a mida](/ca/projectes/tancament-metallic-animals-granollers/) a Granollers.
+- [Tancament metàl·lic a mida amb malla i portes](/ca/projectes/tancament-metallic-animals-granollers/) a Granollers.
 
 Si sou una empresa i busqueu un taller habitual, a la pàgina [per a empreses](/ca/empreses/) us expliquem com treballem. També podeu veure tots els nostres treballs de [fusteria metàl·lica](/ca/serveis/fusteria-metal-lica/).

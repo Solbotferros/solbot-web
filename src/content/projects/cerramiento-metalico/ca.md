@@ -1,6 +1,6 @@
 ---
-title: 'Tancament metàl·lic a mida per a espai d’animals a Granollers'
-description: 'Fabricació i instal·lació de tancament metàl·lic a mida amb estructura resistent i disseny funcional per a espai d’animals a Granollers.'
+title: 'Tancament metàl·lic a mida amb malla i portes a Granollers'
+description: 'Tancament metàl·lic a mida per a un refugi d’animals a Granollers: estructura d’acer, panells de malla i portes integrades.'
 localizedSlug: 'tancament-metallic-animals-granollers'
 
 location:
@@ -14,26 +14,30 @@ service: 'Tancaments metàl·lics'
 serviceKeys: ['metal_structures', 'metalwork']
 
 cover: './cover.jpeg'
-coverAlt: 'Tancament metàl·lic a mida amb portes per a espai d’animals'
+coverAlt: 'Tancament metàl·lic a mida amb panells de malla i porta oberta en un refugi d’animals de Granollers'
 
 gallery: []
-  # - image: './gallery/01.webp'
-  #   alt: 'Detall de l’estructura metàl·lica del tancament'
-  # - image: './gallery/02.webp'
-  #   alt: 'Vista interior del tancament amb espai habilitat per a animals'
-  # - image: './gallery/03.webp'
-  #   alt: 'Detall de les portes metàl·liques i el sistema d’obertura'
 
 homePreview: false
 featured: false
 order: 8
-seoTitle: 'Tancament metàl·lic a mida a Granollers | Solbot Ferros'
+seoTitle: 'Tancaments metàl·lics a mida a Granollers | Solbot Ferros'
 ---
 
-En aquest projecte vam realitzar la fabricació i instal·lació d’un tancament metàl·lic a mida per a un espai destinat a animals a Granollers.
+Vam fabricar i instal·lar un tancament metàl·lic a mida per a un refugi d’animals a Granollers. El conjunt porta una estructura d’acer, panells de malla i portes integrades per entrar a cada zona.
 
-L’objectiu era crear un entorn segur, resistent i fàcil de mantenir, que permetés delimitar l’espai sense perdre ventilació ni visibilitat. Per això, es va optar per una estructura metàl·lica combinada amb panells de malla, que garanteix robustesa i un ús pràctic en el dia a dia.
+## Tancament de malla metàl·lica amb estructura d’acer
 
-Es van dissenyar accessos mitjançant portes metàl·liques integrades en el conjunt, facilitant l’entrada i el manteniment de l’espai. A més, es va cuidar l’estabilitat de l’estructura i la correcta fixació de tots els elements, assegurant un comportament fiable davant l’ús continuat.
+- **Estructura d’acer:** subjecta els panells i les portes.
+- **Panells de malla metàl·lica:** tanquen l’espai, deixen passar la llum i l’aire i permeten veure l’interior des de fora.
+- **Portes a mida:** van integrades al tancament, amb el mateix marc i la mateixa malla.
 
-El resultat és un tancament funcional i durador, perfectament adaptat al seu ús, que ofereix seguretat i comoditat tant per als animals com per al seu manteniment.
+En aquest refugi, el tancament separa les zones i permet al personal entrar a netejar i a atendre els animals.
+
+## Tancaments metàl·lics per a empreses, naus i exteriors
+
+La mateixa solució serveix per tancar un magatzem, protegir una zona de màquines, separar espais dins d’una nau o delimitar un recinte exterior. Fabriquem cada tancament segons les mides de l’espai i els accessos que calguin.
+
+Treballem a Granollers i a la resta del Vallès, el Maresme i Barcelona. Mira les nostres feines de [fusteria metàl·lica al Vallès](/ca/serveis/fusteria-metallica-valles/) o [com treballem amb empreses](/ca/empreses).
+
+Necessites un tancament metàl·lic a mida? Envia’ns les mides o unes fotos de l’espai i et preparem un pressupost.

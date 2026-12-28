@@ -1,6 +1,6 @@
 ---
-title: 'Custom metal enclosure for an animal area in Granollers'
-description: 'Fabrication and installation of a custom metal enclosure with a resistant structure and functional design for an animal area in Granollers.'
+title: 'Custom metal enclosure with mesh panels and gates in Granollers'
+description: 'Custom metal enclosure for an animal shelter in Granollers: steel frame, mesh panels and built-in gates.'
 localizedSlug: 'custom-metal-enclosure-animals-granollers'
 
 location:
@@ -14,26 +14,30 @@ service: 'Metal enclosures'
 serviceKeys: ['metal_structures', 'metalwork']
 
 cover: './cover.jpeg'
-coverAlt: 'Custom metal enclosure with doors for an animal area'
+coverAlt: 'Custom metal enclosure with mesh panels and an open gate at an animal shelter in Granollers'
 
 gallery: []
-  # - image: './gallery/01.webp'
-  #   alt: 'Detail of the metal structure of the enclosure'
-  # - image: './gallery/02.webp'
-  #   alt: 'Interior view of the enclosure with an area prepared for animals'
-  # - image: './gallery/03.webp'
-  #   alt: 'Detail of the metal doors and opening system'
 
 homePreview: false
 featured: false
 order: 8
-seoTitle: 'Custom metal enclosure in Granollers | Solbot Ferros'
+seoTitle: 'Custom metal enclosures in Granollers | Solbot Ferros'
 ---
 
-In this project, we carried out the fabrication and installation of a custom metal enclosure for an animal area in Granollers.
+We fabricated and installed a custom metal enclosure for an animal shelter in Granollers. It has a steel frame, mesh panels and built-in gates giving access to each area.
 
-The aim was to create a safe, resistant and easy-to-maintain environment that would delimit the space without losing ventilation or visibility. For this reason, a metal structure combined with mesh panels was chosen, ensuring robustness and practical day-to-day use.
+## Metal mesh enclosure with a steel frame
 
-Access points were designed using metal doors integrated into the enclosure, making entry and maintenance easier. Special care was also taken with the stability of the structure and the correct fixing of all elements, ensuring reliable performance under continuous use.
+- **Steel frame:** it supports the panels and the gates.
+- **Metal mesh panels:** they close off the space, let light and air through and make it possible to see inside.
+- **Custom gates:** they are built into the enclosure, with the same frame and mesh.
 
-The result is a functional and durable enclosure, perfectly adapted to its purpose, offering safety and convenience both for the animals and for maintenance work.
+At this shelter, the enclosure separates the areas and lets staff go in to clean and look after the animals.
+
+## Metal enclosures for businesses, warehouses and outdoor areas
+
+The same solution can be used to close off a storage area, protect machinery, divide the space inside an industrial building or fence off an outdoor area. We make each enclosure to fit the space and the access points required.
+
+We work in Granollers and the rest of Vallès, Maresme and Barcelona. See our [metalwork in the Vallès](/en/services/metalwork-valles/) or [how we work with businesses](/en/business).
+
+Do you need a custom metal enclosure? Send us the measurements or some photos of the space and we will prepare a quote.
