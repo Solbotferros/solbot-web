@@ -56,6 +56,8 @@ faqs:
     answer: 'Yes. Usually through the renovation company, architect or property manager in charge of the work, although we also work directly for private clients.'
   - question: 'Which areas do you cover?'
     answer: 'Barcelona, the Maresme and the Vallès. For large projects we consider travelling further.'
+  - question: 'Can a Catalan vault be reinforced with steel beams?'
+    answer: 'Yes, it is a common solution in renovations. The project engineer defines the reinforcement and we fabricate and install the beams. We have done it in Badalona, for example.'
 seoTitle: 'Structural steel reinforcement in Barcelona | Solbot Ferros'
 noindex: false
 ---

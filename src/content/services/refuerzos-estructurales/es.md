@@ -56,6 +56,8 @@ faqs:
     answer: 'Sí. Normalmente a través de la empresa de reformas, el arquitecto o el administrador de fincas que lleva la obra, aunque también trabajamos directamente para particulares.'
   - question: '¿En qué zonas trabajáis?'
     answer: 'En Barcelona, el Maresme y el Vallès. Para proyectos grandes valoramos desplazarnos más lejos.'
+  - question: '¿Se puede reforzar una bóveda catalana con vigas metálicas?'
+    answer: 'Sí, es una solución habitual en reformas. El técnico define el refuerzo y nosotros fabricamos y colocamos las vigas. Lo hemos hecho, por ejemplo, en Badalona.'
 seoTitle: 'Vigas y refuerzos estructurales en Barcelona | Solbot Ferros'
 noindex: false
 ---

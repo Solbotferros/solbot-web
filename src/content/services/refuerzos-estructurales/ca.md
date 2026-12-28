@@ -56,6 +56,8 @@ faqs:
     answer: 'Sí. Normalment a través de l’empresa de reformes, l’arquitecte o l’administrador de finques que porta l’obra, tot i que també treballem directament per a particulars.'
   - question: 'En quines zones treballeu?'
     answer: 'A Barcelona, el Maresme i el Vallès. Per a projectes grans valorem desplaçar-nos més lluny.'
+  - question: 'Es pot reforçar una volta catalana amb bigues metàl·liques?'
+    answer: 'Sí, és una solució habitual en reformes. El tècnic defineix el reforç i nosaltres fabriquem i col·loquem les bigues. Ho hem fet, per exemple, a Badalona.'
 seoTitle: 'Bigues i reforços estructurals a Barcelona | Solbot Ferros'
 noindex: false
 ---

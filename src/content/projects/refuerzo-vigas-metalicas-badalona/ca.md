@@ -1,6 +1,6 @@
 ---
-title: 'Reforç amb bigues metàl·liques sota volta catalana a Badalona'
-description: 'Reforç estructural amb bigues d’acer sota una volta catalana en una reforma a Badalona. Per a reformistes i constructores. Demana pressupost.'
+title: 'Reforç de volta catalana amb bigues metàl·liques a Badalona'
+description: 'Reforç de volta catalana i forjat amb bigues metàl·liques a Badalona. Per a reformistes i constructores. Demana pressupost.'
 localizedSlug: 'reforc-bigues-metalliques-badalona'
 
 location:
@@ -14,25 +14,25 @@ service: 'Estructures metàl·liques'
 serviceKeys: ['metal_structures', 'welding']
 
 cover: './refuerzo-vigas-metalicas-boveda-catalana-badalona.webp'
-coverAlt: 'Bigues d’acer sota un sostre de volta catalana durant una reforma a Badalona'
+coverAlt: 'Reforç de volta catalana amb bigues metàl·liques en una reforma a Badalona'
 
 gallery:
   - image: './gallery/union-soldada-vigas-acero-boveda.webp'
-    alt: 'Unió soldada de dues bigues d’acer sota la volta catalana'
+    alt: 'Unió soldada de dues bigues metàl·liques sota el forjat de volta catalana'
   - image: './gallery/placa-apoyo-viga-acero-pared.webp'
-    alt: 'Placa cargolada de suport d’una biga d’acer a la paret'
+    alt: 'Placa de suport cargolada d’una biga metàl·lica sota la volta catalana'
 
 homePreview: false
 featured: false
 order: 1
-seoTitle: 'Reforç amb bigues metàl·liques a Badalona | Solbot Ferros'
+seoTitle: 'Reforç de volta catalana a Badalona | Solbot Ferros'
 ---
 
 En una reforma a Badalona vam col·locar bigues d’acer per reforçar un sostre de volta catalana. Les bigues van unides entre si i recolzades a les parets amb plaques cargolades, i la volta de maó es conserva.
 
-## Bigues metàl·liques per reforçar una volta catalana
+## Reforç de forjats de volta catalana amb bigues metàl·liques
 
-La volta catalana és habitual als edificis antics de Badalona i Barcelona. Quan una reforma canvia la distribució o el sostre necessita un reforç, les bigues d’acer són una solució resistent i que ocupa poc.
+En molts edificis antics de Badalona i Barcelona, el forjat és de biguetes i volta catalana. Quan una reforma canvia la distribució o el sostre necessita un reforç, les bigues d’acer són una solució resistent i que ocupa poc.
 
 En aquest tipus de treballs seguim les indicacions del tècnic o de la direcció facultativa. Més informació sobre els nostres [reforços estructurals](/ca/serveis/reforcos-estructurals-metallics/) i a la guia sobre [bigues metàl·liques per treure un mur de càrrega](/ca/blog/biga-metallica-treure-mur-de-carrega/).
 
