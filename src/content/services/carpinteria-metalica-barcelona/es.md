@@ -45,8 +45,11 @@ commonJobs:
     description: 'Fabricamos escaleras metálicas, pasamanos y elementos funcionales para interiores, exteriores y zonas comunes.'
   - title: 'Piezas metálicas a medida'
     description: 'Creamos soluciones personalizadas para reformas, locales, viviendas o necesidades específicas de construcción.'
+  - title: 'Premarcos metálicos para ventanas'
+    description: 'Medimos, fabricamos y colocamos premarcos de acero a medida, a nivel y fijados a la pared, listos para instalar las ventanas.'
 
 featuredProjects:
+  - premarcos-metalicos-ventanales
   - reja-puerta-hueco-escalera
 
 relatedServices:

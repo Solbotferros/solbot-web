@@ -45,8 +45,11 @@ commonJobs:
     description: 'We fabricate metal staircases, handrails and functional elements for interiors, exteriors and shared areas.'
   - title: 'Custom metal pieces'
     description: 'We create personalised solutions for renovations, commercial premises, homes or specific construction needs.'
+  - title: 'Steel window subframes'
+    description: 'We measure, fabricate and install custom steel subframes, levelled and fixed to the wall, ready for the windows to go in.'
 
 featuredProjects:
+  - premarcos-metalicos-ventanales
   - reja-puerta-hueco-escalera
 
 relatedServices:

@@ -45,8 +45,11 @@ commonJobs:
     description: 'Fabriquem escales metàl·liques, passamans i elements funcionals per a interiors, exteriors i zones comunes.'
   - title: 'Peces metàl·liques a mida'
     description: 'Creem solucions personalitzades per a reformes, locals, habitatges o necessitats específiques de construcció.'
+  - title: 'Premarcs metàl·lics per a finestres'
+    description: 'Mesurem, fabriquem i col·loquem premarcs d’acer a mida, a nivell i fixats a la paret, a punt per instal·lar les finestres.'
 
 featuredProjects:
+  - premarcos-metalicos-ventanales
   - reja-puerta-hueco-escalera
 
 relatedServices:

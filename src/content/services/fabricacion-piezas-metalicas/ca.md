@@ -42,6 +42,7 @@ commonJobs:
 featuredProjects:
   - soportes-metalicos-instalacion-gas
   - puerta-registro-vivienda
+  - premarcos-metalicos-ventanales
 relatedServices:
   - metal_structures
   - welding
