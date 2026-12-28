@@ -39,7 +39,7 @@ We fabricated and installed a custom metal pergola for the patio of a home in Ba
 On one side the pergola is fixed to the facade; on the other it rests on two posts. That leaves only two supports on the ground and keeps the way through clear.
 
 - **Galvanised steel structure:** a tube frame with crossbars, made to fit the space.
-- **Reed roof:** it gives shade and lets the air through.
+- **Reed roof:** an attractive way to provide shade.
 - **Wall fixing:** plates bolted to the facade.
 - **Posts:** with a base plate on the paving.
 

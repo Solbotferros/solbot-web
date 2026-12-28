@@ -39,7 +39,7 @@ Vam fabricar i instal·lar una pèrgola metàl·lica a mida per al pati d'un hab
 Per un costat, la pèrgola va fixada a la façana; per l'altre, es recolza en dos pilars. Així només hi ha dos punts de suport a terra i el pas queda lliure.
 
 - **Estructura d'acer galvanitzat:** marc de tub amb travessers, fet a la mida de l'espai.
-- **Coberta de canyís:** fa ombra i deixa passar l'aire.
+- **Coberta de canyís:** una solució estètica per fer ombra.
 - **Fixació a la paret:** plaques cargolades a la façana.
 - **Pilars:** amb placa d'ancoratge sobre el paviment.
 

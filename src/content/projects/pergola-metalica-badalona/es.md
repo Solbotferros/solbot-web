@@ -39,7 +39,7 @@ Fabricamos e instalamos una pérgola metálica a medida para el patio de una viv
 Por un lado, la pérgola va fijada a la fachada; por el otro, se apoya en dos pilares. Así solo hay dos apoyos en el suelo y el paso queda libre.
 
 - **Estructura de acero galvanizado:** marco de tubo con travesaños, hecho a la medida del espacio.
-- **Cubierta de cañizo:** da sombra y deja pasar el aire.
+- **Cubierta de cañizo:** una solución estética para dar sombra.
 - **Fijación a la pared:** placas atornilladas a la fachada.
 - **Pilares:** con placa de anclaje sobre el pavimento.
 
