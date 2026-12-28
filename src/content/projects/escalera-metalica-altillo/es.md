@@ -17,8 +17,8 @@ cover: './escalera-metalica-altillo-vilassar-de-mar.webp'
 coverAlt: 'Escalera metálica en L a medida que sube a un altillo en Vilassar de Mar'
 
 gallery:
-  - image: './gallery/escalera-metalica-fabricacion-taller.webp'
-    alt: 'Escalera metálica a medida durante su fabricación en el taller'
+  - image: './gallery/escalera-descansillo-fabricacion-taller.webp'
+    alt: 'Primer tramo y descansillo de la escalera durante la fabricación en el taller'
   - image: './gallery/escalera-barandilla-metalica-altillo.webp'
     alt: 'Barandilla metálica y tramo alto de la escalera hasta el altillo'
   - image: './gallery/escalera-tramo-alto-zancas-acero.webp'

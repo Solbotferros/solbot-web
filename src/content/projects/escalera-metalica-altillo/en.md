@@ -17,8 +17,8 @@ cover: './escalera-metalica-altillo-vilassar-de-mar.webp'
 coverAlt: 'Custom L-shaped metal staircase leading up to a loft in Vilassar de Mar'
 
 gallery:
-  - image: './gallery/escalera-metalica-fabricacion-taller.webp'
-    alt: 'Custom metal staircase during fabrication in the workshop'
+  - image: './gallery/escalera-descansillo-fabricacion-taller.webp'
+    alt: 'First flight and landing of the staircase during fabrication in the workshop'
   - image: './gallery/escalera-barandilla-metalica-altillo.webp'
     alt: 'Metal railing and upper flight of the staircase up to the loft'
   - image: './gallery/escalera-tramo-alto-zancas-acero.webp'
