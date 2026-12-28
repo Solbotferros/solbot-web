@@ -17,14 +17,20 @@ cover: './puerta-metalica-instituto-julia-minguell-badalona.webp'
 coverAlt: "Gran porta metàl·lica batent de xapa perforada a l'Institut Júlia Minguell de Badalona"
 
 gallery:
+  - image: './gallery/puerta-completa-taller.webp'
+    alt: 'Porta metàl·lica completa al taller, amb la porta per a vianants integrada'
   - image: './gallery/puerta-chapa-perforada-puerta-peatonal.webp'
     alt: 'Porta de xapa perforada de forat quadrat vista de costat, amb la porta per a vianants integrada'
   - image: './gallery/bisagra-puerta-metalica.webp'
     alt: 'Detall d’una frontissa de la porta metàl·lica nova'
+  - image: './gallery/colocacion-chapa-perforada-bastidor.webp'
+    alt: "Col·locació de la xapa perforada al bastidor d'acer"
   - image: './gallery/montaje-bastidores-chapa-perforada.webp'
     alt: 'Muntatge dels bastidors amb xapa perforada al taller'
   - image: './gallery/repaso-bastidor-taller.webp'
     alt: 'Repàs amb la radial d’un bastidor de la porta al banc del taller'
+  - image: './gallery/montaje-puerta-instituto-badalona.webp'
+    alt: "Muntatge de la porta metàl·lica a l'accés de l'institut"
   - image: './gallery/puerta-antigua-bisagras-oxidadas.webp'
     alt: 'Porta antiga amb les frontisses rovellades abans de desmuntar-la'
   - image: './gallery/puerta-antigua-antes.webp'
