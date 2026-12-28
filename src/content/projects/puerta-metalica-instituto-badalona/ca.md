@@ -1,6 +1,6 @@
 ---
 title: "Porta metàl·lica a mida amb porta per a vianants a l'Institut Júlia Minguell de Badalona"
-description: "Porta metàl·lica a mida de xapa perforada per a l'Institut Júlia Minguell de Badalona: s'obre del tot per a vehicles i té porta per a vianants integrada."
+description: "Porta metàl·lica a mida per a l'Institut Júlia Minguell de Badalona: xapa perforada, obertura total per a vehicles i porta per a vianants integrada."
 localizedSlug: 'porta-metallica-institut-julia-minguell-badalona'
 
 location:
@@ -33,21 +33,25 @@ gallery:
 homePreview: false
 featured: true
 order: 1
-seoTitle: 'Porta metàl·lica per a institut a Badalona | Solbot Ferros'
+seoTitle: 'Porta metàl·lica a mida a Badalona | Solbot Ferros'
 ---
 
 A l'Institut Júlia Minguell, al barri de Llefià de Badalona, vam desmuntar la porta antiga i la vam substituir per una porta metàl·lica nova, fabricada a mida al nostre taller a partir del disseny que ens va demanar el client.
 
-## Una porta que s'obre del tot i també per a vianants
+## Porta per a vehicles amb porta per a vianants integrada
 
 L'accés havia de resoldre dos usos. La porta s'obre del tot perquè hi puguin entrar grups grans de persones i vehicles. Per al dia a dia porta integrada una porta de mida normal, així es pot passar a peu sense obrir tot el conjunt.
 
-## Xapa perforada de forat quadrat
+## Porta de xapa perforada amb bastidor d'acer
 
 La vam fer amb xapa perforada de forat quadrat muntada sobre bastidors d'acer. Deixa veure a través i que passi la llum, amb un tancament continu de dalt a baix.
 
-## Desmuntatge i col·locació
+## Desmuntatge de la porta antiga i instal·lació
 
 Vam retirar la porta antiga, vam col·locar els pilars nous amb la seva platina cargolada a terra i hi vam muntar la porta.
 
-Fem portes i tancaments a mida per a centres educatius, empreses i comunitats. Mira els nostres treballs de [fusteria metàl·lica a Barcelona](/ca/serveis/fusteria-metallica-barcelona/) o [com treballem amb empreses](/ca/empreses/).
+## Portes metàl·liques a mida per a instituts, escoles i empreses
+
+Fabriquem portes i tancaments a mida en ferro per a centres educatius, empreses i comunitats de Badalona, Barcelona i rodalies. També fem [reparació i manteniment](/ca/serveis/manteniment-reparacio-estructures-metalliques/) de portes, reixes i baranes.
+
+Pots veure altres treballs semblants, com les [baranes per a les rampes d'un centre educatiu a Sant Cugat](/ca/projectes/baranes-metalliques-rampes-centre-educatiu-sant-cugat/) o la [porta corredissa metàl·lica per a una nau](/ca/projectes/porta-corredissa-metallica-a-mida-nau/), els nostres serveis de [fusteria metàl·lica a Barcelona](/ca/serveis/fusteria-metallica-barcelona/) i [com treballem amb empreses](/ca/empreses/).

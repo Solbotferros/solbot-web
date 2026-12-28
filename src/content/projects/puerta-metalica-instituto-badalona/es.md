@@ -1,6 +1,6 @@
 ---
-title: 'Puerta metálica a medida con puerta peatonal para el Institut Júlia Minguell de Badalona'
-description: 'Puerta metálica a medida de chapa perforada para el Institut Júlia Minguell de Badalona: se abre entera para vehículos y tiene puerta peatonal integrada.'
+title: 'Puerta metálica a medida con puerta peatonal en el Institut Júlia Minguell de Badalona'
+description: 'Puerta metálica a medida para el Institut Júlia Minguell de Badalona: chapa perforada, apertura total para vehículos y puerta peatonal integrada.'
 localizedSlug: 'puerta-metalica-instituto-julia-minguell-badalona'
 
 location:
@@ -33,21 +33,25 @@ gallery:
 homePreview: false
 featured: true
 order: 1
-seoTitle: 'Puerta metálica para instituto en Badalona | Solbot Ferros'
+seoTitle: 'Puerta metálica a medida en Badalona | Solbot Ferros'
 ---
 
 En el Institut Júlia Minguell, en el barrio de Llefià de Badalona, desmontamos la puerta antigua y la sustituimos por una puerta metálica nueva, fabricada a medida en nuestro taller a partir del diseño que nos pidió el cliente.
 
-## Una puerta que se abre entera y también de forma peatonal
+## Puerta para vehículos con puerta peatonal integrada
 
 El acceso tenía que resolver dos usos. La puerta se abre por completo para que puedan entrar grupos grandes de personas y vehículos. Para el día a día lleva integrada una puerta de tamaño normal, así se puede pasar a pie sin abrir todo el conjunto.
 
-## Chapa perforada de agujero cuadrado
+## Puerta de chapa perforada con bastidor de acero
 
 La hicimos con chapa perforada de agujero cuadrado montada sobre bastidores de acero. Deja ver a través y que pase la luz, con un cerramiento continuo de arriba abajo.
 
-## Desmontaje y colocación
+## Desmontaje de la puerta antigua e instalación
 
 Retiramos la puerta antigua, colocamos los pilares nuevos con su pletina atornillada al suelo y montamos la puerta sobre ellos.
 
-Hacemos puertas y cerramientos a medida para centros educativos, empresas y comunidades. Mira nuestros trabajos de [carpintería metálica en Barcelona](/es/servicios/carpinteria-metalica-barcelona/) o [cómo trabajamos con empresas](/es/empresas/).
+## Puertas metálicas a medida para institutos, escuelas y empresas
+
+Fabricamos puertas y cerramientos a medida en hierro para centros educativos, empresas y comunidades de Badalona, Barcelona y alrededores. También hacemos [reparación y mantenimiento](/es/servicios/mantenimiento-reparacion-estructuras-metalicas/) de puertas, rejas y barandillas.
+
+Puedes ver otros trabajos parecidos, como las [barandillas para las rampas de un centro educativo en Sant Cugat](/es/proyectos/barandillas-metalicas-rampas-centro-educativo-sant-cugat/) o la [puerta corredera metálica para una nave](/es/proyectos/puerta-corredera-metalica-a-medida-nave/), nuestros servicios de [carpintería metálica en Barcelona](/es/servicios/carpinteria-metalica-barcelona/) y [cómo trabajamos con empresas](/es/empresas/).

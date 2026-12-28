@@ -49,6 +49,7 @@ commonJobs:
     description: 'Mesurem, fabriquem i col·loquem premarcs d’acer a mida, a nivell i fixats a la paret, a punt per instal·lar les finestres.'
 
 featuredProjects:
+  - puerta-metalica-instituto-badalona
   - premarcos-metalicos-ventanales
   - reja-puerta-hueco-escalera
 

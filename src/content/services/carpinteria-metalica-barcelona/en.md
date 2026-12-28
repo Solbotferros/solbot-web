@@ -49,6 +49,7 @@ commonJobs:
     description: 'We measure, fabricate and install custom steel subframes, levelled and fixed to the wall, ready for the windows to go in.'
 
 featuredProjects:
+  - puerta-metalica-instituto-badalona
   - premarcos-metalicos-ventanales
   - reja-puerta-hueco-escalera
 

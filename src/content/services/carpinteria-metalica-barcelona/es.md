@@ -49,6 +49,7 @@ commonJobs:
     description: 'Medimos, fabricamos y colocamos premarcos de acero a medida, a nivel y fijados a la pared, listos para instalar las ventanas.'
 
 featuredProjects:
+  - puerta-metalica-instituto-badalona
   - premarcos-metalicos-ventanales
   - reja-puerta-hueco-escalera
 

@@ -1,6 +1,6 @@
 ---
-title: 'Custom steel gate with a pedestrian door for Institut Júlia Minguell in Badalona'
-description: 'Custom perforated steel gate for Institut Júlia Minguell, a school in Badalona: it opens fully for vehicles and has a built-in pedestrian door.'
+title: 'Custom steel gate with a pedestrian door at Institut Júlia Minguell in Badalona'
+description: 'Custom steel gate for Institut Júlia Minguell, a Badalona school: perforated sheet, full opening for vehicles and a built-in pedestrian door.'
 localizedSlug: 'steel-gate-institut-julia-minguell-badalona'
 
 location:
@@ -33,21 +33,25 @@ gallery:
 homePreview: false
 featured: true
 order: 1
-seoTitle: 'School steel gate in Badalona | Solbot Ferros'
+seoTitle: 'Custom steel gate in Badalona | Solbot Ferros'
 ---
 
 At Institut Júlia Minguell, a secondary school in the Llefià district of Badalona, we removed the old gate and replaced it with a new steel one, made to measure in our workshop from the design the client asked for.
 
-## A gate that opens fully, with a pedestrian door
+## A vehicle gate with a built-in pedestrian door
 
 The entrance had two jobs to do. The whole gate opens so that large groups of people and vehicles can get in. For everyday use it has a normal-sized door built into it, so people can walk through without opening the whole gate.
 
-## Square-hole perforated sheet
+## Perforated sheet gate on a steel frame
 
 We made it from square-hole perforated sheet mounted on steel frames. You can see through it and light gets in, while the entrance stays closed from top to bottom.
 
-## Removal and installation
+## Removing the old gate and installing the new one
 
 We took down the old gate, put in new posts with their base plate bolted to the ground and hung the new gate on them.
 
-We make custom gates and enclosures for schools, companies and residential buildings. See our [metalwork in Barcelona](/en/services/metalwork-barcelona/) or [how we work with businesses](/en/business/).
+## Custom steel gates for schools and businesses
+
+We make custom iron and steel gates and enclosures for schools, companies and residential buildings in Badalona, Barcelona and nearby. We also offer [repair and maintenance](/en/services/steel-structure-maintenance-repair/) for gates, window bars and railings.
+
+See similar work, such as the [railings for a school's access ramps in Sant Cugat](/en/projects/steel-railings-access-ramps-school-sant-cugat/) or the [steel sliding door for a warehouse](/en/projects/custom-steel-sliding-door-warehouse/), our [metalwork in Barcelona](/en/services/metalwork-barcelona/) and [how we work with businesses](/en/business/).
