@@ -37,3 +37,5 @@ El objetivo era conectar dos niveles de la vivienda con una solución funcional,
 La estructura se fabricó íntegramente en acero, adaptando cada elemento a las medidas reales de la vivienda para asegurar un encaje preciso en obra. Se cuidaron especialmente aspectos como la comodidad de uso, la estabilidad y los acabados, buscando un resultado duradero y pensado para el uso diario.
 
 Más allá de su función, la escalera pasa a formar parte del espacio como un elemento protagonista, aportando carácter y coherencia al conjunto de la vivienda.
+
+También puedes ver otra solución a medida: una [escalera metálica para altillo en Vilassar de Mar](/es/proyectos/escalera-metalica-altillo-vilassar-de-mar/), en L y con descansillo.

@@ -75,6 +75,8 @@ faqs:
     answer: 'Yes. We work for private clients, residential communities, estates, businesses and renovation projects.'
   - question: 'Can you repair a damaged grille or railing?'
     answer: 'Yes. We inspect the condition of the element and assess whether it is better to repair it, reinforce it, replace part of it or fabricate a new piece.'
+  - question: 'Do you make metal staircases for lofts?'
+    answer: 'Yes. We make custom steel staircases for lofts, straight or L-shaped, with their railing. Send us the height and some photos of the space.'
 
 seoTitle: 'Custom metalwork in the Maresme | Solbot Ferros'
 noindex: false

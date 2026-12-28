@@ -37,3 +37,5 @@ L’objectiu era connectar dos nivells de l’habitatge amb una solució funcion
 L’estructura es va fabricar íntegrament en acer, adaptant cada element a les mides reals de l’habitatge per assegurar un encaix precís a l’obra. Es van cuidar especialment aspectes com la comoditat d’ús, l’estabilitat i els acabats, buscant un resultat durador i pensat per a l’ús diari.
 
 Més enllà de la seva funció, l’escala passa a formar part de l’espai com un element protagonista, aportant caràcter i coherència al conjunt de l’habitatge.
+
+També pots veure una altra solució a mida: una [escala metàl·lica per a altell a Vilassar de Mar](/ca/projectes/escala-metallica-altell-vilassar-de-mar/), en L i amb replà.

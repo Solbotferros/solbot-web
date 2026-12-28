@@ -75,6 +75,8 @@ faqs:
     answer: 'Sí. Trabajamos para particulares, comunidades, fincas, negocios y proyectos de reforma.'
   - question: '¿Podéis reparar una reja o barandilla deteriorada?'
     answer: 'Sí. Revisamos el estado del elemento y valoramos si conviene reparar, reforzar, sustituir una parte o fabricar una pieza nueva.'
+  - question: '¿Hacéis escaleras metálicas para altillos?'
+    answer: 'Sí. Fabricamos escaleras de hierro a medida para altillos, rectas o en L, con su barandilla. Envíanos la altura y unas fotos del espacio.'
 
 seoTitle: 'Carpintería metálica a medida en el Maresme | Solbot Ferros'
 noindex: false

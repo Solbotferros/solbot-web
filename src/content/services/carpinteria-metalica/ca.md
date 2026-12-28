@@ -59,7 +59,7 @@ Realitzem reixes de seguretat, baranes metàl·liques, tanques, portes, tancamen
 
 La fusteria metàl·lica permet resoldre necessitats de seguretat, accés, delimitació i integració arquitectònica. Fabriquem reixes fixes o abatibles, baranes per a balcons i escales, tanques per a parcel·les i portes metàl·liques manuals o motoritzades.
 
-Cada projecte s’adapta a l’entorn, el nivell de seguretat necessari, el sistema d’ancoratge i l’acabat adequat per a interior o exterior. Alguns exemples són unes [reixes de ferro massís a mida a Cardedeu](/ca/projectes/reixes-ferro-massis-a-mida-cardedeu/), un [tancament metàl·lic amb malla i portes a Granollers](/ca/projectes/tancament-metallic-animals-granollers/) o els [premarcs metàl·lics per a finestrals a Barcelona](/ca/projectes/premarcs-metallics-a-mida-barcelona/).
+Cada projecte s’adapta a l’entorn, el nivell de seguretat necessari, el sistema d’ancoratge i l’acabat adequat per a interior o exterior. Alguns exemples són unes [reixes de ferro massís a mida a Cardedeu](/ca/projectes/reixes-ferro-massis-a-mida-cardedeu/), un [tancament metàl·lic amb malla i portes a Granollers](/ca/projectes/tancament-metallic-animals-granollers/), els [premarcs metàl·lics per a finestrals a Barcelona](/ca/projectes/premarcs-metallics-a-mida-barcelona/) o una [escala metàl·lica per a altell a Vilassar de Mar](/ca/projectes/escala-metallica-altell-vilassar-de-mar/).
 
 ## Escales metàl·liques i solucions especials
 

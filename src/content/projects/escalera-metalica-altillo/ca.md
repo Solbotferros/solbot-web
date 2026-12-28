@@ -1,6 +1,6 @@
 ---
 title: 'Escala metàl·lica a mida per a un altell a Vilassar de Mar'
-description: 'Escala de ferro a mida en dos trams, amb replà i barana, per pujar a un altell a Vilassar de Mar. Fabricada al taller i muntada a l’obra.'
+description: 'Escala metàl·lica per a altell a mida, en L amb replà i barana. Feta al nostre taller de Vilassar de Mar. Demana pressupost.'
 localizedSlug: 'escala-metallica-altell-vilassar-de-mar'
 
 location:
@@ -14,7 +14,7 @@ service: 'Escales metàl·liques'
 serviceKeys: ['metal_structures', 'metalwork', 'welding']
 
 cover: './escalera-metalica-altillo-vilassar-de-mar.webp'
-coverAlt: 'Escala metàl·lica en L a mida que puja a un altell a Vilassar de Mar'
+coverAlt: 'Escala metàl·lica per a altell, en L i a mida, a Vilassar de Mar'
 
 gallery:
   - image: './gallery/escalera-descansillo-fabricacion-taller.webp'
@@ -29,7 +29,7 @@ gallery:
 homePreview: false
 featured: true
 order: 1
-seoTitle: 'Escala metàl·lica a mida a Vilassar de Mar | Solbot Ferros'
+seoTitle: 'Escala metàl·lica per a altell a Vilassar de Mar | Solbot'
 ---
 
 Vam fabricar una escala metàl·lica a mida per pujar a un altell a Vilassar de Mar. La vam muntar primer al nostre taller i després la vam col·locar a l’obra, amb la barana.
@@ -47,7 +47,7 @@ L’escala puja en dos trams: el primer al costat de la finestra, un replà a la
 
 A les fotos del taller es veu l’escala muntada sobre suports, amb els dos trams i el replà. Preparar el conjunt al banc permet soldar amb comoditat i portar la peça avançada a l’obra.
 
-## Escales de ferro per a altells
+## Escales per a altell a mida
 
 Un altell sol demanar una escala que hi càpiga just: compten l’alçada, l’espai en planta i per on s’hi entra. Per això fem cadascuna a mida, recta o amb gir. Per orientar-te, tens la [guia d’escales metàl·liques per a habitatges](/ca/blog/escales-metal-liques-habitatges-tendencies/) i l’[escala metàl·lica que vam fer a Cerdanyola del Vallès](/ca/projectes/escala-metallica-a-mida-habitatge/).
 
@@ -55,4 +55,12 @@ Un altell sol demanar una escala que hi càpiga just: compten l’alçada, l’e
 
 Tenim el taller a Vilassar de Mar i fabriquem escales metàl·liques per al Maresme, Barcelona i el Vallès. Mira altres treballs de [fusteria metàl·lica al Maresme](/ca/serveis/fusteria-metallica-maresme/).
 
-Necessites una escala per a un altell? Envia’ns l’alçada i unes fotos de l’espai i et preparem un pressupost.
+## Demana pressupost per a la teva escala d’altell
+
+Per preparar-lo ens ajuda saber:
+
+- l’alçada des del terra fins a l’altell;
+- l’espai disponible en planta;
+- per on vols pujar i arribar.
+
+Envia’ns aquestes dades amb unes fotos i et preparem un pressupost.

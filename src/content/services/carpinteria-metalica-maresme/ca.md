@@ -75,6 +75,8 @@ faqs:
     answer: 'Sí. Treballem per a particulars, comunitats, finques, negocis i projectes de reforma.'
   - question: 'Podeu reparar una reixa o barana deteriorada?'
     answer: 'Sí. Revisem l’estat de l’element i valorem si convé reparar, reforçar, substituir una part o fabricar una peça nova.'
+  - question: 'Feu escales metàl·liques per a altells?'
+    answer: 'Sí. Fabriquem escales de ferro a mida per a altells, rectes o en L, amb la seva barana. Envia’ns l’alçada i unes fotos de l’espai.'
 
 seoTitle: 'Fusteria metàl·lica a mida al Maresme | Solbot Ferros'
 noindex: false

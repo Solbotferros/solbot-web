@@ -1,6 +1,6 @@
 ---
 title: 'Custom metal staircase for a loft in Vilassar de Mar'
-description: 'Custom steel staircase in two flights, with a landing and railing, leading up to a loft in Vilassar de Mar. Built in our workshop and installed on site.'
+description: 'Custom metal loft staircase, L-shaped with a landing and railing. Made in our Vilassar de Mar workshop. Ask us for a quote.'
 localizedSlug: 'custom-steel-loft-staircase-vilassar-de-mar'
 
 location:
@@ -14,7 +14,7 @@ service: 'Metal staircases'
 serviceKeys: ['metal_structures', 'metalwork', 'welding']
 
 cover: './escalera-metalica-altillo-vilassar-de-mar.webp'
-coverAlt: 'Custom L-shaped metal staircase leading up to a loft in Vilassar de Mar'
+coverAlt: 'Custom L-shaped metal loft staircase in Vilassar de Mar'
 
 gallery:
   - image: './gallery/escalera-descansillo-fabricacion-taller.webp'
@@ -29,7 +29,7 @@ gallery:
 homePreview: false
 featured: true
 order: 1
-seoTitle: 'Custom metal staircase in Vilassar de Mar | Solbot Ferros'
+seoTitle: 'Metal loft staircase in Vilassar de Mar | Solbot Ferros'
 ---
 
 We made a custom metal staircase to reach a loft in Vilassar de Mar. We assembled it first in our workshop and then installed it on site, together with its railing.
@@ -47,7 +47,7 @@ The staircase climbs in two flights: the first beside the window, a landing in t
 
 The workshop photos show the staircase set up on supports, with both flights and the landing. Preparing it on the shop floor makes welding easier and means the piece arrives on site well advanced.
 
-## Steel stairs for lofts
+## Custom loft staircases
 
 A loft usually calls for a staircase that only just fits: height, floor space and the point of access all matter. That is why we make each one to measure, straight or with a turn. For ideas, see our [guide to metal staircases for homes](/en/blog/metal-staircases-home-trends/) and the [metal staircase we made in Cerdanyola del Vallès](/en/projects/custom-metal-staircase-home/).
 
@@ -55,4 +55,12 @@ A loft usually calls for a staircase that only just fits: height, floor space an
 
 Our workshop is in Vilassar de Mar and we make metal staircases for the Maresme, Barcelona and Vallès. See more of our [metalwork in the Maresme](/en/services/metalwork-maresme/).
 
-Do you need a staircase for a loft? Send us the height and some photos of the space and we will prepare a quote.
+## Get a quote for your loft staircase
+
+It helps us to know:
+
+- the height from the floor to the loft;
+- the floor space available;
+- where you want to start and arrive.
+
+Send us those details with a few photos and we will prepare a quote.

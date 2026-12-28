@@ -1,6 +1,6 @@
 ---
 title: 'Escalera metálica a medida para un altillo en Vilassar de Mar'
-description: 'Escalera de hierro a medida en dos tramos, con descansillo y barandilla, para subir a un altillo en Vilassar de Mar. Fabricada en taller y montada en obra.'
+description: 'Escalera metálica para altillo a medida, en L con descansillo y barandilla. Hecha en nuestro taller de Vilassar de Mar. Pide presupuesto.'
 localizedSlug: 'escalera-metalica-altillo-vilassar-de-mar'
 
 location:
@@ -14,7 +14,7 @@ service: 'Escaleras metálicas'
 serviceKeys: ['metal_structures', 'metalwork', 'welding']
 
 cover: './escalera-metalica-altillo-vilassar-de-mar.webp'
-coverAlt: 'Escalera metálica en L a medida que sube a un altillo en Vilassar de Mar'
+coverAlt: 'Escalera metálica para altillo, en L y a medida, en Vilassar de Mar'
 
 gallery:
   - image: './gallery/escalera-descansillo-fabricacion-taller.webp'
@@ -29,7 +29,7 @@ gallery:
 homePreview: false
 featured: true
 order: 1
-seoTitle: 'Escalera metálica a medida en Vilassar de Mar | Solbot Ferros'
+seoTitle: 'Escalera metálica para altillo en Vilassar de Mar | Solbot'
 ---
 
 Fabricamos una escalera metálica a medida para subir a un altillo en Vilassar de Mar. La montamos primero en nuestro taller y después la colocamos en obra, con su barandilla.
@@ -47,7 +47,7 @@ La escalera sube en dos tramos: el primero junto a la ventana, un descansillo en
 
 En las fotos del taller se ve la escalera montada sobre apoyos, con sus dos tramos y el descansillo. Preparar el conjunto en el banco permite soldar con comodidad y llevar la pieza avanzada a la obra.
 
-## Escaleras de hierro para altillos
+## Escaleras para altillo a medida
 
 Un altillo suele pedir una escalera que quepa justa: cuentan la altura, el espacio en planta y por dónde se entra. Por eso hacemos cada una a medida, recta o con giro. Para orientarte, tienes la [guía de escaleras metálicas para viviendas](/es/blog/escaleras-metalicas-viviendas-tendencias/) y la [escalera metálica que hicimos en Cerdanyola del Vallès](/es/proyectos/escalera-metalica-a-medida-vivienda/).
 
@@ -55,4 +55,12 @@ Un altillo suele pedir una escalera que quepa justa: cuentan la altura, el espac
 
 Tenemos el taller en Vilassar de Mar y fabricamos escaleras metálicas para el Maresme, Barcelona y el Vallès. Mira otros trabajos de [carpintería metálica en el Maresme](/es/servicios/carpinteria-metalica-maresme/).
 
-¿Necesitas una escalera para un altillo? Envíanos la altura, unas fotos del hueco y te preparamos un presupuesto.
+## Pide presupuesto para tu escalera de altillo
+
+Para prepararlo nos ayuda saber:
+
+- la altura desde el suelo hasta el altillo;
+- el espacio disponible en planta;
+- por dónde quieres subir y llegar.
+
+Envíanos esos datos con unas fotos y te preparamos un presupuesto.

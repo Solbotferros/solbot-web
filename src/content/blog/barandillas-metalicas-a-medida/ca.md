@@ -107,7 +107,7 @@ Una **barana metàl·lica de disseny a mida** pot canviar completament l'aspecte
 
 La tendència actual busca combinar **seguretat, lleugeresa visual i personalitat**. Les línies senzilles i els perfils més fins tenen cada vegada més presència en habitatges contemporanis, tot i que els dissenys tradicionals i decoratius continuen tenint una gran acceptació, especialment en rehabilitacions de cases i edificis amb caràcter propi.
 
-Si el que t'interessa és fabricar una escala, no dubtis a visitar el nostre article [Tendències en escales metàl·liques per a habitatges](https://www.solbotferros.es/ca/blog/escales-metal-liques-habitatges-tendencies/).
+Si el que t'interessa és fabricar una escala, no dubtis a visitar el nostre article [Tendències en escales metàl·liques per a habitatges](https://www.solbotferros.es/ca/blog/escales-metal-liques-habitatges-tendencies/). I si busques totes dues coses, mira l’[escala per a altell amb barana que vam fer a Vilassar de Mar](/ca/projectes/escala-metallica-altell-vilassar-de-mar/).
 
 ### Baranes de línies minimalistes
 

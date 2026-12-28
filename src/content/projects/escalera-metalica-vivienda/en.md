@@ -37,3 +37,5 @@ The aim was to connect two levels of the home with a functional solution that wo
 The structure was made entirely of steel, adapting each element to the actual measurements of the home to ensure a precise on-site fit. Special attention was paid to aspects such as ease of use, stability and finishes, aiming for a durable result designed for everyday use.
 
 Beyond its function, the staircase becomes part of the space as a key feature, adding character and coherence to the overall home design.
+
+You can also see another made-to-measure solution: a [metal loft staircase in Vilassar de Mar](/en/projects/custom-steel-loft-staircase-vilassar-de-mar/), L-shaped with a landing.

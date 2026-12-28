@@ -107,7 +107,7 @@ Una **barandilla metálica de diseño a medida** puede cambiar por completo la a
 
 La tendencia actual busca combinar **seguridad, ligereza visual y personalidad**. Las líneas sencillas y los perfiles más finos tienen cada vez más presencia en viviendas contemporáneas, aunque los diseños tradicionales y decorativos siguen teniendo una gran aceptación, especialmente en rehabilitaciones de casas y edificios con carácter propio.
 
-Si lo que te interesa es fabricar una escalera, no dudes en visitar nuestro artículo [Tendencias en escaleras metálicas para viviendas](https://www.solbotferros.es/es/blog/escaleras-metalicas-viviendas-tendencias/).
+Si lo que te interesa es fabricar una escalera, no dudes en visitar nuestro artículo [Tendencias en escaleras metálicas para viviendas](https://www.solbotferros.es/es/blog/escaleras-metalicas-viviendas-tendencias/). Y si buscas las dos cosas juntas, mira la [escalera para altillo con barandilla que hicimos en Vilassar de Mar](/es/proyectos/escalera-metalica-altillo-vilassar-de-mar/).
 
 ### Barandillas de líneas minimalistas
 

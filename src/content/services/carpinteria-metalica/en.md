@@ -59,7 +59,7 @@ We manufacture security grilles, metal railings, fences, gates, enclosures, indo
 
 Metalwork provides durable solutions for security, access control, space delimitation and architectural integration. We fabricate fixed and opening grilles, balcony railings, perimeter fencing, metal gates and custom enclosures.
 
-Each project is adapted to the environment, required security level, anchoring system and suitable finish for indoor or outdoor use. Some examples are these [custom solid steel window bars in Cardedeu](/en/projects/custom-solid-steel-window-bars-cardedeu/), a [metal enclosure with mesh panels and gates in Granollers](/en/projects/custom-metal-enclosure-animals-granollers/) and [steel subframes for large windows in Barcelona](/en/projects/custom-steel-window-subframes-barcelona/).
+Each project is adapted to the environment, required security level, anchoring system and suitable finish for indoor or outdoor use. Some examples are these [custom solid steel window bars in Cardedeu](/en/projects/custom-solid-steel-window-bars-cardedeu/), a [metal enclosure with mesh panels and gates in Granollers](/en/projects/custom-metal-enclosure-animals-granollers/), [steel subframes for large windows in Barcelona](/en/projects/custom-steel-window-subframes-barcelona/) and a [metal loft staircase in Vilassar de Mar](/en/projects/custom-steel-loft-staircase-vilassar-de-mar/).
 
 ## Metal staircases and custom solutions
 

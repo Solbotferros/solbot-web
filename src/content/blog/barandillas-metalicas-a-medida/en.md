@@ -107,7 +107,7 @@ A **custom-designed metal railing** can completely transform the appearance of a
 
 Current trends seek to combine **safety, visual lightness and personality**. Simple lines and slimmer profiles are increasingly popular in contemporary homes, although traditional and decorative designs remain highly popular, especially when renovating houses and buildings with their own distinctive character.
 
-If you are interested in having a staircase made, see our article on [metal staircase trends for homes](/en/blog/metal-staircases-home-trends/).
+If you are interested in having a staircase made, see our article on [metal staircase trends for homes](/en/blog/metal-staircases-home-trends/). And if you need both, take a look at the [loft staircase with railing we made in Vilassar de Mar](/en/projects/custom-steel-loft-staircase-vilassar-de-mar/).
 
 ### Minimalist railings
 
