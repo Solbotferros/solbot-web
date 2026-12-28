@@ -45,6 +45,8 @@ commonJobs:
     description: 'Fabricamos elementos metálicos funcionales para viviendas, locales, comunidades y espacios técnicos.'
   - title: 'Fabricación y montaje a medida'
     description: 'Cada estructura se adapta a las medidas, al uso, al acabado requerido y a las condiciones reales de instalación.'
+  - title: 'Pérgolas metálicas a medida'
+    description: 'Fabricamos e instalamos pérgolas para patios y terrazas, adosadas a la pared o sobre pilares.'
 
 relatedServices:
   - welding

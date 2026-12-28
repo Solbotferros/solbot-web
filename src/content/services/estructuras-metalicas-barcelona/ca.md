@@ -45,6 +45,8 @@ commonJobs:
     description: 'Fabriquem elements metàl·lics funcionals per a habitatges, locals, comunitats i espais tècnics.'
   - title: 'Fabricació i muntatge a mida'
     description: 'Cada estructura s’adapta a les mesures, a l’ús, a l’acabat requerit i a les condicions reals d’instal·lació.'
+  - title: 'Pèrgoles metàl·liques a mida'
+    description: 'Fabriquem i instal·lem pèrgoles per a patis i terrasses, adossades a la paret o sobre pilars.'
 
 relatedServices:
   - welding

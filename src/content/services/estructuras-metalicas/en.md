@@ -57,7 +57,7 @@ We build pergolas, canopies, carports, terrace enclosures, beams, supports and s
 
 ## Pergolas, canopies and outdoor structures
 
-Metal structures are a durable solution for covering, protecting or extending outdoor spaces. We manufacture pergolas, canopies and metal enclosures for terraces, gardens, entrances, patios and hospitality spaces.
+Metal structures are a durable solution for covering, protecting or extending outdoor spaces. We manufacture pergolas, canopies and metal enclosures for terraces, gardens, entrances, patios and hospitality spaces. Some examples are a [wall-mounted pergola in Badalona](/en/projects/custom-wall-mounted-metal-pergola-badalona/) and a [patio pergola in Sant Fost](/en/projects/custom-metal-pergola-outdoor-patio-home-sant-fost/).
 
 Each structure is designed according to the actual dimensions, type of covering, wind exposure, architectural style and finish required to ensure both durability and visual integration.
 

@@ -57,7 +57,7 @@ Realizamos pérgolas, porches metálicos, marquesinas, cocheras, cerramientos pa
 
 ## Pérgolas, porches, marquesinas y cerramientos
 
-Las estructuras metálicas son una solución duradera para cubrir, proteger o ampliar espacios exteriores. Fabricamos pérgolas, porches, marquesinas y cerramientos metálicos para viviendas, terrazas, accesos, jardines, patios y espacios de hostelería.
+Las estructuras metálicas son una solución duradera para cubrir, proteger o ampliar espacios exteriores. Fabricamos pérgolas, porches, marquesinas y cerramientos metálicos para viviendas, terrazas, accesos, jardines, patios y espacios de hostelería. Algunos ejemplos son una [pérgola adosada a la pared en Badalona](/es/proyectos/pergola-metalica-a-medida-badalona/) y una [pérgola para un patio en Sant Fost](/es/proyectos/pergola-metalica-a-medida-patio-vivienda-sant-fost/).
 
 Cada estructura se plantea según las medidas reales, el tipo de cubierta, la exposición al viento, la estética del edificio y el acabado necesario para garantizar resistencia y buen resultado visual.
 

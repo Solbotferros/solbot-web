@@ -45,6 +45,8 @@ commonJobs:
     description: 'We fabricate functional metal elements for homes, premises, residential communities and technical spaces.'
   - title: 'Custom fabrication and installation'
     description: 'Each structure is adapted to the measurements, use, required finish and real installation conditions.'
+  - title: 'Custom metal pergolas'
+    description: 'We fabricate and install pergolas for patios and terraces, wall-mounted or on posts.'
 
 relatedServices:
   - welding

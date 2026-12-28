@@ -57,7 +57,7 @@ Realitzem pèrgoles, marquesines, coberts, tancaments per a terrasses, bigues, s
 
 ## Pèrgoles, marquesines i estructures exteriors
 
-Les estructures metàl·liques són una solució duradora per cobrir, protegir o ampliar espais exteriors. Fabriquem pèrgoles, marquesines i tancaments metàl·lics per a terrasses, jardins, accessos, patis i espais d’hostaleria.
+Les estructures metàl·liques són una solució duradora per cobrir, protegir o ampliar espais exteriors. Fabriquem pèrgoles, marquesines i tancaments metàl·lics per a terrasses, jardins, accessos, patis i espais d’hostaleria. Alguns exemples són una [pèrgola adossada a la paret a Badalona](/ca/projectes/pergola-metallica-a-mida-badalona/) i una [pèrgola per a un pati a Sant Fost](/ca/projectes/pergola-metallica-a-mida-pati-habitatge-sant-fost/).
 
 Cada estructura es planteja segons les dimensions reals, el tipus de coberta, l’exposició al vent, l’estètica de l’edifici i l’acabat necessari per garantir resistència i una bona integració visual.
 
