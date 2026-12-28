@@ -59,7 +59,7 @@ Realizamos rejas de seguridad, barandillas metálicas, vallas, verjas, cercados,
 
 La carpintería metálica permite resolver necesidades de seguridad, acceso, delimitación y diseño. Fabricamos rejas fijas o abatibles, barandillas para escaleras y balcones, vallas para parcelas o viviendas, puertas metálicas manuales o motorizadas y cerramientos a medida.
 
-Cada trabajo se plantea según el entorno, el nivel de seguridad necesario, el tipo de anclaje y el acabado más adecuado para interior o exterior.
+Cada trabajo se plantea según el entorno, el nivel de seguridad necesario, el tipo de anclaje y el acabado más adecuado para interior o exterior. Algunos ejemplos son unas [rejas de hierro macizo a medida en Cardedeu](/es/proyectos/rejas-hierro-macizo-a-medida-cardedeu/), un [cerramiento metálico con malla y puertas en Granollers](/es/proyectos/cerramiento-metalico-animales-granollers/) o los [premarcos metálicos para ventanales en Barcelona](/es/proyectos/premarcos-metalicos-a-medida-barcelona/).
 
 ## Escaleras metálicas y soluciones especiales
 
