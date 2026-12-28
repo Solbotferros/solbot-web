@@ -1,6 +1,6 @@
 ---
 title: "Gran porta metàl·lica batent amb accés per a vianants a l'Institut Júlia Minguell de Badalona"
-description: "Porta metàl·lica batent de grans dimensions per a l'Institut Júlia Minguell de Badalona, amb pas de vehicles i accés per a vianants."
+description: "Gran porta metàl·lica batent amb pas per a vianants a l'Institut Júlia Minguell de Badalona. Fabriquem, instal·lem i mantenim portes metàl·liques."
 localizedSlug: 'porta-metallica-institut-julia-minguell-badalona'
 
 location:
@@ -36,22 +36,24 @@ order: 1
 seoTitle: 'Gran porta metàl·lica batent a Badalona | Solbot Ferros'
 ---
 
-A l'Institut Júlia Minguell, al barri de Llefià de Badalona, vam desmuntar la porta antiga i la vam substituir per una porta metàl·lica nova, fabricada a mida al nostre taller a partir del disseny que ens va demanar el client.
+A l'Institut Júlia Minguell, al barri de Llefià de Badalona, hem substituït l'antiga porta d'accés per una nova porta metàl·lica, fabricada a mida al nostre taller a partir del disseny que ens va demanar el client.
 
 ## Porta batent per a vehicles amb porta per a vianants integrada
 
-L'accés havia de resoldre dos usos. És una porta de grans dimensions, batent en la seva totalitat: s'obre sencera perquè hi puguin entrar grups grans de persones i vehicles. Per al dia a dia porta integrada una porta de mida normal, així es pot passar a peu sense obrir tot el conjunt.
+L'accés havia de respondre a dues necessitats: deixar pas a grups nombrosos i vehicles, i permetre l'entrada a peu en el dia a dia. La solució és una porta de grans dimensions, batent en la seva totalitat, que s'obre del tot quan cal tota l'amplada. Porta integrada una porta de mida normal per entrar i sortir sense moure tot el conjunt.
 
 ## Porta de xapa perforada amb bastidor d'acer
 
-La vam fer amb xapa perforada de forat quadrat muntada sobre bastidors d'acer. Deixa veure a través i que passi la llum, amb un tancament continu de dalt a baix.
+Està feta de xapa perforada de forat quadrat muntada sobre bastidors d'acer. Tanca l'accés de dalt a baix sense aixecar una paret opaca: deixa passar la llum i permet veure-hi a través.
 
 ## Desmuntatge de la porta antiga i instal·lació
 
-Vam retirar la porta antiga, vam col·locar els pilars nous amb la seva platina cargolada a terra i hi vam muntar la porta.
+Ens vam encarregar de tot el canvi: vam desmuntar la porta antiga, vam col·locar els pilars nous amb la seva platina cargolada a terra i hi vam muntar la porta.
 
-## Portes metàl·liques a mida per a instituts, escoles i empreses
+## Manteniment de portes metàl·liques en centres educatius i empreses
 
-Fabriquem portes i tancaments a mida en ferro per a centres educatius, empreses i comunitats de Badalona, Barcelona i rodalies. També fem [reparació i manteniment](/ca/serveis/manteniment-reparacio-estructures-metalliques/) de portes, reixes i baranes.
+L'ús diari acaba desgastant pollegueres, frontisses i panys. Fem [manteniment i reparació de portes, reixes, baranes i estructures metàl·liques](/ca/serveis/manteniment-reparacio-estructures-metalliques/) per a centres educatius, empreses i comunitats. Podem agrupar tot el que hi hagi pendent en una mateixa intervenció o, si les feines són periòdiques, acordar un contracte de manteniment.
 
-Pots veure altres treballs semblants, com les [baranes per a les rampes d'un centre educatiu a Sant Cugat](/ca/projectes/baranes-metalliques-rampes-centre-educatiu-sant-cugat/) o la [porta corredissa metàl·lica per a una nau](/ca/projectes/porta-corredissa-metallica-a-mida-nau/), els nostres serveis de [fusteria metàl·lica a Barcelona](/ca/serveis/fusteria-metallica-barcelona/) i [com treballem amb empreses](/ca/empreses/).
+## Portes metàl·liques a mida a Badalona i Barcelona
+
+Fabriquem portes i tancaments a mida en ferro i acer a Badalona, Barcelona i rodalies. Pots veure altres treballs semblants, com les [baranes per a les rampes d'un centre educatiu a Sant Cugat](/ca/projectes/baranes-metalliques-rampes-centre-educatiu-sant-cugat/) o la [porta corredissa metàl·lica per a una nau](/ca/projectes/porta-corredissa-metallica-a-mida-nau/), els nostres serveis de [fusteria metàl·lica a Barcelona](/ca/serveis/fusteria-metallica-barcelona/) i [com treballem amb empreses](/ca/empreses/).

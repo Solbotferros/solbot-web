@@ -1,6 +1,6 @@
 ---
 title: 'Large steel swing gate with pedestrian access at Institut Júlia Minguell in Badalona'
-description: 'Custom large steel swing gate for Institut Júlia Minguell, a Badalona school, with vehicle access and an integrated pedestrian door.'
+description: 'Large steel swing gate with a pedestrian door at Institut Júlia Minguell in Badalona. We make, install and maintain custom steel gates.'
 localizedSlug: 'steel-gate-institut-julia-minguell-badalona'
 
 location:
@@ -36,22 +36,24 @@ order: 1
 seoTitle: 'Large steel swing gate in Badalona | Solbot Ferros'
 ---
 
-At Institut Júlia Minguell, a secondary school in the Llefià district of Badalona, we removed the old gate and replaced it with a new steel one, made to measure in our workshop from the design the client asked for.
+At Institut Júlia Minguell, a secondary school in the Llefià district of Badalona, we have replaced the old entrance gate with a new steel one, made to measure in our workshop from the design the client asked for.
 
 ## A vehicle swing gate with a built-in pedestrian door
 
-The entrance had two jobs to do. It is a large gate that swings open in its entirety, so that large groups of people and vehicles can get in. For everyday use it has a normal-sized door built into it, so people can walk through without opening the whole gate.
+The entrance had to meet two needs: letting large groups and vehicles through, and allowing people to walk in day to day. The answer is a large gate that swings open in its entirety when the full width is needed, with a normal-sized door built into it so people can come and go without moving the whole gate.
 
 ## Perforated sheet gate on a steel frame
 
-We made it from square-hole perforated sheet mounted on steel frames. You can see through it and light gets in, while the entrance stays closed from top to bottom.
+It is made of square-hole perforated sheet mounted on steel frames. It closes off the entrance from top to bottom without putting up a solid wall: light gets in and you can see through it.
 
 ## Removing the old gate and installing the new one
 
-We took down the old gate, put in new posts with their base plate bolted to the ground and hung the new gate on them.
+We took care of the whole replacement: we took down the old gate, put in new posts with their base plate bolted to the ground and hung the new gate on them.
 
-## Custom steel gates for schools and businesses
+## Gate maintenance for schools and businesses
 
-We make custom iron and steel gates and enclosures for schools, companies and residential buildings in Badalona, Barcelona and nearby. We also offer [repair and maintenance](/en/services/steel-structure-maintenance-repair/) for gates, window bars and railings.
+Daily use eventually wears down pivots, hinges and locks. We offer [maintenance and repair of gates, window bars, railings and steel structures](/en/services/steel-structure-maintenance-repair/) for schools, businesses and residential buildings. We can group all pending jobs into one visit or, for recurring work, agree a maintenance contract.
 
-See similar work, such as the [railings for a school's access ramps in Sant Cugat](/en/projects/steel-railings-access-ramps-school-sant-cugat/) or the [steel sliding door for a warehouse](/en/projects/custom-steel-sliding-door-warehouse/), our [metalwork in Barcelona](/en/services/metalwork-barcelona/) and [how we work with businesses](/en/business/).
+## Custom steel gates in Badalona and Barcelona
+
+We make custom iron and steel gates and enclosures in Badalona, Barcelona and nearby. See similar work, such as the [railings for a school's access ramps in Sant Cugat](/en/projects/steel-railings-access-ramps-school-sant-cugat/) or the [steel sliding door for a warehouse](/en/projects/custom-steel-sliding-door-warehouse/), our [metalwork in Barcelona](/en/services/metalwork-barcelona/) and [how we work with businesses](/en/business/).

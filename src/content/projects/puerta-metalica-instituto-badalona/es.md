@@ -1,6 +1,6 @@
 ---
 title: 'Gran puerta metálica abatible con acceso peatonal en el Institut Júlia Minguell de Badalona'
-description: 'Puerta metálica abatible de grandes dimensiones para el Institut Júlia Minguell de Badalona, con paso de vehículos y acceso peatonal.'
+description: 'Gran puerta metálica abatible con acceso peatonal en el Institut Júlia Minguell de Badalona. Fabricamos, instalamos y mantenemos puertas metálicas.'
 localizedSlug: 'puerta-metalica-instituto-julia-minguell-badalona'
 
 location:
@@ -36,22 +36,24 @@ order: 1
 seoTitle: 'Gran puerta metálica abatible en Badalona | Solbot Ferros'
 ---
 
-En el Institut Júlia Minguell, en el barrio de Llefià de Badalona, desmontamos la puerta antigua y la sustituimos por una puerta metálica nueva, fabricada a medida en nuestro taller a partir del diseño que nos pidió el cliente.
+En el Institut Júlia Minguell, en el barrio de Llefià de Badalona, hemos sustituido la antigua puerta de acceso por una nueva puerta metálica, fabricada a medida en nuestro taller a partir del diseño que nos pidió el cliente.
 
 ## Puerta abatible para vehículos con puerta peatonal integrada
 
-El acceso tenía que resolver dos usos. Es una puerta de grandes dimensiones, batiente en su totalidad: se abre entera para que puedan entrar grupos grandes de personas y vehículos. Para el día a día lleva integrada una puerta de tamaño normal, así se puede pasar a pie sin abrir todo el conjunto.
+El acceso tenía que responder a dos necesidades: dejar paso a grupos numerosos y vehículos, y permitir la entrada a pie en el día a día. La solución es una puerta de grandes dimensiones, batiente en su totalidad, que se abre por completo cuando hace falta todo el ancho. Lleva integrada una puerta de tamaño normal para entrar y salir sin mover todo el conjunto.
 
 ## Puerta de chapa perforada con bastidor de acero
 
-La hicimos con chapa perforada de agujero cuadrado montada sobre bastidores de acero. Deja ver a través y que pase la luz, con un cerramiento continuo de arriba abajo.
+Está hecha de chapa perforada de agujero cuadrado montada sobre bastidores de acero. Cierra el acceso de arriba abajo sin levantar una pared opaca: deja pasar la luz y permite ver a través.
 
 ## Desmontaje de la puerta antigua e instalación
 
-Retiramos la puerta antigua, colocamos los pilares nuevos con su pletina atornillada al suelo y montamos la puerta sobre ellos.
+Nos encargamos de todo el cambio: desmontamos la puerta antigua, colocamos los pilares nuevos con su pletina atornillada al suelo y montamos la puerta sobre ellos.
 
-## Puertas metálicas a medida para institutos, escuelas y empresas
+## Mantenimiento de puertas metálicas en centros educativos y empresas
 
-Fabricamos puertas y cerramientos a medida en hierro para centros educativos, empresas y comunidades de Badalona, Barcelona y alrededores. También hacemos [reparación y mantenimiento](/es/servicios/mantenimiento-reparacion-estructuras-metalicas/) de puertas, rejas y barandillas.
+El uso diario acaba desgastando pernios, bisagras y cerraduras. Hacemos [mantenimiento y reparación de puertas, rejas, barandillas y estructuras metálicas](/es/servicios/mantenimiento-reparacion-estructuras-metalicas/) para centros educativos, empresas y comunidades. Podemos agrupar todo lo pendiente en una misma intervención o, si los trabajos son periódicos, acordar un contrato de mantenimiento.
 
-Puedes ver otros trabajos parecidos, como las [barandillas para las rampas de un centro educativo en Sant Cugat](/es/proyectos/barandillas-metalicas-rampas-centro-educativo-sant-cugat/) o la [puerta corredera metálica para una nave](/es/proyectos/puerta-corredera-metalica-a-medida-nave/), nuestros servicios de [carpintería metálica en Barcelona](/es/servicios/carpinteria-metalica-barcelona/) y [cómo trabajamos con empresas](/es/empresas/).
+## Puertas metálicas a medida en Badalona y Barcelona
+
+Fabricamos puertas y cerramientos a medida en hierro y acero en Badalona, Barcelona y alrededores. Puedes ver otros trabajos parecidos, como las [barandillas para las rampas de un centro educativo en Sant Cugat](/es/proyectos/barandillas-metalicas-rampas-centro-educativo-sant-cugat/) o la [puerta corredera metálica para una nave](/es/proyectos/puerta-corredera-metalica-a-medida-nave/), nuestros servicios de [carpintería metálica en Barcelona](/es/servicios/carpinteria-metalica-barcelona/) y [cómo trabajamos con empresas](/es/empresas/).
