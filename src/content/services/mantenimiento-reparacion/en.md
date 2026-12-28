@@ -35,6 +35,7 @@ commonJobs:
   - title: 'Warehouses and facilities'
     description: 'Mezzanines, supports, guards, canopies and other metal elements in the building.'
 featuredProjects:
+  - puerta-metalica-instituto-badalona
   - ampliacion-estructural-parking
   - rejas-y-barandillas-edificio
   - muro-contencion-estructura
@@ -84,7 +85,7 @@ If only one part is in poor condition, we replace that part and keep the same de
 
 When a steel door rubs, has dropped or does not close, the cause is usually worn hinges, the frame or the lock. We check what is failing before touching anything: sometimes replacing the weld-on hinges and adjusting the door is enough, and sometimes the frame needs repairing or a new door has to be made.
 
-We work on residential, garage, shop and warehouse doors.
+We work on residential, garage, shop and warehouse doors. And when a gate has to be replaced, we make the new one to measure, like the [steel swing gate at Institut Júlia Minguell in Badalona](/en/projects/steel-gate-institut-julia-minguell-badalona/).
 
 ## Metalwork maintenance for buildings and warehouses
 

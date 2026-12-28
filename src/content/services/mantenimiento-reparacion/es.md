@@ -35,6 +35,7 @@ commonJobs:
   - title: 'Naves e instalaciones'
     description: 'Altillos, soportes, protecciones, marquesinas y otros elementos metálicos de la nave.'
 featuredProjects:
+  - puerta-metalica-instituto-badalona
   - ampliacion-estructural-parking
   - rejas-y-barandillas-edificio
   - muro-contencion-estructura
@@ -84,7 +85,7 @@ Si solo está mal una parte, sustituimos esa parte y mantenemos el mismo diseño
 
 Cuando una puerta de hierro roza, se ha descolgado o no cierra, la causa suele estar en los pernios o las bisagras gastados, en el marco o en la cerradura. Miramos qué falla antes de tocar nada: a veces basta con cambiar los pernios y ajustar la hoja, y otras hay que reparar el marco o hacer una puerta nueva.
 
-Trabajamos en puertas de comunidad, de garaje, de local y de nave.
+Trabajamos en puertas de comunidad, de garaje, de local y de nave. Y cuando toca sustituir la puerta, la fabricamos a medida, como la [puerta metálica abatible del Institut Júlia Minguell de Badalona](/es/proyectos/puerta-metalica-instituto-julia-minguell-badalona/).
 
 ## Mantenimiento metálico para edificios y naves
 

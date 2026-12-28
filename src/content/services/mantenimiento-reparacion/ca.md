@@ -35,6 +35,7 @@ commonJobs:
   - title: 'Naus i instal·lacions'
     description: 'Altells, suports, proteccions, marquesines i altres elements metàl·lics de la nau.'
 featuredProjects:
+  - puerta-metalica-instituto-badalona
   - ampliacion-estructural-parking
   - rejas-y-barandillas-edificio
   - muro-contencion-estructura
@@ -84,7 +85,7 @@ Si només està malament una part, substituïm aquella part i mantenim el mateix
 
 Quan una porta de ferro frega, s’ha despenjat o no tanca, la causa sol ser als perns o les frontisses gastats, al marc o al pany. Mirem què falla abans de tocar res: de vegades n’hi ha prou de canviar els perns i ajustar la fulla, i d’altres cal reparar el marc o fer una porta nova.
 
-Treballem en portes de comunitat, de garatge, de local i de nau.
+Treballem en portes de comunitat, de garatge, de local i de nau. I quan cal substituir la porta, la fabriquem a mida, com la [porta metàl·lica batent de l'Institut Júlia Minguell de Badalona](/ca/projectes/porta-metallica-institut-julia-minguell-badalona/).
 
 ## Manteniment metàl·lic per a edificis i naus
 
