@@ -32,7 +32,7 @@ commonJobs:
   - title: 'Frames and welded assemblies'
     description: 'Parts made from several sections, welded and ready to install.'
   - title: 'Access doors and covers'
-    description: 'For meters, utilities and service openings, with frame, hinges and lock.'
+    description: 'For gas, water and electricity meters and service openings, with frame, hinges and lock.'
   - title: 'Protection for columns, corners and entrances'
     description: 'Impact protection parts for industrial buildings, warehouses and car parks.'
   - title: 'Bent and folded parts'
@@ -85,6 +85,8 @@ You can order one unit to fix a breakdown or a batch for a whole installation. I
 ![Steel tubes cut to size in a batch on the workshop table](./serie-tubos-cortados.webp)
 
 If you work with several deliveries, we organise fabrication in batches and take each delivery to the site, the plant or wherever it needs to go. That is how we handled the [steel supports and bases for an industrial gas installation](/en/projects/steel-supports-frames-industrial-gas-installation/).
+
+We also make [doors for gas, water and electricity meters](/en/projects/custom-metal-access-door-badalona/), for homeowners and businesses.
 
 ## A workshop you can call again
 

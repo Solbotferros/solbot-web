@@ -25,7 +25,7 @@ cta:
   title: 'Protege tus estructuras metálicas del salitre'
   description: 'Te asesoramos sobre galvanizado, lacado y tratamientos anticorrosión para que tus estructuras duren muchos años.'
 
-seoTitle: 'Estructuras metálicas junto al mar: óxido y corrosión | Solbot Ferros'
+seoTitle: 'Estructuras metálicas junto al mar: óxido | Solbot Ferros'
 noindex: false
 ---
 

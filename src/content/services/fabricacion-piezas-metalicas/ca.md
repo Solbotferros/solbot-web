@@ -32,7 +32,7 @@ commonJobs:
   - title: 'Marcs, bastidors i conjunts soldats'
     description: 'Peces formades per diversos perfils, soldades i a punt per muntar.'
   - title: 'Portelles de registre i tapes'
-    description: 'Per a comptadors, subministraments i passos d’instal·lacions, amb marc, frontisses i pany.'
+    description: 'Per a comptadors de gas, aigua i electricitat i passos d’instal·lacions, amb marc, frontisses i pany.'
   - title: 'Proteccions per a pilars, cantonades i accessos'
     description: 'Peces contra cops per a naus, magatzems i pàrquings.'
   - title: 'Peces doblegades o plegades'
@@ -68,7 +68,7 @@ faqs:
     answer: 'Sí. Ens ocupem del transport i lliurem les peces a la vostra empresa, a l’obra o on ens digueu. Ho incloem al pressupost.'
   - question: 'També munteu les peces?'
     answer: 'Sí, si ho necessiteu. Tenim la documentació CAE i PRL al dia i assegurança de responsabilitat civil per entrar a l’obra o a la planta.'
-seoTitle: 'Fabricació de peces metàl·liques a mida a Barcelona'
+seoTitle: 'Peces metàl·liques a mida a Barcelona'
 noindex: false
 ---
 
@@ -85,6 +85,8 @@ Ens podeu demanar una unitat per resoldre una avaria o una sèrie per a tota una
 ![Tubs d’acer tallats a mida en sèrie sobre la taula de treball del taller](./serie-tubos-cortados.webp)
 
 Si treballeu amb diversos lliuraments, organitzem la fabricació per lots i portem cada lliurament a l’obra, a la planta o on calgui. Així ho vam fer amb els [suports i bancades per a una instal·lació de gas industrial](/ca/projectes/suports-bancades-metalliques-installacio-gas-industrial/).
+
+També fabriquem [portelles per a comptadors de gas, aigua i electricitat](/ca/projectes/porta-registre-metallica-a-mida-badalona/), per a particulars i empreses.
 
 ## Un taller a qui tornar a trucar
 

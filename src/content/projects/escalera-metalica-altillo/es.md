@@ -29,7 +29,7 @@ gallery:
 homePreview: false
 featured: true
 order: 1
-seoTitle: 'Escalera metálica para altillo en Vilassar de Mar | Solbot Ferros'
+seoTitle: 'Escalera metálica para altillo, Vilassar de Mar | Solbot Ferros'
 ---
 
 Fabricamos una escalera metálica a medida para subir a un altillo en Vilassar de Mar. La montamos primero en nuestro taller y después la colocamos en obra, con su barandilla.

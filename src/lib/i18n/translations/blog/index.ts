@@ -25,7 +25,7 @@ export const blogTranslations = {
       latestArticle: 'Últim article',
       new: 'Nou',
       meta: {
-        title: 'Consells sobre serralleria metàl·lica i soldadura | Solbot Ferros',
+        title: 'Consells de serralleria metàl·lica i soldadura | Solbot Ferros',
         description:
           'Guies i consells sobre serralleria metàl·lica, soldadura, estructures metàl·liques, manteniment i treballs en ferro a Barcelona, Maresme i Vallès.',
       },

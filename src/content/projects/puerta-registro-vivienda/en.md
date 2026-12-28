@@ -49,6 +49,10 @@ faqs:
     answer: 'On this job we fitted the one the gas company uses, so its technicians can open it and reach the meter.'
   - question: 'Do you work for businesses?'
     answer: 'Yes. We make these doors for both homeowners and businesses.'
+  - question: 'What do you need to quote a meter door?'
+    answer: 'A photo of the opening, its width, height and depth, and the town. We work in the Maresme, Barcelonès and Vallès areas.'
+  - question: 'Can a door that no longer closes be repaired?'
+    answer: 'Yes, if it is iron or steel. We maintain and repair steel doors.'
 ---
 
 For a house in Badalona we made and fitted a steel access door that closes the gas meter opening in the plinth of the facade. We built it to measure in our workshop.

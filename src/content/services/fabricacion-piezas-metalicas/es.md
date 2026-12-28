@@ -32,7 +32,7 @@ commonJobs:
   - title: 'Marcos, bastidores y conjuntos soldados'
     description: 'Piezas formadas por varios perfiles, soldadas y listas para montar.'
   - title: 'Puertas de registro y tapas'
-    description: 'Para contadores, suministros y pasos de instalaciones, con marco, bisagras y cerradura.'
+    description: 'Para contadores de gas, agua y electricidad y pasos de instalaciones, con marco, bisagras y cerradura.'
   - title: 'Protecciones para pilares, esquinas y accesos'
     description: 'Piezas contra golpes para naves, almacenes y párkings.'
   - title: 'Piezas dobladas o plegadas'
@@ -68,7 +68,7 @@ faqs:
     answer: 'Sí. Nos ocupamos del transporte y entregamos las piezas en vuestra empresa, en la obra o donde nos digáis. Lo incluimos en el presupuesto.'
   - question: '¿También montáis las piezas?'
     answer: 'Sí, si lo necesitáis. Tenemos la documentación CAE y PRL al día y seguro de responsabilidad civil para entrar en obra o en planta.'
-seoTitle: 'Fabricación de piezas metálicas a medida en Barcelona'
+seoTitle: 'Piezas metálicas a medida en Barcelona'
 noindex: false
 ---
 
@@ -85,6 +85,8 @@ Podéis pedirnos una unidad para resolver una avería o una serie para toda una 
 ![Tubos de acero cortados a medida en serie sobre la mesa de trabajo del taller](./serie-tubos-cortados.webp)
 
 Si trabajáis con varias entregas, organizamos la fabricación por lotes y llevamos cada entrega a la obra, a la planta o donde toque. Así lo hicimos con los [soportes y bancadas para una instalación de gas industrial](/es/proyectos/soportes-bancadas-metalicas-instalacion-gas-industrial/).
+
+También fabricamos [puertas para contadores de gas, agua y electricidad](/es/proyectos/puerta-registro-metalica-a-medida-badalona/), para particulares y empresas.
 
 ## Un taller al que volver a llamar
 

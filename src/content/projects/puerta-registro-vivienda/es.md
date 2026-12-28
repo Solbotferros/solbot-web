@@ -49,6 +49,10 @@ faqs:
     answer: 'En este trabajo pusimos la que usa la compañía del gas, para que sus técnicos puedan abrir y acceder al contador.'
   - question: '¿Trabajáis para empresas?'
     answer: 'Sí. Hacemos estas puertas tanto para particulares como para empresas.'
+  - question: '¿Qué necesitáis para presupuestar una puerta de contador?'
+    answer: 'Una foto del hueco, el ancho, el alto y el fondo, y la localidad. Trabajamos en el Maresme, el Barcelonès y el Vallès.'
+  - question: '¿Se puede reparar una puerta que ya no cierra?'
+    answer: 'Sí, si es de hierro o acero. Hacemos mantenimiento y reparación de puertas metálicas.'
 ---
 
 Para una casa de Badalona fabricamos e instalamos una puerta de registro metálica que cierra el hueco del contador de gas en el zócalo de la fachada. La hicimos a medida en nuestro taller.

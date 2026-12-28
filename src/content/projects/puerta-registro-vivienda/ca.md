@@ -49,6 +49,10 @@ faqs:
     answer: 'En aquesta feina hi vam posar el que fa servir la companyia del gas, perquè els seus tècnics puguin obrir i accedir al comptador.'
   - question: 'Treballeu per a empreses?'
     answer: 'Sí. Fem aquestes portelles tant per a particulars com per a empreses.'
+  - question: 'Què necessiteu per pressupostar una portella de comptador?'
+    answer: 'Una foto del forat, l’amplada, l’alçada i el fons, i la població. Treballem al Maresme, el Barcelonès i el Vallès.'
+  - question: 'Es pot reparar una portella que ja no tanca?'
+    answer: 'Sí, si és de ferro o acer. Fem manteniment i reparació de portes metàl·liques.'
 ---
 
 Per a una casa de Badalona vam fabricar i instal·lar una portella metàl·lica, o porta de registre, que tanca el forat del comptador de gas al sòcol de la façana. La vam fer a mida al nostre taller.
