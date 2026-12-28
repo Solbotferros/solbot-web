@@ -18,7 +18,7 @@
   },
   "dependencies": {
     "@astrojs/mdx": "^5.0.6",
-    "@astrojs/netlify": "^7.0.10",
+    "@astrojs/netlify": "^7.0.13",
     "@astrojs/sitemap": "^3.7.3",
     "@fontsource-variable/inter": "^5.2.8",
     "@fontsource-variable/orbitron": "^5.2.8",
@@ -26,7 +26,7 @@
     "@lucide/astro": "^1.11.0",
     "@netlify/blobs": "^10.7.8",
     "@tailwindcss/vite": "^4.2.2",
-    "astro": "^6.3.7",
+    "astro": "^6.4.8",
     "leaflet": "^1.9.4",
     "resend": "^6.12.3",
     "tailwindcss": "^4.2.2"
