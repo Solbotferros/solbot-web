@@ -1,6 +1,6 @@
 ---
 title: 'Custom solid steel window bars with a sun design in Cardedeu'
-description: 'Custom solid steel window bars with a sun design for a home in Cardedeu, made entirely in our workshop and installed on site.'
+description: 'Custom solid steel window bars with a sun design for a home in Cardedeu: matt black finish, made in our workshop and installed.'
 localizedSlug: 'custom-solid-steel-window-bars-cardedeu'
 
 location:
@@ -32,7 +32,7 @@ order: 1
 seoTitle: 'Custom solid steel window bars, Cardedeu | Solbot Ferros'
 ---
 
-We fabricated and installed custom solid steel window bars for a home in Cardedeu. The design is a sun: a central ring with rays coming out of it, over a base of horizontal bars.
+We fabricated and installed custom solid steel window bars on every window of a home in Cardedeu. The design is a sun: a central ring with rays coming out of it, over a base of horizontal bars.
 
 ## Window bars with their own design
 
@@ -40,9 +40,11 @@ Window bars do not have to be a row of identical uprights. Here, the rays of the
 
 ## Solid steel bars made in our workshop
 
-The bars were made entirely in our workshop to fit the windows: cutting, assembling the design, welding and finishing the joints. We then installed them at the house.
+The bars were made entirely in our workshop to fit the windows: cutting, assembling the design, welding and finishing the joints. They are painted matt black. We then installed them at the house.
 
-Solid steel stands up better than hollow tube to attempts to cut or bend the bars. If you are comparing options, see our guide to [types of window bars](/en/blog/types-window-bars-materials-styles/).
+## Security bars for windows
+
+If someone tries to force the bars to get in, solid steel holds up better than hollow tube. That makes it a good choice when home security comes first. If you are comparing options, see our guide to [types of window bars](/en/blog/types-window-bars-materials-styles/).
 
 ## Custom window bars in Cardedeu and the Vallès
 

@@ -1,6 +1,6 @@
 ---
 title: 'Reixes de ferro massís a mida amb forma de sol a Cardedeu'
-description: "Reixes de ferro massís a mida per a un habitatge a Cardedeu, amb un disseny en forma de sol, fabricades al nostre taller i instal·lades a l'obra."
+description: 'Reixes de ferro massís a mida per a un habitatge a Cardedeu: disseny en forma de sol, acabat negre mat, fabricades al nostre taller i instal·lades.'
 localizedSlug: 'reixes-ferro-massis-a-mida-cardedeu'
 
 location:
@@ -32,7 +32,7 @@ order: 1
 seoTitle: 'Reixes de ferro massís a mida a Cardedeu | Solbot Ferros'
 ---
 
-Vam fabricar i instal·lar unes reixes de ferro massís a mida per a les finestres d'un habitatge a Cardedeu. El disseny és un sol: una anella central d'on surten els raigs, sobre una base de barrots horitzontals.
+Vam fabricar i instal·lar unes reixes de ferro massís a mida per a totes les finestres d'un habitatge a Cardedeu. El disseny és un sol: una anella central d'on surten els raigs, sobre una base de barrots horitzontals.
 
 ## Reixes per a finestres amb un disseny propi
 
@@ -40,9 +40,11 @@ Una reixa no té per què ser una filera de barrots iguals. En aquest cas, els r
 
 ## Reixes de ferro massís fabricades al nostre taller
 
-Les reixes s'han fet del tot al nostre taller, a la mida de les finestres: tall dels barrots, muntatge del dibuix, soldadura i repàs. Després les vam col·locar a l'habitatge.
+Les reixes s'han fet del tot al nostre taller, a la mida de les finestres: tall dels barrots, muntatge del dibuix, soldadura i repàs. L'acabat és pintura negra mat. Després les vam col·locar a l'habitatge.
 
-El ferro massís resisteix millor que el tub buit els intents de tallar o doblegar els barrots. Si estàs comparant opcions, ho expliquem a la guia de [tipus de reixes per a finestres](/ca/blog/tipus-reixes-finestres-materials-estils/).
+## Reixes de seguretat per a finestres
+
+Davant d'un intent de forçar la reixa per entrar, el ferro massís resisteix millor que el tub buit. Per això és una bona opció quan la seguretat de l'habitatge és el primer. Si estàs comparant opcions, ho expliquem a la guia de [tipus de reixes per a finestres](/ca/blog/tipus-reixes-finestres-materials-estils/).
 
 ## Reixes a mida a Cardedeu i al Vallès
 

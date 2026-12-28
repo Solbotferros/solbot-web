@@ -1,6 +1,6 @@
 ---
 title: 'Rejas de hierro macizo a medida con forma de sol en Cardedeu'
-description: 'Rejas de hierro macizo a medida para una vivienda en Cardedeu, con un diseño en forma de sol, fabricadas en nuestro taller e instaladas en obra.'
+description: 'Rejas de hierro macizo a medida para una vivienda en Cardedeu: diseño en forma de sol, acabado negro mate, fabricadas en nuestro taller e instaladas.'
 localizedSlug: 'rejas-hierro-macizo-a-medida-cardedeu'
 
 location:
@@ -32,7 +32,7 @@ order: 1
 seoTitle: 'Rejas de hierro macizo a medida en Cardedeu | Solbot Ferros'
 ---
 
-Fabricamos e instalamos unas rejas de hierro macizo a medida para las ventanas de una vivienda en Cardedeu. El diseño es un sol: un aro central del que salen los rayos, sobre una base de barrotes horizontales.
+Fabricamos e instalamos unas rejas de hierro macizo a medida para todas las ventanas de una vivienda en Cardedeu. El diseño es un sol: un aro central del que salen los rayos, sobre una base de barrotes horizontales.
 
 ## Rejas para ventanas con un diseño propio
 
@@ -40,9 +40,11 @@ Una reja no tiene por qué ser una fila de barrotes iguales. En este caso, los r
 
 ## Rejas de hierro macizo fabricadas en nuestro taller
 
-Las rejas se han hecho por completo en nuestro taller, a la medida de las ventanas: corte de los barrotes, montaje del dibujo, soldadura y repaso. Después las colocamos en la vivienda.
+Las rejas se han hecho por completo en nuestro taller, a la medida de las ventanas: corte de los barrotes, montaje del dibujo, soldadura y repaso. El acabado es pintura negra mate. Después las colocamos en la vivienda.
 
-El hierro macizo resiste mejor que el tubo hueco los intentos de corte o de doblar los barrotes. Si estás comparando opciones, lo explicamos en la guía de [tipos de rejas para ventanas](/es/blog/tipos-rejas-ventanas-materiales-estilos/).
+## Rejas de seguridad para ventanas
+
+Ante un intento de forzar la reja para entrar, el hierro macizo resiste mejor que el tubo hueco. Por eso es una buena opción cuando la seguridad de la vivienda es lo primero. Si estás comparando opciones, lo explicamos en la guía de [tipos de rejas para ventanas](/es/blog/tipos-rejas-ventanas-materiales-estilos/).
 
 ## Rejas a medida en Cardedeu y el Vallès
 
