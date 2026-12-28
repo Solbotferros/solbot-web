@@ -29,7 +29,7 @@ gallery:
 homePreview: false
 featured: true
 order: 1
-seoTitle: 'Escala metàl·lica per a altell a Vilassar de Mar | Solbot'
+seoTitle: 'Escala metàl·lica per a altell a Vilassar de Mar | Solbot Ferros'
 ---
 
 Vam fabricar una escala metàl·lica a mida per pujar a un altell a Vilassar de Mar. La vam muntar primer al nostre taller i després la vam col·locar a l’obra, amb la barana.
