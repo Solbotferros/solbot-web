@@ -1,6 +1,6 @@
 ---
 title: 'Custom steel access door for a gas meter at a house in Badalona'
-description: 'Made-to-measure steel access door for a gas meter, with frame, hinges, lock and ventilation holes. Built and fitted at a house in Badalona.'
+description: 'Made-to-measure steel gas meter door with the gas company lock. We build doors for gas, water and electricity meters, for homes and businesses.'
 localizedSlug: 'custom-metal-access-door-badalona'
 
 location:
@@ -27,7 +27,7 @@ gallery:
     alt: 'Inside face of the access door with its lock fitted, in the workshop'
     caption: 'Workshop'
   - image: './gallery/cerradura-puerta-registro.webp'
-    alt: 'Lock mounted on the inside face of the door'
+    alt: 'Gas company type lock mounted on the inside face of the door'
     caption: 'Workshop'
   - image: './gallery/puerta-abierta-contador-gas.webp'
     alt: 'Open door giving access to the gas meter'
@@ -41,23 +41,25 @@ galleryLayout: 'grid'
 homePreview: false
 featured: false
 order: 10
-seoTitle: 'Custom gas meter door in Badalona | Solbot Ferros'
+seoTitle: 'Gas, water and electricity meter doors | Solbot Ferros'
 faqs:
-  - question: 'Do you make doors for other utility cabinets?'
-    answer: 'We make access doors to the size of the opening. For a gas, water or electricity meter, check the requirements with the utility company or installer first.'
-  - question: 'What do you need for a quote?'
-    answer: 'A photo of the opening, its width, height and depth, and the town. We work in the Maresme, Barcelonès and Vallès areas.'
-  - question: 'Can a door that no longer closes be repaired?'
-    answer: 'Yes, if it is iron or steel. We maintain and repair steel doors.'
+  - question: 'Do you make doors for water and electricity meters?'
+    answer: 'Yes. As well as gas, we make doors for water and electricity cabinets, to the size of the opening. Each utility may have its own requirements and lock, so check them first.'
+  - question: 'What lock does a gas meter door have?'
+    answer: 'On this job we fitted the one the gas company uses, so its technicians can open it and reach the meter.'
+  - question: 'Do you work for businesses?'
+    answer: 'Yes. We make these doors for both homeowners and businesses.'
 ---
 
 For a house in Badalona we made and fitted a steel access door that closes the gas meter opening in the plinth of the facade. We built it to measure in our workshop.
+
+We also do this work for businesses. We make doors for **gas, water and electricity** meter cabinets, for homeowners and companies.
 
 ## What the door includes
 
 - **Steel frame and leaf**, cut and welded to the size of the opening.
 - **Hinges** so it opens sideways for access to the meter.
-- **Key lock.**
+- **The type of lock the gas company uses**, so its technicians can get in.
 - **Ventilation holes** in the sheet.
 - **White finish**, painted once fitted.
 

@@ -1,6 +1,6 @@
 ---
 title: 'Porta metàl·lica a mida per a comptador de gas en una casa de Badalona'
-description: "Porta de registre d'acer a mida per al comptador de gas: marc, frontisses, pany i ventilació. Fabricada i instal·lada en una casa de Badalona."
+description: "Porta d'acer a mida per a comptador de gas, amb el pany de la companyia. Fabriquem per a gas, aigua i electricitat, per a particulars i empreses."
 localizedSlug: 'porta-registre-metallica-a-mida-badalona'
 
 location:
@@ -27,7 +27,7 @@ gallery:
     alt: 'Cara interior de la porta de registre amb el pany muntat, al taller'
     caption: 'Taller'
   - image: './gallery/cerradura-puerta-registro.webp'
-    alt: 'Pany muntat a la cara interior de la porta'
+    alt: 'Pany com el de la companyia del gas, muntat a la cara interior de la porta'
     caption: 'Taller'
   - image: './gallery/puerta-abierta-contador-gas.webp'
     alt: 'Porta oberta amb el comptador de gas accessible'
@@ -41,23 +41,25 @@ galleryLayout: 'grid'
 homePreview: false
 featured: false
 order: 10
-seoTitle: 'Porta per a comptador de gas a mida | Solbot Ferros'
+seoTitle: 'Portes per a comptadors de gas, aigua i llum | Solbot Ferros'
 faqs:
-  - question: 'Feu portes per a altres armaris de subministraments?'
-    answer: "Fabriquem portes de registre a la mida del forat. Si és per a un comptador de gas, aigua o llum, convé confirmar abans amb la companyia o l'instal·lador quins requisits demana."
-  - question: 'Què necessiteu per pressupostar-la?'
-    answer: "Una foto del forat, l'amplada, l'alçada i el fons, i la població. Treballem al Maresme, el Barcelonès i el Vallès."
-  - question: 'Es pot reparar una porta que ja no tanca?'
-    answer: 'Sí, si és de ferro o acer. Fem manteniment i reparació de portes metàl·liques.'
+  - question: 'Feu portes per a comptadors d’aigua i electricitat?'
+    answer: 'Sí. A més de gas, fabriquem portes per a armaris d’aigua i electricitat, a la mida del forat. Cada companyia pot demanar els seus requisits i pany, i convé confirmar-los abans.'
+  - question: 'Quin pany porta una porta per al comptador de gas?'
+    answer: 'En aquesta feina hi vam posar el que fa servir la companyia del gas, perquè els seus tècnics puguin obrir i accedir al comptador.'
+  - question: 'Treballeu per a empreses?'
+    answer: 'Sí. Fem aquestes portes tant per a particulars com per a empreses.'
 ---
 
 Per a una casa de Badalona vam fabricar i instal·lar una porta de registre metàl·lica que tanca el forat del comptador de gas al sòcol de la façana. La vam fer a mida al nostre taller.
+
+Aquesta feina també la fem per a empreses. Fabriquem portes per a armaris de **gas, aigua i electricitat**, per a particulars i per a empreses.
 
 ## Què porta la porta
 
 - **Marc i fulla d'acer**, tallats i soldats a la mida del forat.
 - **Frontisses** per obrir-la de costat i accedir al comptador.
-- **Pany amb clau.**
+- **Pany com el que fa servir la companyia del gas**, perquè els seus tècnics hi puguin accedir.
 - **Forats de ventilació** a la xapa.
 - **Acabat blanc**, pintada un cop col·locada.
 
