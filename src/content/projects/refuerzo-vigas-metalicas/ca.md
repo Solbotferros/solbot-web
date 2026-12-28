@@ -28,7 +28,7 @@ order: 6
 seoTitle: 'Reforç amb bigues metàl·liques a Cabrils | Solbot Ferros'
 ---
 
-En un habitatge de Cabrils vam reforçar les antigues bigues de fusta del sostre amb bigues metàl·liques d’acer, perquè hi havia risc d’esfondrament.
+En un habitatge de Cabrils vam reforçar les antigues bigues de fusta del sostre amb bigues d’acer estructural imprimades, perquè hi havia risc d’esfondrament.
 
 Vam col·locar un entramat de bigues d’acer per sota de les de fusta, amb plaques fixades a la paret, perquè el sostre descansi sobre l’estructura nova. La fusta original es conserva i queda a la vista.
 
@@ -36,4 +36,4 @@ En aquest tipus de treballs seguim les indicacions del tècnic o de la direcció
 
 El resultat és un sostre reforçat sense perdre el caràcter de la casa. Pots veure més sobre com fem els [reforços estructurals](/ca/serveis/reforcos-estructurals-metallics/) o llegir la guia sobre [bigues metàl·liques per treure un mur de càrrega](/ca/blog/biga-metallica-treure-mur-de-carrega/).
 
-Un altre exemple: el [reforç amb bigues metàl·liques sota volta catalana a Badalona](/ca/projectes/reforc-bigues-metalliques-badalona/).
+Un altre exemple: les [bigues d’acer en la reforma integral d’un pis a Badalona](/ca/projectes/bigues-metalliques-reforma-integral-badalona/).

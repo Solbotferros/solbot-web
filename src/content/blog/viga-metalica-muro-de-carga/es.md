@@ -21,7 +21,7 @@ tags:
   - vallès
 
 coverImage: './cover.webp'
-coverAlt: 'Viga metálica vista en una reforma terminada'
+coverAlt: 'Viga de acero estructural pintada en negro, vista en una reforma terminada'
 
 cta:
   title: '¿Necesitáis subcontratar el suministro y montaje de una viga metálica?'
@@ -86,7 +86,7 @@ La coordinación entre estas tres partes es fundamental. Primero, por **segurida
 
 No hay una viga «estándar» para muros de carga. El perfil y su tamaño salen del cálculo del técnico. Pero en reformas hay tres soluciones que se repiten mucho.
 
-![Vigas metálicas galvanizadas bajo una bóveda catalana durante la reforma de un edificio antiguo](./vigas-metalicas-galvanizadas-refuerzo-boveda.webp)
+![Vigas de acero estructural imprimadas en la reforma integral de un piso](./vigas-acero-estructural-imprimadas-reforma-integral.webp)
 
 ### 1. Dos perfiles UPN, uno por cada cara del muro
 
@@ -195,7 +195,7 @@ La respuesta honesta es que **depende mucho de cada obra**. Un precio «por metr
 
 En la parte metálica, nuestro presupuesto incluye:
 
-- el **suministro de las vigas y las placas** (y de los pilares, si el proyecto los lleva);
+- el **suministro de las vigas de acero estructural, imprimadas, y las placas** (y de los pilares, si el proyecto los lleva);
 - la **instalación** en obra;
 - las **uniones soldadas o atornilladas**;
 - la **imprimación** antioxidante.
@@ -238,6 +238,6 @@ Tenemos al día la documentación de empresa y del personal que entra en obra, i
 
 ## Colocación de vigas metálicas en Barcelona, el Maresme y el Vallès
 
-En Solbot Ferros suministramos e instalamos vigas, pilares y [refuerzos estructurales](/es/servicios/refuerzos-estructurales-metalicos/) en reformas de viviendas, locales y naves. Damos servicio en el Maresme, el Barcelonès y el Vallès, por ejemplo en Vilassar de Mar, Mataró, Badalona, Barcelona o Sabadell. Trabajamos **siempre bajo plano y con las indicaciones del técnico o de la dirección facultativa**, tomamos medidas en obra antes de cortar las piezas y solo nos comprometemos a plazos que podemos cumplir. Puedes ver un ejemplo de nuestro trabajo con vigas en el [refuerzo estructural con vigas metálicas de una vivienda en Cabrils](/es/proyectos/refuerzo-estructural-vigas-metalicas-cabrils/). También reforzamos una [bóveda catalana con vigas metálicas en Badalona](/es/proyectos/refuerzo-vigas-metalicas-badalona/).
+En Solbot Ferros suministramos e instalamos vigas, pilares y [refuerzos estructurales](/es/servicios/refuerzos-estructurales-metalicos/) en reformas de viviendas, locales y naves. Damos servicio en el Maresme, el Barcelonès y el Vallès, por ejemplo en Vilassar de Mar, Mataró, Badalona, Barcelona o Sabadell. Trabajamos **siempre bajo plano y con las indicaciones del técnico o de la dirección facultativa**, tomamos medidas en obra antes de cortar las piezas y solo nos comprometemos a plazos que podemos cumplir. Puedes ver un ejemplo de nuestro trabajo con vigas en el [refuerzo estructural con vigas metálicas de una vivienda en Cabrils](/es/proyectos/refuerzo-estructural-vigas-metalicas-cabrils/). También colocamos las [vigas de acero en la reforma integral de un piso en Badalona](/es/proyectos/vigas-metalicas-reforma-integral-badalona/).
 
 [Pide presupuesto para tu viga](/es/contacto) · [Herrería para empresas de reformas y constructoras](/es/empresas) · [Refuerzos estructurales y colocación de vigas](/es/servicios/refuerzos-estructurales-metalicos/)

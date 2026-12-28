@@ -23,7 +23,7 @@ approach:
       description: 'We install and weld on site, paying close attention to anchoring, alignment and load distribution.'
 commonJobs:
   - title: 'Installing steel beams'
-    description: 'Steel beams to reinforce floors and ceilings or replace damaged elements in houses, buildings, commercial premises and industrial warehouses.'
+    description: 'Primed structural steel beams to reinforce floors and ceilings or replace damaged elements in houses, buildings, commercial premises and industrial warehouses.'
   - title: 'Steel columns welded at foundation level'
     description: 'We install steel columns and weld them at foundation level so the structure is properly connected.'
   - title: 'Reinforcing walls and existing structures'
@@ -56,8 +56,8 @@ faqs:
     answer: 'Yes. Usually through the renovation company, architect or property manager in charge of the work, although we also work directly for private clients.'
   - question: 'Which areas do you cover?'
     answer: 'Barcelona, the Maresme and the Vallès. For large projects we consider travelling further.'
-  - question: 'Can a Catalan vault be reinforced with steel beams?'
-    answer: 'Yes, it is a common solution in renovations. The project engineer defines the reinforcement and we fabricate and install the beams. We have done it in Badalona, for example.'
+  - question: 'What beams do you use?'
+    answer: 'Always structural steel beams, primed.'
 seoTitle: 'Structural steel reinforcement in Barcelona | Solbot Ferros'
 noindex: false
 ---
@@ -76,7 +76,7 @@ We pay particular attention to the alignment of each part and to the support poi
 
 ## Some of our work
 
-- Reinforcement of a [Catalan vault with steel beams in Badalona](/en/projects/steel-beam-reinforcement-badalona/).
+- Steel beams for a [full flat renovation in Badalona](/en/projects/steel-beams-full-renovation-badalona/).
 - Reinforcement with [steel beams in a house in Cabrils](/en/projects/structural-reinforcement-metal-beams-cabrils/).
 - [Structural extension of a car park ramp in Badalona](/en/projects/structural-metal-extension-parking-ramp-badalona/).
 - [Reinforcement of a retaining wall with a steel structure in Cabrils](/en/projects/retaining-wall-reinforcement-metal-structure-cabrils/).

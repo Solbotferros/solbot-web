@@ -21,7 +21,7 @@ tags:
   - vallès
 
 coverImage: './cover.webp'
-coverAlt: 'Exposed steel beam in a finished renovation'
+coverAlt: 'Exposed structural steel beam, painted black, in a finished renovation'
 
 cta:
   title: 'Need to subcontract the supply and installation of a steel beam?'
@@ -86,7 +86,7 @@ Coordination between these three parties is essential. First, for **safety**: ea
 
 There is no "standard" beam for load-bearing walls. The section and its size come from the technical professional's calculation. But in renovations there are three solutions that come up again and again.
 
-![Galvanised steel beams under a Catalan vault during the renovation of an old building](./vigas-metalicas-galvanizadas-refuerzo-boveda.webp)
+![Primed structural steel beams during the full renovation of a flat](./vigas-acero-estructural-imprimadas-reforma-integral.webp)
 
 ### 1. Two UPN channels, one on each face of the wall
 
@@ -195,7 +195,7 @@ The honest answer is that **it depends a lot on each job**. A price "per metre o
 
 For the steelwork, our quote includes:
 
-- **supply of the beams and plates** (and of the columns, if the project requires them);
+- **supply of the primed structural steel beams and the plates** (and of the columns, if the project requires them);
 - **installation** on site;
 - **welded or bolted connections**;
 - anti-corrosion **primer**.
@@ -238,6 +238,6 @@ We keep our company and staff documentation up to date, including civil liabilit
 
 ## Steel beam installation in Barcelona, the Maresme and the Vallès
 
-At Solbot Ferros we supply and install beams, columns and [structural reinforcements](/en/services/structural-steel-reinforcement/) in renovations of homes, commercial premises and industrial buildings. We work across the Maresme, the Barcelonès and the Vallès, for example in Vilassar de Mar, Mataró, Badalona, Barcelona or Sabadell. We **always work to drawings and to the instructions of the technical professional or site management**, we take measurements on site before cutting the pieces and we only commit to deadlines we can meet. You can see an example of our beam work in the [structural reinforcement with steel beams in a house in Cabrils](/en/projects/structural-reinforcement-metal-beams-cabrils/). We also reinforced a [Catalan vault with steel beams in Badalona](/en/projects/steel-beam-reinforcement-badalona/).
+At Solbot Ferros we supply and install beams, columns and [structural reinforcements](/en/services/structural-steel-reinforcement/) in renovations of homes, commercial premises and industrial buildings. We work across the Maresme, the Barcelonès and the Vallès, for example in Vilassar de Mar, Mataró, Badalona, Barcelona or Sabadell. We **always work to drawings and to the instructions of the technical professional or site management**, we take measurements on site before cutting the pieces and we only commit to deadlines we can meet. You can see an example of our beam work in the [structural reinforcement with steel beams in a house in Cabrils](/en/projects/structural-reinforcement-metal-beams-cabrils/). We also fitted the [steel beams for a full flat renovation in Badalona](/en/projects/steel-beams-full-renovation-badalona/).
 
 [Request a quote for your beam](/en/contact) · [Metalwork for renovation companies and contractors](/en/business) · [Structural reinforcement and beam installation](/en/services/structural-steel-reinforcement/)

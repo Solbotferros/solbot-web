@@ -23,7 +23,7 @@ approach:
       description: 'Col·loquem i soldem a l’obra cuidant els ancoratges, l’alineació i el repartiment de càrregues.'
 commonJobs:
   - title: 'Col·locació de bigues metàl·liques'
-    description: 'Bigues d’acer per reforçar forjats i sostres o substituir elements danyats en habitatges, edificis, locals i naus industrials.'
+    description: 'Bigues d’acer estructural, imprimades, per reforçar forjats i sostres o substituir elements danyats en habitatges, edificis, locals i naus industrials.'
   - title: 'Pilars metàl·lics i soldadura a la fonamentació'
     description: 'Col·loquem pilars metàl·lics i els soldem a la fonamentació perquè l’estructura quedi ben unida.'
   - title: 'Reforç de murs i estructures existents'
@@ -56,8 +56,8 @@ faqs:
     answer: 'Sí. Normalment a través de l’empresa de reformes, l’arquitecte o l’administrador de finques que porta l’obra, tot i que també treballem directament per a particulars.'
   - question: 'En quines zones treballeu?'
     answer: 'A Barcelona, el Maresme i el Vallès. Per a projectes grans valorem desplaçar-nos més lluny.'
-  - question: 'Es pot reforçar una volta catalana amb bigues metàl·liques?'
-    answer: 'Sí, és una solució habitual en reformes. El tècnic defineix el reforç i nosaltres fabriquem i col·loquem les bigues. Ho hem fet, per exemple, a Badalona.'
+  - question: 'Quines bigues poseu?'
+    answer: 'Sempre bigues d’acer estructural, imprimades.'
 seoTitle: 'Bigues i reforços estructurals a Barcelona | Solbot Ferros'
 noindex: false
 ---
@@ -76,7 +76,7 @@ Cuidem especialment l’alineació de les peces i els punts de recolzament, que 
 
 ## Alguns treballs que hem fet
 
-- Reforç d’una [volta catalana amb bigues metàl·liques a Badalona](/ca/projectes/reforc-bigues-metalliques-badalona/).
+- Bigues d’acer en la [reforma integral d’un pis a Badalona](/ca/projectes/bigues-metalliques-reforma-integral-badalona/).
 - Reforç amb [bigues metàl·liques en un habitatge de Cabrils](/ca/projectes/reforc-estructural-bigues-metalliques-cabrils/).
 - [Ampliació estructural d’una rampa d’aparcament a Badalona](/ca/projectes/ampliacio-estructural-metallica-parquing-badalona/).
 - [Reforç d’un mur de contenció amb estructura metàl·lica a Cabrils](/ca/projectes/mur-contencio-reforc-estructura-metallica-cabrils/).

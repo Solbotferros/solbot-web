@@ -84,7 +84,7 @@ Each project starts with a technical assessment: measurements, intended use, acc
 
 ## Reinforcements and structures for renovations
 
-In renovations and existing buildings, metal structures are often used to reinforce elements, create new supports, solve layout changes or adapt a space to a new use. We work with iron and steel to fabricate robust pieces adjusted to the project. In Badalona, for example, we reinforced a [Catalan vault with steel beams](/en/projects/steel-beam-reinforcement-badalona/).
+In renovations and existing buildings, metal structures are often used to reinforce elements, create new supports, solve layout changes or adapt a space to a new use. We work with iron and steel to fabricate robust pieces adjusted to the project. In Badalona, for example, we fitted the [steel beams for a full flat renovation](/en/projects/steel-beams-full-renovation-badalona/).
 
 When the intervention requires it, we coordinate workshop fabrication with on-site installation to reduce installation time and make coordination with other professionals easier.
 

@@ -21,7 +21,7 @@ tags:
   - vallès
 
 coverImage: './cover.webp'
-coverAlt: 'Biga metàl·lica vista en una reforma acabada'
+coverAlt: 'Biga d’acer estructural pintada de negre, vista en una reforma acabada'
 
 cta:
   title: 'Necessiteu subcontractar el subministrament i muntatge d’una biga metàl·lica?'
@@ -86,7 +86,7 @@ La coordinació entre aquestes tres parts és fonamental. Primer, per **segureta
 
 No hi ha una biga «estàndard» per a murs de càrrega. El perfil i la seva mida surten del càlcul del tècnic. Però en reformes hi ha tres solucions que es repeteixen molt.
 
-![Bigues metàl·liques galvanitzades sota una volta catalana durant la reforma d’un edifici antic](./vigas-metalicas-galvanizadas-refuerzo-boveda.webp)
+![Bigues d’acer estructural imprimades en la reforma integral d’un pis](./vigas-acero-estructural-imprimadas-reforma-integral.webp)
 
 ### 1. Dos perfils UPN, un per cada cara del mur
 
@@ -195,7 +195,7 @@ La resposta honesta és que **depèn molt de cada obra**. Un preu «per metre de
 
 En la part metàl·lica, el nostre pressupost inclou:
 
-- el **subministrament de les bigues i les plaques** (i dels pilars, si el projecte en porta);
+- el **subministrament de les bigues d’acer estructural, imprimades, i les plaques** (i dels pilars, si el projecte en porta);
 - la **instal·lació** a l’obra;
 - les **unions soldades o cargolades**;
 - la **imprimació** antioxidant.
@@ -238,6 +238,6 @@ Tenim al dia la documentació d’empresa i del personal que entra a l’obra, i
 
 ## Col·locació de bigues metàl·liques a Barcelona, el Maresme i el Vallès
 
-A Solbot Ferros subministrem i instal·lem bigues, pilars i [reforços estructurals](/ca/serveis/reforcos-estructurals-metallics/) en reformes d’habitatges, locals i naus. Donem servei al Maresme, el Barcelonès i el Vallès, per exemple a Vilassar de Mar, Mataró, Badalona, Barcelona o Sabadell. Treballem **sempre sota plànol i amb les indicacions del tècnic o de la direcció facultativa**, prenem mides a l’obra abans de tallar les peces i només ens comprometem a terminis que podem complir. Pots veure un exemple de la nostra feina amb bigues al [reforç estructural amb bigues metàl·liques d’un habitatge a Cabrils](/ca/projectes/reforc-estructural-bigues-metalliques-cabrils/). També vam reforçar una [volta catalana amb bigues metàl·liques a Badalona](/ca/projectes/reforc-bigues-metalliques-badalona/).
+A Solbot Ferros subministrem i instal·lem bigues, pilars i [reforços estructurals](/ca/serveis/reforcos-estructurals-metallics/) en reformes d’habitatges, locals i naus. Donem servei al Maresme, el Barcelonès i el Vallès, per exemple a Vilassar de Mar, Mataró, Badalona, Barcelona o Sabadell. Treballem **sempre sota plànol i amb les indicacions del tècnic o de la direcció facultativa**, prenem mides a l’obra abans de tallar les peces i només ens comprometem a terminis que podem complir. Pots veure un exemple de la nostra feina amb bigues al [reforç estructural amb bigues metàl·liques d’un habitatge a Cabrils](/ca/projectes/reforc-estructural-bigues-metalliques-cabrils/). També vam col·locar les [bigues d’acer en la reforma integral d’un pis a Badalona](/ca/projectes/bigues-metalliques-reforma-integral-badalona/).
 
 [Demana pressupost per a la teva biga](/ca/contacte) · [Serralleria per a empreses de reformes i constructores](/ca/empreses) · [Reforços estructurals i col·locació de bigues](/ca/serveis/reforcos-estructurals-metallics/)

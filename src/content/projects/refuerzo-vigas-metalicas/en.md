@@ -28,7 +28,7 @@ order: 6
 seoTitle: 'Steel beam reinforcement in a Cabrils home | Solbot Ferros'
 ---
 
-In a house in Cabrils we reinforced the old timber ceiling beams with steel beams, because there was a risk of collapse.
+In a house in Cabrils we reinforced the old timber ceiling beams with primed structural steel beams, because there was a risk of collapse.
 
 We fitted a framework of steel beams beneath the timber ones, with plates fixed to the wall, so that the ceiling rests on the new structure. The original timber has been kept and remains visible.
 
@@ -36,4 +36,4 @@ In this type of work we follow the instructions of the project engineer or site 
 
 The result is a reinforced ceiling that keeps the character of the house. You can find out more about our [structural reinforcement](/en/services/structural-steel-reinforcement/) work or read our guide to [steel beams for removing a load-bearing wall](/en/blog/steel-beam-remove-load-bearing-wall/).
 
-Another example: our [steel beam reinforcement under a Catalan vault in Badalona](/en/projects/steel-beam-reinforcement-badalona/).
+Another example: the [steel beams for a full flat renovation in Badalona](/en/projects/steel-beams-full-renovation-badalona/).

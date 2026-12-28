@@ -23,7 +23,7 @@ approach:
       description: 'Colocamos y soldamos en obra cuidando los anclajes, la alineación y el reparto de cargas.'
 commonJobs:
   - title: 'Colocación de vigas metálicas'
-    description: 'Vigas de acero para reforzar forjados y techos o sustituir elementos dañados en viviendas, edificios, locales y naves industriales.'
+    description: 'Vigas de acero estructural, imprimadas, para reforzar forjados y techos o sustituir elementos dañados en viviendas, edificios, locales y naves industriales.'
   - title: 'Pilares metálicos y soldadura en la cimentación'
     description: 'Colocamos pilares metálicos y los soldamos en la cimentación para que la estructura quede bien unida.'
   - title: 'Refuerzo de muros y estructuras existentes'
@@ -56,8 +56,8 @@ faqs:
     answer: 'Sí. Normalmente a través de la empresa de reformas, el arquitecto o el administrador de fincas que lleva la obra, aunque también trabajamos directamente para particulares.'
   - question: '¿En qué zonas trabajáis?'
     answer: 'En Barcelona, el Maresme y el Vallès. Para proyectos grandes valoramos desplazarnos más lejos.'
-  - question: '¿Se puede reforzar una bóveda catalana con vigas metálicas?'
-    answer: 'Sí, es una solución habitual en reformas. El técnico define el refuerzo y nosotros fabricamos y colocamos las vigas. Lo hemos hecho, por ejemplo, en Badalona.'
+  - question: '¿Qué vigas ponéis?'
+    answer: 'Siempre vigas de acero estructural, imprimadas.'
 seoTitle: 'Vigas y refuerzos estructurales en Barcelona | Solbot Ferros'
 noindex: false
 ---
@@ -76,7 +76,7 @@ Cuidamos especialmente la alineación de las piezas y los puntos de apoyo, que s
 
 ## Algunos trabajos que hemos hecho
 
-- Refuerzo de una [bóveda catalana con vigas metálicas en Badalona](/es/proyectos/refuerzo-vigas-metalicas-badalona/).
+- Vigas de acero en la [reforma integral de un piso en Badalona](/es/proyectos/vigas-metalicas-reforma-integral-badalona/).
 - Refuerzo con [vigas metálicas en una vivienda de Cabrils](/es/proyectos/refuerzo-estructural-vigas-metalicas-cabrils/).
 - [Ampliación estructural de una rampa de parking en Badalona](/es/proyectos/ampliacion-estructural-metalica-parking-badalona/).
 - [Refuerzo de un muro de contención con estructura metálica en Cabrils](/es/proyectos/muro-contencion-refuerzo-estructura-metalica-cabrils/).

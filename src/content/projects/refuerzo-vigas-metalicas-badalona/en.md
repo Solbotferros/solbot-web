@@ -1,7 +1,7 @@
 ---
-title: 'Catalan vault reinforcement with steel beams in Badalona'
-description: 'Reinforcing a Catalan vault floor with steel beams during a renovation in Badalona. For renovation and construction firms.'
-localizedSlug: 'steel-beam-reinforcement-badalona'
+title: 'Steel beams for a full flat renovation in Badalona'
+description: 'Primed structural steel beams in a full flat renovation in Badalona: the basis of a solid home. Request a quote.'
+localizedSlug: 'steel-beams-full-renovation-badalona'
 
 location:
   name: 'Badalona'
@@ -13,26 +13,26 @@ sector: 'architecture_and_renovations'
 service: 'Metal structures'
 serviceKeys: ['metal_structures', 'welding']
 
-cover: './refuerzo-vigas-metalicas-boveda-catalana-badalona.webp'
-coverAlt: 'Catalan vault reinforced with steel beams during a renovation in Badalona'
+cover: './vigas-acero-estructural-reforma-integral-badalona.webp'
+coverAlt: 'Primed structural steel beams in a full flat renovation in Badalona'
 
 gallery:
-  - image: './gallery/union-soldada-vigas-acero-boveda.webp'
-    alt: 'Welded joint between two steel beams beneath the Catalan vault floor'
+  - image: './gallery/union-soldada-vigas-acero-estructural.webp'
+    alt: 'Welded joint between two primed structural steel beams'
   - image: './gallery/placa-apoyo-viga-acero-pared.webp'
-    alt: 'Bolted bearing plate of a steel beam below the Catalan vault'
+    alt: 'Bolted bearing plate of a steel beam on the wall'
 
 homePreview: false
 featured: false
 order: 1
-seoTitle: 'Catalan vault reinforcement in Badalona | Solbot Ferros'
+seoTitle: 'Steel beams for renovation in Badalona | Solbot Ferros'
 ---
 
-During a renovation in Badalona we fitted steel beams to reinforce a Catalan vault ceiling. The beams are joined to each other and supported on the walls with bolted plates, and the brick vault has been kept.
+During the full renovation of a flat in Badalona we fitted the structural steel beams, primed. They are the foundation of a solid home.
 
-## Reinforcing Catalan vault floors with steel beams
+## Steel beams in a full renovation
 
-Many older buildings in Badalona and Barcelona have floors built with joists and Catalan vaults. When a renovation changes the layout or the ceiling needs support, steel beams are a strong solution that takes up little space.
+In a full renovation the structure comes first: it is the basis for the rest of the work. We always fit structural steel beams, primed to protect them against rust.
 
 In this type of work we follow the instructions of the project engineer or site management. Find out more about our [structural reinforcement](/en/services/structural-steel-reinforcement/) work or read our guide to [steel beams for removing a load-bearing wall](/en/blog/steel-beam-remove-load-bearing-wall/).
 
