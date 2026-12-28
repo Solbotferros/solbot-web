@@ -19,12 +19,12 @@ coverAlt: 'Reja de hierro macizo con forma de sol en la ventana de una vivienda 
 gallery:
   - image: './gallery/fabricacion-reja-hierro-macizo-taller.webp'
     alt: 'Fabricación de una reja de hierro macizo con forma de sol en el taller'
-  - image: './gallery/barrotes-reja-hierro-macizo.webp'
-    alt: 'Detalle del aro central y los barrotes de una reja de hierro macizo'
-  - image: './gallery/reja-a-medida-vivienda-ladrillo.webp'
-    alt: 'Reja a medida en la ventana de una vivienda de ladrillo visto'
-  - image: './gallery/reja-ventana-forma-sol.webp'
-    alt: 'Vista frontal de una reja de ventana con diseño en forma de sol'
+  - image: './gallery/reja-ventana-negro-mate.webp'
+    alt: 'Reja de hierro macizo con acabado negro mate en una ventana de la vivienda'
+  - image: './gallery/reja-forma-sol-vista-interior.webp'
+    alt: 'Reja con forma de sol vista desde el interior de la casa, con luz natural'
+  - image: './gallery/aro-central-reja-hierro-macizo.webp'
+    alt: 'Detalle del aro central y los rayos de la reja de hierro macizo'
 
 homePreview: false
 featured: true
@@ -36,7 +36,7 @@ Fabricamos e instalamos unas rejas de hierro macizo a medida para todas las vent
 
 ## Rejas para ventanas con un diseño propio
 
-Una reja no tiene por qué ser una fila de barrotes iguales. En este caso, los rayos del sol forman parte de la propia reja: decoran la fachada y cierran el hueco a la vez.
+Una reja no tiene por qué ser una fila de barrotes iguales. En este caso, los rayos del sol forman parte de la propia reja: decoran la fachada y cierran el hueco a la vez. Desde dentro, dejan pasar la luz y mantienen las vistas.
 
 ## Rejas de hierro macizo fabricadas en nuestro taller
 

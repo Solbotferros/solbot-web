@@ -19,12 +19,12 @@ coverAlt: "Reixa de ferro massís amb forma de sol a la finestra d'un habitatge 
 gallery:
   - image: './gallery/fabricacion-reja-hierro-macizo-taller.webp'
     alt: "Fabricació d'una reixa de ferro massís amb forma de sol al taller"
-  - image: './gallery/barrotes-reja-hierro-macizo.webp'
-    alt: "Detall de l'anella central i els barrots d'una reixa de ferro massís"
-  - image: './gallery/reja-a-medida-vivienda-ladrillo.webp'
-    alt: "Reixa a mida a la finestra d'un habitatge de maó vist"
-  - image: './gallery/reja-ventana-forma-sol.webp'
-    alt: "Vista frontal d'una reixa de finestra amb disseny en forma de sol"
+  - image: './gallery/reja-ventana-negro-mate.webp'
+    alt: "Reixa de ferro massís amb acabat negre mat en una finestra de l'habitatge"
+  - image: './gallery/reja-forma-sol-vista-interior.webp'
+    alt: "Reixa amb forma de sol vista des de l'interior de la casa, amb llum natural"
+  - image: './gallery/aro-central-reja-hierro-macizo.webp'
+    alt: "Detall de l'anella central i els raigs de la reixa de ferro massís"
 
 homePreview: false
 featured: true
@@ -36,7 +36,7 @@ Vam fabricar i instal·lar unes reixes de ferro massís a mida per a totes les f
 
 ## Reixes per a finestres amb un disseny propi
 
-Una reixa no té per què ser una filera de barrots iguals. En aquest cas, els raigs del sol formen part de la mateixa reixa: decoren la façana i tanquen el forat alhora.
+Una reixa no té per què ser una filera de barrots iguals. En aquest cas, els raigs del sol formen part de la mateixa reixa: decoren la façana i tanquen el forat alhora. Des de dins, deixen passar la llum i mantenen les vistes.
 
 ## Reixes de ferro massís fabricades al nostre taller
 

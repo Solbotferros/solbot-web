@@ -19,12 +19,12 @@ coverAlt: 'Solid steel window bars with a sun design on a home in Cardedeu'
 gallery:
   - image: './gallery/fabricacion-reja-hierro-macizo-taller.webp'
     alt: 'Fabrication of a solid steel window grille with a sun design in the workshop'
-  - image: './gallery/barrotes-reja-hierro-macizo.webp'
-    alt: 'Close-up of the central ring and bars of a solid steel window grille'
-  - image: './gallery/reja-a-medida-vivienda-ladrillo.webp'
-    alt: 'Custom window bars on an exposed brick house'
-  - image: './gallery/reja-ventana-forma-sol.webp'
-    alt: 'Front view of window bars with a sun design'
+  - image: './gallery/reja-ventana-negro-mate.webp'
+    alt: 'Solid steel window bars with a matt black finish on one of the windows'
+  - image: './gallery/reja-forma-sol-vista-interior.webp'
+    alt: 'Window bars with a sun design seen from inside the house, with natural light'
+  - image: './gallery/aro-central-reja-hierro-macizo.webp'
+    alt: 'Close-up of the central ring and rays of the solid steel grille'
 
 homePreview: false
 featured: true
@@ -36,7 +36,7 @@ We fabricated and installed custom solid steel window bars on every window of a 
 
 ## Window bars with their own design
 
-Window bars do not have to be a row of identical uprights. Here, the rays of the sun are part of the grille itself: they decorate the facade and close off the opening at the same time.
+Window bars do not have to be a row of identical uprights. Here, the rays of the sun are part of the grille itself: they decorate the facade and close off the opening at the same time. From inside, they let the light in and keep the view.
 
 ## Solid steel bars made in our workshop
 
