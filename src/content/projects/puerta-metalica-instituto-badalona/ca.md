@@ -1,6 +1,6 @@
 ---
-title: "Porta metàl·lica a mida amb porta per a vianants a l'Institut Júlia Minguell de Badalona"
-description: "Porta metàl·lica a mida per a l'Institut Júlia Minguell de Badalona: xapa perforada, obertura total per a vehicles i porta per a vianants integrada."
+title: "Porta metàl·lica gran i totalment batent, amb porta per a vianants, a l'Institut Júlia Minguell de Badalona"
+description: "Porta metàl·lica gran i totalment batent per a l'Institut Júlia Minguell de Badalona: pas de vehicles i porta per a vianants integrada."
 localizedSlug: 'porta-metallica-institut-julia-minguell-badalona'
 
 location:
@@ -14,7 +14,7 @@ service: 'Portes metàl·liques'
 serviceKeys: ['metalwork', 'metal_structures', 'welding']
 
 cover: './puerta-metalica-instituto-julia-minguell-badalona.webp'
-coverAlt: "Porta metàl·lica blanca de xapa perforada a mida a l'Institut Júlia Minguell de Badalona"
+coverAlt: "Porta metàl·lica gran i batent de xapa perforada a mida a l'Institut Júlia Minguell de Badalona"
 
 gallery:
   - image: './gallery/puerta-chapa-perforada-puerta-peatonal.webp'
@@ -33,14 +33,14 @@ gallery:
 homePreview: false
 featured: true
 order: 1
-seoTitle: 'Porta metàl·lica a mida a Badalona | Solbot Ferros'
+seoTitle: 'Porta batent gran a mida a Badalona | Solbot Ferros'
 ---
 
 A l'Institut Júlia Minguell, al barri de Llefià de Badalona, vam desmuntar la porta antiga i la vam substituir per una porta metàl·lica nova, fabricada a mida al nostre taller a partir del disseny que ens va demanar el client.
 
 ## Porta per a vehicles amb porta per a vianants integrada
 
-L'accés havia de resoldre dos usos. La porta s'obre del tot perquè hi puguin entrar grups grans de persones i vehicles. Per al dia a dia porta integrada una porta de mida normal, així es pot passar a peu sense obrir tot el conjunt.
+L'accés havia de resoldre dos usos. És una porta gran i batent en la seva totalitat: s'obre sencera perquè hi puguin entrar grups grans de persones i vehicles. Per al dia a dia porta integrada una porta de mida normal, així es pot passar a peu sense obrir tot el conjunt.
 
 ## Porta de xapa perforada amb bastidor d'acer
 
