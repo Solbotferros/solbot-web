@@ -45,7 +45,7 @@ seoTitle: 'Portelles de comptador: gas, aigua i llum | Solbot Ferros'
 faqs:
   - question: 'Feu portelles per a comptadors d’aigua i electricitat?'
     answer: 'Sí. A més de gas, fabriquem portelles per a armaris d’aigua i electricitat, a la mida del forat. Cada companyia pot demanar els seus requisits i pany, i convé confirmar-los abans.'
-  - question: 'Quin pany portella una portella per al comptador de gas?'
+  - question: 'Quin pany porta una portella per al comptador de gas?'
     answer: 'En aquesta feina hi vam posar el que fa servir la companyia del gas, perquè els seus tècnics puguin obrir i accedir al comptador.'
   - question: 'Treballeu per a empreses?'
     answer: 'Sí. Fem aquestes portelles tant per a particulars com per a empreses.'
