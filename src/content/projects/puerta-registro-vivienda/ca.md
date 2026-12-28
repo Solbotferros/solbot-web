@@ -1,6 +1,6 @@
 ---
-title: 'Porta metàl·lica a mida per a comptador de gas en una casa de Badalona'
-description: "Porta d'acer a mida per a comptador de gas, amb el pany de la companyia. Fabriquem per a gas, aigua i electricitat, per a particulars i empreses."
+title: 'Portella metàl·lica a mida per a comptador de gas en una casa de Badalona'
+description: "Portella d'acer a mida per a comptador de gas, amb el pany de la companyia. Fabriquem per a gas, aigua i electricitat, per a particulars i empreses."
 localizedSlug: 'porta-registre-metallica-a-mida-badalona'
 
 location:
@@ -14,26 +14,26 @@ service: 'Peces metàl·liques a mida'
 serviceKeys: ['custom_parts', 'metalwork', 'welding']
 
 cover: './puerta-contador-gas-badalona.webp'
-coverAlt: "Porta metàl·lica blanca per al comptador de gas al sòcol d'una casa de Badalona"
+coverAlt: "Portella metàl·lica blanca per al comptador de gas al sòcol d'una casa de Badalona"
 
 gallery:
   - image: './gallery/bastidor-hoja-puerta-registro-taller.webp'
-    alt: "Fulla de xapa i marc d'acer de la porta de registre al banc del taller"
+    alt: "Fulla de xapa i marc d'acer de la portella de registre al banc del taller"
     caption: 'Taller'
   - image: './gallery/encaje-hoja-chapa-marco-acero.webp'
     alt: "Encaix de la fulla de xapa al marc d'acer"
     caption: 'Taller'
   - image: './gallery/hoja-puerta-registro-interior.webp'
-    alt: 'Cara interior de la porta de registre amb el pany muntat, al taller'
+    alt: 'Cara interior de la portella de registre amb el pany muntat, al taller'
     caption: 'Taller'
   - image: './gallery/cerradura-puerta-registro.webp'
-    alt: 'Pany com el de la companyia del gas, muntat a la cara interior de la porta'
+    alt: 'Pany com el de la companyia del gas, muntat a la cara interior de la portella'
     caption: 'Taller'
   - image: './gallery/puerta-abierta-contador-gas.webp'
-    alt: 'Porta oberta amb el comptador de gas accessible'
+    alt: 'Portella oberta amb el comptador de gas accessible'
     caption: 'Accés al comptador'
   - image: './gallery/puerta-contador-gas-pintada.webp'
-    alt: 'Porta del comptador de gas pintada de blanc a la façana'
+    alt: 'Portella del comptador de gas pintada de blanc a la façana'
     caption: 'Pintada'
 
 galleryLayout: 'grid'
@@ -41,21 +41,21 @@ galleryLayout: 'grid'
 homePreview: false
 featured: false
 order: 10
-seoTitle: 'Portes per a comptadors de gas, aigua i llum | Solbot Ferros'
+seoTitle: 'Portelles de comptador: gas, aigua i llum | Solbot Ferros'
 faqs:
-  - question: 'Feu portes per a comptadors d’aigua i electricitat?'
-    answer: 'Sí. A més de gas, fabriquem portes per a armaris d’aigua i electricitat, a la mida del forat. Cada companyia pot demanar els seus requisits i pany, i convé confirmar-los abans.'
-  - question: 'Quin pany porta una porta per al comptador de gas?'
+  - question: 'Feu portelles per a comptadors d’aigua i electricitat?'
+    answer: 'Sí. A més de gas, fabriquem portelles per a armaris d’aigua i electricitat, a la mida del forat. Cada companyia pot demanar els seus requisits i pany, i convé confirmar-los abans.'
+  - question: 'Quin pany portella una portella per al comptador de gas?'
     answer: 'En aquesta feina hi vam posar el que fa servir la companyia del gas, perquè els seus tècnics puguin obrir i accedir al comptador.'
   - question: 'Treballeu per a empreses?'
-    answer: 'Sí. Fem aquestes portes tant per a particulars com per a empreses.'
+    answer: 'Sí. Fem aquestes portelles tant per a particulars com per a empreses.'
 ---
 
-Per a una casa de Badalona vam fabricar i instal·lar una porta de registre metàl·lica que tanca el forat del comptador de gas al sòcol de la façana. La vam fer a mida al nostre taller.
+Per a una casa de Badalona vam fabricar i instal·lar una portella metàl·lica, o porta de registre, que tanca el forat del comptador de gas al sòcol de la façana. La vam fer a mida al nostre taller.
 
-Aquesta feina també la fem per a empreses. Fabriquem portes per a armaris de **gas, aigua i electricitat**, per a particulars i per a empreses.
+Aquesta feina també la fem per a empreses. Fabriquem portelles per a armaris de **gas, aigua i electricitat**, per a particulars i per a empreses.
 
-## Què porta la porta
+## Què porta la portella
 
 - **Marc i fulla d'acer**, tallats i soldats a la mida del forat.
 - **Frontisses** per obrir-la de costat i accedir al comptador.
