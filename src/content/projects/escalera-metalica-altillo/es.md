@@ -19,12 +19,12 @@ coverAlt: 'Escalera metálica en L a medida que sube a un altillo en Vilassar de
 gallery:
   - image: './gallery/escalera-descansillo-fabricacion-taller.webp'
     alt: 'Primer tramo y descansillo de la escalera durante la fabricación en el taller'
-  - image: './gallery/escalera-barandilla-metalica-altillo.webp'
-    alt: 'Barandilla metálica y tramo alto de la escalera hasta el altillo'
+  - image: './gallery/escalera-en-l-con-descansillo.webp'
+    alt: 'Escalera en L completa, con sus peldaños y el descansillo, ya colocada'
   - image: './gallery/escalera-tramo-alto-zancas-acero.webp'
     alt: 'Tramo alto de la escalera con sus zancas de acero, sujeto en el taller'
-  - image: './gallery/escalera-descansillo-peldanos-instalados.webp'
-    alt: 'Descansillo y peldaños de chapa de la escalera ya colocada'
+  - image: './gallery/escalera-zancas-peldanos-barandilla.webp'
+    alt: 'Zancas de acero, peldaños y barandilla del tramo alto'
 
 homePreview: false
 featured: true

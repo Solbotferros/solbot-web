@@ -19,12 +19,12 @@ coverAlt: 'Escala metàl·lica en L a mida que puja a un altell a Vilassar de Ma
 gallery:
   - image: './gallery/escalera-descansillo-fabricacion-taller.webp'
     alt: 'Primer tram i replà de l’escala durant la fabricació al taller'
-  - image: './gallery/escalera-barandilla-metalica-altillo.webp'
-    alt: 'Barana metàl·lica i tram alt de l’escala fins a l’altell'
+  - image: './gallery/escalera-en-l-con-descansillo.webp'
+    alt: 'Escala en L completa, amb els graons i el replà, ja col·locada'
   - image: './gallery/escalera-tramo-alto-zancas-acero.webp'
     alt: 'Tram alt de l’escala amb les sanques d’acer, subjectat al taller'
-  - image: './gallery/escalera-descansillo-peldanos-instalados.webp'
-    alt: 'Replà i graons de xapa de l’escala ja col·locada'
+  - image: './gallery/escalera-zancas-peldanos-barandilla.webp'
+    alt: 'Sanques d’acer, graons i barana del tram alt'
 
 homePreview: false
 featured: true

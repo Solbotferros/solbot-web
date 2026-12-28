@@ -19,12 +19,12 @@ coverAlt: 'Custom L-shaped metal staircase leading up to a loft in Vilassar de M
 gallery:
   - image: './gallery/escalera-descansillo-fabricacion-taller.webp'
     alt: 'First flight and landing of the staircase during fabrication in the workshop'
-  - image: './gallery/escalera-barandilla-metalica-altillo.webp'
-    alt: 'Metal railing and upper flight of the staircase up to the loft'
+  - image: './gallery/escalera-en-l-con-descansillo.webp'
+    alt: 'The complete L-shaped staircase with its treads and landing, installed'
   - image: './gallery/escalera-tramo-alto-zancas-acero.webp'
     alt: 'Upper flight with its steel stringers, held in place in the workshop'
-  - image: './gallery/escalera-descansillo-peldanos-instalados.webp'
-    alt: 'Landing and steel plate treads of the installed staircase'
+  - image: './gallery/escalera-zancas-peldanos-barandilla.webp'
+    alt: 'Steel stringers, treads and railing on the upper flight'
 
 homePreview: false
 featured: true
