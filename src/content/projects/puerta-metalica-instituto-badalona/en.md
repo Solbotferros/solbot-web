@@ -1,6 +1,6 @@
 ---
-title: 'Large, fully swinging steel gate with a pedestrian door at Institut Júlia Minguell in Badalona'
-description: 'Large steel swing gate for Institut Júlia Minguell, a Badalona school: it swings open in full for vehicles and has a built-in pedestrian door.'
+title: 'Large-format swing gate with integrated pedestrian access at Institut Júlia Minguell in Badalona'
+description: 'Custom large-format swing gate for Institut Júlia Minguell, a Badalona school, with vehicle access and an integrated pedestrian door.'
 localizedSlug: 'steel-gate-institut-julia-minguell-badalona'
 
 location:
@@ -14,7 +14,7 @@ service: 'Metal gates'
 serviceKeys: ['metalwork', 'metal_structures', 'welding']
 
 cover: './puerta-metalica-instituto-julia-minguell-badalona.webp'
-coverAlt: 'Large custom perforated steel swing gate at Institut Júlia Minguell in Badalona'
+coverAlt: 'Large-format perforated steel swing gate at Institut Júlia Minguell in Badalona'
 
 gallery:
   - image: './gallery/puerta-chapa-perforada-puerta-peatonal.webp'
@@ -33,14 +33,14 @@ gallery:
 homePreview: false
 featured: true
 order: 1
-seoTitle: 'Large steel swing gate in Badalona | Solbot Ferros'
+seoTitle: 'Large-format swing gate in Badalona | Solbot Ferros'
 ---
 
 At Institut Júlia Minguell, a secondary school in the Llefià district of Badalona, we removed the old gate and replaced it with a new steel one, made to measure in our workshop from the design the client asked for.
 
 ## A vehicle gate with a built-in pedestrian door
 
-The entrance had two jobs to do. It is a large gate that swings open in its entirety, so that large groups of people and vehicles can get in. For everyday use it has a normal-sized door built into it, so people can walk through without opening the whole gate.
+The entrance had two jobs to do. It is a large-format gate that swings open in its entirety, so that large groups of people and vehicles can get in. For everyday use it has a normal-sized door built into it, so people can walk through without opening the whole gate.
 
 ## Perforated sheet gate on a steel frame
 

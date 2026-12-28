@@ -1,6 +1,6 @@
 ---
-title: 'Puerta metálica grande y totalmente batiente, con puerta peatonal, en el Institut Júlia Minguell de Badalona'
-description: 'Puerta metálica grande y totalmente batiente para el Institut Júlia Minguell de Badalona: paso de vehículos y puerta peatonal integrada.'
+title: 'Puerta batiente de gran formato con acceso peatonal integrado en el Institut Júlia Minguell de Badalona'
+description: 'Puerta batiente de gran formato a medida para el Institut Júlia Minguell de Badalona, con paso de vehículos y acceso peatonal integrado.'
 localizedSlug: 'puerta-metalica-instituto-julia-minguell-badalona'
 
 location:
@@ -14,7 +14,7 @@ service: 'Puertas metálicas'
 serviceKeys: ['metalwork', 'metal_structures', 'welding']
 
 cover: './puerta-metalica-instituto-julia-minguell-badalona.webp'
-coverAlt: 'Puerta metálica grande y batiente de chapa perforada a medida en el Institut Júlia Minguell de Badalona'
+coverAlt: 'Puerta batiente de gran formato en chapa perforada en el Institut Júlia Minguell de Badalona'
 
 gallery:
   - image: './gallery/puerta-chapa-perforada-puerta-peatonal.webp'
@@ -33,14 +33,14 @@ gallery:
 homePreview: false
 featured: true
 order: 1
-seoTitle: 'Puerta batiente grande a medida en Badalona | Solbot Ferros'
+seoTitle: 'Puerta batiente de gran formato en Badalona | Solbot Ferros'
 ---
 
 En el Institut Júlia Minguell, en el barrio de Llefià de Badalona, desmontamos la puerta antigua y la sustituimos por una puerta metálica nueva, fabricada a medida en nuestro taller a partir del diseño que nos pidió el cliente.
 
 ## Puerta para vehículos con puerta peatonal integrada
 
-El acceso tenía que resolver dos usos. Es una puerta grande y batiente en su totalidad: se abre entera para que puedan entrar grupos grandes de personas y vehículos. Para el día a día lleva integrada una puerta de tamaño normal, así se puede pasar a pie sin abrir todo el conjunto.
+El acceso tenía que resolver dos usos. Es una puerta de gran formato, batiente en su totalidad: se abre entera para que puedan entrar grupos grandes de personas y vehículos. Para el día a día lleva integrada una puerta de tamaño normal, así se puede pasar a pie sin abrir todo el conjunto.
 
 ## Puerta de chapa perforada con bastidor de acero
 
