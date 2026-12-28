@@ -1,6 +1,6 @@
 ---
-title: 'Custom metal access door for a house in Badalona'
-description: 'Fabrication and installation of a custom steel access door with frame, hinges, lock and ventilation, fitted in the façade of a house in Badalona.'
+title: 'Custom steel access door for a gas meter at a house in Badalona'
+description: 'Made-to-measure steel access door for a gas meter, with frame, hinges, lock and ventilation holes. Built and fitted at a house in Badalona.'
 localizedSlug: 'custom-metal-access-door-badalona'
 
 location:
@@ -13,25 +13,60 @@ sector: 'private_clients'
 service: 'Custom metal parts'
 serviceKeys: ['custom_parts', 'metalwork', 'welding']
 
-cover: './cover.webp'
-coverAlt: 'White metal access door fitted at the base of the façade of a house in Badalona'
+cover: './puerta-contador-gas-badalona.webp'
+coverAlt: 'White steel gas meter door in the plinth of a house in Badalona'
 
 gallery:
-  - image: './gallery/img1.webp'
-    alt: 'Steel leaf and frame of the access door during assembly in the workshop'
-  - image: './gallery/img2.webp'
-    alt: 'Close-up of the lock fitted to the inside of the access door'
+  - image: './gallery/bastidor-hoja-puerta-registro-taller.webp'
+    alt: 'Steel sheet leaf and frame of the access door on the workshop bench'
+    caption: 'Workshop'
+  - image: './gallery/encaje-hoja-chapa-marco-acero.webp'
+    alt: 'Fitting the sheet leaf into the steel frame'
+    caption: 'Workshop'
+  - image: './gallery/cerradura-puerta-registro.webp'
+    alt: 'Lock mounted on the inside face of the door'
+    caption: 'Workshop'
+  - image: './gallery/puerta-registro-colocada-fachada.webp'
+    alt: 'Access door just fitted in the facade, before painting'
+    caption: 'Fitting'
+  - image: './gallery/puerta-abierta-contador-gas.webp'
+    alt: 'Open door giving access to the gas meter'
+    caption: 'Meter access'
+  - image: './gallery/puerta-contador-gas-pintada.webp'
+    alt: 'Gas meter door painted white in the facade'
+    caption: 'Painted'
+
+coverRatio: 'portrait'
+galleryLayout: 'grid'
 
 homePreview: false
 featured: false
 order: 10
-seoTitle: 'Custom metal access door in Badalona | Solbot Ferros'
+seoTitle: 'Custom gas meter door in Badalona | Solbot Ferros'
 ---
 
-We fabricated and installed a custom metal access door for a house in Badalona, fitted at the base of the façade.
+For a house in Badalona we made and fitted a steel access door that closes the gas meter opening in the plinth of the facade. We built it to measure in our workshop.
 
-The door is made of steel in our workshop: a welded frame sized to the opening and a sheet steel leaf with hinges and a key lock. Holes drilled in the sheet let the inside ventilate.
+## What the door includes
 
-Once it was in place, we painted it white. It fits the opening, opens with a key and gives access to the inside whenever it is needed.
+- **Steel frame and leaf**, cut and welded to the size of the opening.
+- **Hinges** so it opens sideways for access to the meter.
+- **Key lock.**
+- **Ventilation holes** in the sheet.
+- **White finish**, painted once fitted.
 
-It is a good example of the [custom metal parts](/en/services/custom-metal-parts-fabrication/) we make: even for a single unit in a non-standard size, we fabricate it to fit.
+## Frequently asked questions
+
+### Do you make doors for other utility cabinets?
+
+We make access doors to the size of the opening. For a gas, water or electricity meter, check the requirements with the utility company or installer first.
+
+### What do you need for a quote?
+
+A photo of the opening, its width, height and depth, and the town. We work in the Maresme, Barcelonès and Vallès areas.
+
+### Can a door that no longer closes be repaired?
+
+Yes, if it is iron or steel. See [steel maintenance and repair](/en/services/steel-structure-maintenance-repair/).
+
+It is an example of our [custom metal parts](/en/services/custom-metal-parts-fabrication/), even as a single unit.

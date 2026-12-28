@@ -1,6 +1,6 @@
 ---
-title: 'Puerta de registro metálica a medida para una casa en Badalona'
-description: 'Fabricación e instalación de una puerta de registro de acero a medida, con marco, bisagras, cerradura y ventilación, en la fachada de una casa en Badalona.'
+title: 'Puerta metálica a medida para contador de gas en una casa de Badalona'
+description: 'Puerta de registro de acero a medida para el contador de gas: marco, bisagras, cerradura y ventilación. Fabricada e instalada en una casa de Badalona.'
 localizedSlug: 'puerta-registro-metalica-a-medida-badalona'
 
 location:
@@ -13,25 +13,60 @@ sector: 'private_clients'
 service: 'Piezas metálicas a medida'
 serviceKeys: ['custom_parts', 'metalwork', 'welding']
 
-cover: './cover.webp'
-coverAlt: 'Puerta de registro metálica blanca instalada en el zócalo de la fachada de una casa en Badalona'
+cover: './puerta-contador-gas-badalona.webp'
+coverAlt: 'Puerta metálica blanca para el contador de gas en el zócalo de una casa de Badalona'
 
 gallery:
-  - image: './gallery/img1.webp'
-    alt: 'Hoja y marco de acero de la puerta de registro durante el montaje en el taller'
-  - image: './gallery/img2.webp'
-    alt: 'Detalle de la cerradura montada en la cara interior de la puerta de registro'
+  - image: './gallery/bastidor-hoja-puerta-registro-taller.webp'
+    alt: 'Hoja de chapa y marco de acero de la puerta de registro en el banco del taller'
+    caption: 'Taller'
+  - image: './gallery/encaje-hoja-chapa-marco-acero.webp'
+    alt: 'Encaje de la hoja de chapa en el marco de acero'
+    caption: 'Taller'
+  - image: './gallery/cerradura-puerta-registro.webp'
+    alt: 'Cerradura montada en la cara interior de la puerta'
+    caption: 'Taller'
+  - image: './gallery/puerta-registro-colocada-fachada.webp'
+    alt: 'Puerta de registro recién colocada en la fachada, antes de pintar'
+    caption: 'Colocación'
+  - image: './gallery/puerta-abierta-contador-gas.webp'
+    alt: 'Puerta abierta con el contador de gas accesible'
+    caption: 'Acceso al contador'
+  - image: './gallery/puerta-contador-gas-pintada.webp'
+    alt: 'Puerta del contador de gas pintada de blanco en la fachada'
+    caption: 'Pintada'
+
+coverRatio: 'portrait'
+galleryLayout: 'grid'
 
 homePreview: false
 featured: false
 order: 10
-seoTitle: 'Puerta de registro metálica a medida | Solbot Ferros'
+seoTitle: 'Puerta para contador de gas a medida | Solbot Ferros'
 ---
 
-Para una casa de Badalona fabricamos e instalamos una puerta de registro metálica a medida, colocada en el zócalo de la fachada.
+Para una casa de Badalona fabricamos e instalamos una puerta de registro metálica que cierra el hueco del contador de gas en el zócalo de la fachada. La hicimos a medida en nuestro taller.
 
-La puerta está hecha en acero en nuestro taller: un marco soldado a la medida del hueco y una hoja de chapa con bisagras y cerradura con llave. La chapa lleva unos taladros que dejan ventilar el interior.
+## Qué lleva la puerta
 
-Una vez colocada en la fachada, la pintamos de blanco. Queda ajustada al hueco, se abre con llave y da acceso al interior siempre que hace falta.
+- **Marco y hoja de acero**, cortados y soldados a la medida del hueco.
+- **Bisagras** para abrirla de lado y acceder al contador.
+- **Cerradura con llave.**
+- **Taladros de ventilación** en la chapa.
+- **Acabado blanco**, pintada una vez colocada.
 
-Es un buen ejemplo de las [piezas metálicas a medida](/es/servicios/fabricacion-piezas-metalicas-a-medida/) que hacemos: aunque sea una sola unidad y con medidas que no son estándar, la fabricamos para que encaje en su sitio.
+## Preguntas frecuentes
+
+### ¿Hacéis puertas para otros armarios de suministros?
+
+Fabricamos puertas de registro a la medida del hueco. Si es para un contador de gas, agua o luz, conviene confirmar antes con la compañía o el instalador qué requisitos pide.
+
+### ¿Qué necesitáis para presupuestarla?
+
+Una foto del hueco, el ancho, el alto y el fondo, y la localidad. Trabajamos en el Maresme, el Barcelonès y el Vallès.
+
+### ¿Se puede reparar una puerta que ya no cierra?
+
+Sí, si es de hierro o acero. Lo vemos en [mantenimiento y reparación metálica](/es/servicios/mantenimiento-reparacion-estructuras-metalicas/).
+
+Es un ejemplo de las [piezas metálicas a medida](/es/servicios/fabricacion-piezas-metalicas-a-medida/) que hacemos, aunque sea una sola unidad.
