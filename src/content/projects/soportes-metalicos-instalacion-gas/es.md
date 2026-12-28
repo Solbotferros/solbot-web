@@ -38,4 +38,4 @@ Las piezas se fabricaron con perfiles de acero soldados y placas de anclaje tala
 
 Al tratarse de varias estructuras de distintos tamaños, organizamos la fabricación y la entrega por fases. Cada lote se cargó protegido y bien sujeto en el camión para que llegara a obra sin golpes ni daños en el acabado.
 
-Es un ejemplo del tipo de colaboración que hacemos con empresas instaladoras y constructoras: fabricación en taller propio, comunicación directa con quien hace el trabajo y piezas entregadas listas para instalar. [Así trabajamos con empresas](/es/empresas).
+Es un ejemplo del tipo de colaboración que hacemos con empresas instaladoras y constructoras: fabricación en taller propio, comunicación directa con quien hace el trabajo y piezas entregadas listas para instalar. [Así trabajamos con empresas](/es/empresas/).

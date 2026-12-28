@@ -38,6 +38,6 @@ At this shelter, the enclosure separates the areas and lets staff go in to clean
 
 The same solution can be used to close off a storage area, protect machinery, divide the space inside an industrial building or fence off an outdoor area. We make each enclosure to fit the space and the access points required.
 
-We work in Granollers and the rest of Vallès, Maresme and Barcelona. See our [metalwork in the Vallès](/en/services/metalwork-valles/) or [how we work with businesses](/en/business).
+We work in Granollers and the rest of Vallès, Maresme and Barcelona. See our [metalwork in the Vallès](/en/services/metalwork-valles/) or [how we work with businesses](/en/business/).
 
 Do you need a custom metal enclosure? Send us the measurements or some photos of the space and we will prepare a quote.

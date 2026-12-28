@@ -31,5 +31,5 @@ export default defineConfig({
     plugins: [tailwindcss()],
   },
 
-  integrations: [mdx(), sitemap()],
+  integrations: [mdx(), sitemap({ filter: (page) => page !== 'https://www.solbotferros.es/' })],
 });

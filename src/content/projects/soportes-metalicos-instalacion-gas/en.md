@@ -38,4 +38,4 @@ The parts were made from welded steel profiles with drilled base plates for anch
 
 As there were several structures of different sizes, we organised fabrication and delivery in phases. Each batch was loaded, protected and strapped down on the truck so it reached the site without knocks or damage to the finish.
 
-It is a good example of how we work with installation contractors and builders: fabrication in our own workshop, direct contact with the people doing the work, and parts delivered ready to install. [How we work with businesses](/en/business).
+It is a good example of how we work with installation contractors and builders: fabrication in our own workshop, direct contact with the people doing the work, and parts delivered ready to install. [How we work with businesses](/en/business/).

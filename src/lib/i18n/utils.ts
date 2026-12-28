@@ -127,6 +127,10 @@ export function translatePathname(pathname: string, to: Language): string {
     }
   }
 
+  // Las URL publicadas terminan en barra: sin ella Netlify redirige cada enlace
+  const lastSegment = finalPath.split('/').pop() ?? '';
+  if (lastSegment && !lastSegment.includes('.')) finalPath += '/';
+
   return finalPath + queryString + hashFragment;
 }
 

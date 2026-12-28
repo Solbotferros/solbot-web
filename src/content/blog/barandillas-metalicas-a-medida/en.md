@@ -35,7 +35,7 @@ At **Solbot Ferros**, we believe that a house without safety cannot truly be a h
 
 <div class="not-prose border-border bg-surface-accent my-8 flex flex-col gap-4 rounded-2xl border p-5 sm:flex-row sm:items-center sm:justify-between">
   <p class="text-text m-0 leading-7 font-medium">Need a custom metal railing? We make and install it in Barcelona, the Maresme and the Vallès.</p>
-  <a href="/en/contact" class="bg-primary hover:bg-primary-hover text-on-primary inline-flex h-11 shrink-0 items-center justify-center rounded-full px-5 text-sm font-semibold no-underline hover:no-underline" data-umami-event="blog-barandillas-presupuesto">Request a quote</a>
+  <a href="/en/contact/" class="bg-primary hover:bg-primary-hover text-on-primary inline-flex h-11 shrink-0 items-center justify-center rounded-full px-5 text-sm font-semibold no-underline hover:no-underline" data-umami-event="blog-barandillas-presupuesto">Request a quote</a>
 </div>
 
 ## Railing regulations in Spain: what does the CTE say?

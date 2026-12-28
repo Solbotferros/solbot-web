@@ -38,6 +38,6 @@ En este refugio, el cerramiento separa las zonas y permite al personal entrar a 
 
 La misma solución sirve para cerrar un almacén, proteger una zona de máquinas, separar espacios dentro de una nave o delimitar un recinto exterior. Fabricamos cada cerramiento según las medidas del espacio y los accesos que hagan falta.
 
-Trabajamos en Granollers y en el resto del Vallès, el Maresme y Barcelona. Mira nuestros trabajos de [carpintería metálica en el Vallès](/es/servicios/carpinteria-metalica-valles/) o [cómo trabajamos con empresas](/es/empresas).
+Trabajamos en Granollers y en el resto del Vallès, el Maresme y Barcelona. Mira nuestros trabajos de [carpintería metálica en el Vallès](/es/servicios/carpinteria-metalica-valles/) o [cómo trabajamos con empresas](/es/empresas/).
 
 ¿Necesitas un cerramiento metálico a medida? Envíanos las medidas o unas fotos del espacio y te preparamos un presupuesto.

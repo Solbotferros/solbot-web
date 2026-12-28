@@ -52,6 +52,6 @@ El premarco es el marco que se fija a la pared antes de instalar la ventana, y e
 
 ## Premarcos metálicos para empresas y obras
 
-Hacemos premarcos de acero para constructoras, empresas de reformas, instaladores de ventanas y arquitectos en Barcelona, el Maresme y el Vallès, con comunicación directa con el responsable de cada proyecto. Mira nuestros trabajos de [carpintería metálica en Barcelona](/es/servicios/carpinteria-metalica-barcelona/) o [cómo trabajamos con empresas](/es/empresas).
+Hacemos premarcos de acero para constructoras, empresas de reformas, instaladores de ventanas y arquitectos en Barcelona, el Maresme y el Vallès, con comunicación directa con el responsable de cada proyecto. Mira nuestros trabajos de [carpintería metálica en Barcelona](/es/servicios/carpinteria-metalica-barcelona/) o [cómo trabajamos con empresas](/es/empresas/).
 
 ¿Necesitas premarcos metálicos para una obra? Envíanos los planos o las medidas y te preparamos un presupuesto.

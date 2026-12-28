@@ -34,4 +34,4 @@ La porta es va construir al nostre taller amb un bastidor de tub d'acer soldat, 
 
 Funciona lliscant per una guia superior, sense fulles que s'obrin cap enfora o cap endins. A la part inferior porta uns guiadors que mantenen la porta al seu lloc perquè no se surti, i un topall de final de cursa que l'atura en arribar al final del recorregut. En obrir-se es desplaça al costat de la paret, de manera que no ocupa espai de pas ni dins ni fora de la nau, una cosa pràctica quan entren i surten vehicles i mercaderia.
 
-És el tipus de feina que fem per a empreses i naus: portes i tancaments a mida, fabricats al nostre taller i muntats pel nostre propi equip. [Així treballem amb empreses](/ca/empreses).
+És el tipus de feina que fem per a empreses i naus: portes i tancaments a mida, fabricats al nostre taller i muntats pel nostre propi equip. [Així treballem amb empreses](/ca/empreses/). Si la nau és per la zona, també fem [estructures metàl·liques al Maresme](/ca/serveis/estructures-metalliques-maresme/).

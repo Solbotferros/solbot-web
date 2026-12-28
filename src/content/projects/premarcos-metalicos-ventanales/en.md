@@ -52,6 +52,6 @@ A subframe is the frame fixed to the wall before the window goes in, and it is t
 
 ## Steel subframes for companies and building projects
 
-We make steel subframes for builders, renovation companies, window installers and architects in Barcelona, Maresme and Vallès, with direct communication with the person in charge of each project. See our [metalwork in Barcelona](/en/services/metalwork-barcelona/) or [how we work with businesses](/en/business).
+We make steel subframes for builders, renovation companies, window installers and architects in Barcelona, Maresme and Vallès, with direct communication with the person in charge of each project. See our [metalwork in Barcelona](/en/services/metalwork-barcelona/) or [how we work with businesses](/en/business/).
 
 Do you need steel subframes for a project? Send us the drawings or measurements and we will prepare a quote.

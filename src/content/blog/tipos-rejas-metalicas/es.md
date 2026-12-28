@@ -35,7 +35,7 @@ En esta guía te explicamos de forma clara los principales tipos de rejas para v
 
 <div class="not-prose border-border bg-surface-accent my-8 flex flex-col gap-4 rounded-2xl border p-5 sm:flex-row sm:items-center sm:justify-between">
   <p class="text-text m-0 leading-7 font-medium">¿Necesitas rejas a medida? Las fabricamos e instalamos en Barcelona, el Maresme y el Vallès.</p>
-  <a href="/es/contacto" class="bg-primary hover:bg-primary-hover text-on-primary inline-flex h-11 shrink-0 items-center justify-center rounded-full px-5 text-sm font-semibold no-underline hover:no-underline" data-umami-event="blog-rejas-presupuesto">Pide presupuesto</a>
+  <a href="/es/contacto/" class="bg-primary hover:bg-primary-hover text-on-primary inline-flex h-11 shrink-0 items-center justify-center rounded-full px-5 text-sm font-semibold no-underline hover:no-underline" data-umami-event="blog-rejas-presupuesto">Pide presupuesto</a>
 </div>
 
 ---

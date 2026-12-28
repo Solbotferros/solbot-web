@@ -34,4 +34,4 @@ La puerta se construyó en nuestro taller con un bastidor de tubo de acero solda
 
 Funciona deslizándose por una guía superior, sin hojas que abatir. En la parte inferior lleva unos guiadores que mantienen la puerta en su sitio para que no se salga, y un tope de final de carrera que la detiene al llegar al final del recorrido. Al abrirse se desplaza junto a la pared, así que no ocupa espacio de paso ni dentro ni fuera de la nave, algo práctico cuando entran y salen vehículos y mercancía.
 
-Es el tipo de trabajo que hacemos para empresas y naves: puertas y cerramientos a medida, fabricados en nuestro taller y montados por nuestro propio equipo. [Así trabajamos con empresas](/es/empresas).
+Es el tipo de trabajo que hacemos para empresas y naves: puertas y cerramientos a medida, fabricados en nuestro taller y montados por nuestro propio equipo. [Así trabajamos con empresas](/es/empresas/). Si la nave está por la zona, también hacemos [estructuras metálicas en el Maresme](/es/servicios/estructuras-metalicas-maresme/).

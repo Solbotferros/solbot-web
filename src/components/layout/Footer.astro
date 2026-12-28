@@ -52,6 +52,12 @@ const navTranslations = tn<navTranslationType>('nav');
           <p class="text-text-muted/90 mt-3 text-xs leading-6">
             {serviceAreas.areasSummary.join(' · ')}
           </p>
+
+          <p class="text-text-muted/90 text-xs leading-6">
+            <a href={businessInfo.googleMapsUrl} class="hover:text-primary transition-colors">
+              {t('footer.workshop')}: {businessInfo.address.replace(/, Barcelona, España$/, '')}
+            </a>
+          </p>
         </div>
 
         <div>
@@ -62,7 +68,7 @@ const navTranslations = tn<navTranslationType>('nav');
           <ul class="mt-3 flex flex-col items-center gap-1 text-sm md:items-start">
             <li>
               <a
-                href={`tel:${businessInfo.phone.number}`}
+                href={`tel:${businessInfo.phone.prefix}${businessInfo.phone.number}`}
                 class="text-text-muted/85 hover:text-primary inline-block py-1 transition-colors"
               >
                 {getPhoneDisplay(businessInfo.phone)}

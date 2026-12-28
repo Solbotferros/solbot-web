@@ -46,4 +46,4 @@ La puerta está en la parte más alta, para entrar y salir con comodidad, y llev
 
 El acabado también lo hicimos nosotros: primero una capa de imprimación y después la pintura en negro, a juego con las barandillas de la escalera.
 
-Una reja así sirve igual para aprovechar el hueco de una escalera en una comunidad de vecinos, un local o una casa. Si buscas algo parecido, mira nuestros trabajos de [carpintería metálica en Barcelona](/es/servicios/carpinteria-metalica-barcelona/) o la guía de [tipos de rejas](/es/blog/tipos-rejas-ventanas-materiales-estilos/). Si es para una escuela o una empresa, [así trabajamos con empresas](/es/empresas).
+Una reja así sirve igual para aprovechar el hueco de una escalera en una comunidad de vecinos, un local o una casa. Si buscas algo parecido, mira nuestros trabajos de [carpintería metálica en Barcelona](/es/servicios/carpinteria-metalica-barcelona/) o la guía de [tipos de rejas](/es/blog/tipos-rejas-ventanas-materiales-estilos/). Si es para una escuela o una empresa, [así trabajamos con empresas](/es/empresas/).

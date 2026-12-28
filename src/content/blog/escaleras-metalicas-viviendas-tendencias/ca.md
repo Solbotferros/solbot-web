@@ -34,7 +34,7 @@ En aquest article t’expliquem quines tendències estan marcant el disseny d’
 
 <div class="not-prose border-border bg-surface-accent my-8 flex flex-col gap-4 rounded-2xl border p-5 sm:flex-row sm:items-center sm:justify-between">
   <p class="text-text m-0 leading-7 font-medium">Penses en una escala metàl·lica a mida? La fabriquem i instal·lem a Barcelona, el Maresme i el Vallès.</p>
-  <a href="/ca/contacte" class="bg-primary hover:bg-primary-hover text-on-primary inline-flex h-11 shrink-0 items-center justify-center rounded-full px-5 text-sm font-semibold no-underline hover:no-underline" data-umami-event="blog-escaleras-presupuesto">Demana pressupost</a>
+  <a href="/ca/contacte/" class="bg-primary hover:bg-primary-hover text-on-primary inline-flex h-11 shrink-0 items-center justify-center rounded-full px-5 text-sm font-semibold no-underline hover:no-underline" data-umami-event="blog-escaleras-presupuesto">Demana pressupost</a>
 </div>
 
 ---

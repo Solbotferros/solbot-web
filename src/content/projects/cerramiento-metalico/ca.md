@@ -38,6 +38,6 @@ En aquest refugi, el tancament separa les zones i permet al personal entrar a ne
 
 La mateixa solució serveix per tancar un magatzem, protegir una zona de màquines, separar espais dins d’una nau o delimitar un recinte exterior. Fabriquem cada tancament segons les mides de l’espai i els accessos que calguin.
 
-Treballem a Granollers i a la resta del Vallès, el Maresme i Barcelona. Mira les nostres feines de [fusteria metàl·lica al Vallès](/ca/serveis/fusteria-metallica-valles/) o [com treballem amb empreses](/ca/empreses).
+Treballem a Granollers i a la resta del Vallès, el Maresme i Barcelona. Mira les nostres feines de [fusteria metàl·lica al Vallès](/ca/serveis/fusteria-metallica-valles/) o [com treballem amb empreses](/ca/empreses/).
 
 Necessites un tancament metàl·lic a mida? Envia’ns les mides o unes fotos de l’espai i et preparem un pressupost.

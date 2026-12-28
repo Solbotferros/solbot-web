@@ -58,7 +58,7 @@ En molts edificis l’obertura és possible, però depèn de l’estructura exis
 
 <div class="not-prose border-border bg-surface-accent my-8 flex flex-col gap-4 rounded-2xl border p-5 sm:flex-row sm:items-center sm:justify-between">
   <p class="text-text m-0 leading-7 font-medium">Sou empresa de reformes o constructora? Subministrem i instal·lem bigues metàl·liques a Barcelona, el Maresme i el Vallès.</p>
-  <a href="/ca/contacte?tipo=empresa" class="bg-primary hover:bg-primary-hover text-on-primary inline-flex h-11 shrink-0 items-center justify-center rounded-full px-5 text-sm font-semibold no-underline hover:no-underline" data-umami-event="blog-viga-presupuesto">Demaneu pressupost</a>
+  <a href="/ca/contacte/?tipo=empresa" class="bg-primary hover:bg-primary-hover text-on-primary inline-flex h-11 shrink-0 items-center justify-center rounded-full px-5 text-sm font-semibold no-underline hover:no-underline" data-umami-event="blog-viga-presupuesto">Demaneu pressupost</a>
 </div>
 
 ## Primer: segur que és un mur de càrrega?
@@ -170,7 +170,7 @@ Per la nostra part, com a taller de serralleria subcontractat t’aportem:
 - **Terminis realistes**: només ens comprometem a dates que podem complir, perquè no se’t desquadri la resta d’oficis.
 - **Documentació per entrar a l’obra** d’empresa i del personal, inclosa l’assegurança de responsabilitat civil.
 
-A la nostra pàgina [per a empreses de reformes i constructores](/ca/empreses) expliquem com ens coordinem amb vosaltres, i des d’allà pots [demanar-nos pressupost com a empresa](/ca/contacte?tipo=empresa).
+A la nostra pàgina [per a empreses de reformes i constructores](/ca/empreses/) expliquem com ens coordinem amb vosaltres, i des d’allà pots [demanar-nos pressupost com a empresa](/ca/contacte/?tipo=empresa).
 
 ## De què depèn el preu de posar una biga metàl·lica en un mur de càrrega?
 
@@ -240,4 +240,4 @@ Tenim al dia la documentació d’empresa i del personal que entra a l’obra, i
 
 A Solbot Ferros subministrem i instal·lem bigues, pilars i [reforços estructurals](/ca/serveis/reforcos-estructurals-metallics/) en reformes d’habitatges, locals i naus. Donem servei al Maresme, el Barcelonès i el Vallès, per exemple a Vilassar de Mar, Mataró, Badalona, Barcelona o Sabadell. Treballem **sempre sota plànol i amb les indicacions del tècnic o de la direcció facultativa**, prenem mides a l’obra abans de tallar les peces i només ens comprometem a terminis que podem complir. Pots veure un exemple de la nostra feina amb bigues al [reforç estructural amb bigues metàl·liques d’un habitatge a Cabrils](/ca/projectes/reforc-estructural-bigues-metalliques-cabrils/). També vam col·locar les [bigues d’acer en la reforma integral d’un pis a Badalona](/ca/projectes/bigues-metalliques-reforma-integral-badalona/).
 
-[Demana pressupost per a la teva biga](/ca/contacte) · [Serralleria per a empreses de reformes i constructores](/ca/empreses) · [Reforços estructurals i col·locació de bigues](/ca/serveis/reforcos-estructurals-metallics/)
+[Demana pressupost per a la teva biga](/ca/contacte/) · [Serralleria per a empreses de reformes i constructores](/ca/empreses/) · [Reforços estructurals i col·locació de bigues](/ca/serveis/reforcos-estructurals-metallics/)

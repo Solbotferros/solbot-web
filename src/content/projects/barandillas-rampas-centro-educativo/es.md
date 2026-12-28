@@ -34,4 +34,4 @@ Las barandillas se hicieron en acero, con postes verticales y pasamanos. En luga
 
 Cada tramo se adaptó a la pendiente y a los giros de las rampas, para que el pasamanos y la malla queden alineados en todo el recorrido. El acabado en gris oscuro se integra con la carpintería del edificio.
 
-Es el tipo de trabajo que hacemos para centros educativos, comunidades y edificios: barandillas a medida, fabricadas en nuestro taller y montadas por nuestro propio equipo. [Así trabajamos con empresas](/es/empresas).
+Es el tipo de trabajo que hacemos para centros educativos, comunidades y edificios: barandillas a medida, fabricadas en nuestro taller y montadas por nuestro propio equipo. [Así trabajamos con empresas](/es/empresas/).

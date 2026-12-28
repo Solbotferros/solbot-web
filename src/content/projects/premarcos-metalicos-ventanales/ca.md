@@ -52,6 +52,6 @@ El premarc és el marc que es fixa a la paret abans d'instal·lar la finestra, i
 
 ## Premarcs metàl·lics per a empreses i obres
 
-Fem premarcs d'acer per a constructores, empreses de reformes, instal·ladors de finestres i arquitectes a Barcelona, el Maresme i el Vallès, amb comunicació directa amb el responsable de cada projecte. Mira les nostres feines de [fusteria metàl·lica a Barcelona](/ca/serveis/fusteria-metallica-barcelona/) o [com treballem amb empreses](/ca/empreses).
+Fem premarcs d'acer per a constructores, empreses de reformes, instal·ladors de finestres i arquitectes a Barcelona, el Maresme i el Vallès, amb comunicació directa amb el responsable de cada projecte. Mira les nostres feines de [fusteria metàl·lica a Barcelona](/ca/serveis/fusteria-metallica-barcelona/) o [com treballem amb empreses](/ca/empreses/).
 
 Necessites premarcs metàl·lics per a una obra? Envia'ns els plànols o les mides i et preparem un pressupost.

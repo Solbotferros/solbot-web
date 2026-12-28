@@ -34,4 +34,4 @@ The railings were made in steel, with vertical posts and a handrail. Instead of 
 
 Each section was adapted to the slope and the turns of the ramps, so that the handrail and the mesh stay aligned along the whole route. The dark grey finish matches the building's window frames.
 
-This is the kind of work we do for schools, residential communities and buildings: custom railings, fabricated in our workshop and installed by our own team. [How we work with businesses](/en/business).
+This is the kind of work we do for schools, residential communities and buildings: custom railings, fabricated in our workshop and installed by our own team. [How we work with businesses](/en/business/).

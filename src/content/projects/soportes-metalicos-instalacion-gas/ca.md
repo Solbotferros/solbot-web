@@ -38,4 +38,4 @@ Les peces es van fabricar amb perfils d'acer soldats i plaques d'ancoratge forad
 
 Com que eren diverses estructures de mides diferents, vam organitzar la fabricació i el lliurament per fases. Cada lot es va carregar protegit i ben subjectat al camió perquè arribés a l'obra sense cops ni danys en l'acabat.
 
-És un exemple del tipus de col·laboració que fem amb empreses instal·ladores i constructores: fabricació en taller propi, comunicació directa amb qui fa la feina i peces lliurades a punt per instal·lar. [Així treballem amb empreses](/ca/empreses).
+És un exemple del tipus de col·laboració que fem amb empreses instal·ladores i constructores: fabricació en taller propi, comunicació directa amb qui fa la feina i peces lliurades a punt per instal·lar. [Així treballem amb empreses](/ca/empreses/).

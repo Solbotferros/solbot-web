@@ -1,4 +1,5 @@
 ---
+import InlineLink from '@components/shared/InlineLink.astro';
 import SectionTitle from '@components/shared/SectionTitle.astro';
 import { useTranslations, type Language } from '@lib/i18n/utils';
 
@@ -8,4 +9,7 @@ const { t } = useTranslations(Astro.currentLocale as Language);
 <section class="mx-auto max-w-6xl px-8">
   <SectionTitle title={t('home.seoText.title')} />
   <p class="max-w-4xl">{t('home.seoText.text')}</p>
+  <p class="mt-4">
+    <InlineLink href={t('home.seoText.linkHref')}>{t('home.seoText.linkLabel')}</InlineLink>
+  </p>
 </section>

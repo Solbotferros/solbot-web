@@ -58,7 +58,7 @@ En muchos edificios la apertura es posible, pero depende de la estructura existe
 
 <div class="not-prose border-border bg-surface-accent my-8 flex flex-col gap-4 rounded-2xl border p-5 sm:flex-row sm:items-center sm:justify-between">
   <p class="text-text m-0 leading-7 font-medium">¿Sois empresa de reformas o constructora? Suministramos e instalamos vigas metálicas en Barcelona, el Maresme y el Vallès.</p>
-  <a href="/es/contacto?tipo=empresa" class="bg-primary hover:bg-primary-hover text-on-primary inline-flex h-11 shrink-0 items-center justify-center rounded-full px-5 text-sm font-semibold no-underline hover:no-underline" data-umami-event="blog-viga-presupuesto">Pedid presupuesto</a>
+  <a href="/es/contacto/?tipo=empresa" class="bg-primary hover:bg-primary-hover text-on-primary inline-flex h-11 shrink-0 items-center justify-center rounded-full px-5 text-sm font-semibold no-underline hover:no-underline" data-umami-event="blog-viga-presupuesto">Pedid presupuesto</a>
 </div>
 
 ## Primero: ¿seguro que es un muro de carga?
@@ -170,7 +170,7 @@ Por nuestra parte, como herrería subcontratada te aportamos:
 - **Plazos realistas**: solo nos comprometemos a fechas que podemos cumplir, para que no se te descuadre el resto de oficios.
 - **Documentación para entrar en obra** de empresa y del personal, incluido el seguro de responsabilidad civil.
 
-En nuestra página [para empresas de reformas y constructoras](/es/empresas) explicamos cómo nos coordinamos con vosotros, y desde allí puedes [pedirnos presupuesto como empresa](/es/contacto?tipo=empresa).
+En nuestra página [para empresas de reformas y constructoras](/es/empresas/) explicamos cómo nos coordinamos con vosotros, y desde allí puedes [pedirnos presupuesto como empresa](/es/contacto/?tipo=empresa).
 
 ## ¿De qué depende el precio de poner una viga metálica en un muro de carga?
 
@@ -240,4 +240,4 @@ Tenemos al día la documentación de empresa y del personal que entra en obra, i
 
 En Solbot Ferros suministramos e instalamos vigas, pilares y [refuerzos estructurales](/es/servicios/refuerzos-estructurales-metalicos/) en reformas de viviendas, locales y naves. Damos servicio en el Maresme, el Barcelonès y el Vallès, por ejemplo en Vilassar de Mar, Mataró, Badalona, Barcelona o Sabadell. Trabajamos **siempre bajo plano y con las indicaciones del técnico o de la dirección facultativa**, tomamos medidas en obra antes de cortar las piezas y solo nos comprometemos a plazos que podemos cumplir. Puedes ver un ejemplo de nuestro trabajo con vigas en el [refuerzo estructural con vigas metálicas de una vivienda en Cabrils](/es/proyectos/refuerzo-estructural-vigas-metalicas-cabrils/). También colocamos las [vigas de acero en la reforma integral de un piso en Badalona](/es/proyectos/vigas-metalicas-reforma-integral-badalona/).
 
-[Pide presupuesto para tu viga](/es/contacto) · [Herrería para empresas de reformas y constructoras](/es/empresas) · [Refuerzos estructurales y colocación de vigas](/es/servicios/refuerzos-estructurales-metalicos/)
+[Pide presupuesto para tu viga](/es/contacto/) · [Herrería para empresas de reformas y constructoras](/es/empresas/) · [Refuerzos estructurales y colocación de vigas](/es/servicios/refuerzos-estructurales-metalicos/)

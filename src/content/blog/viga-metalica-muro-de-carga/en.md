@@ -58,7 +58,7 @@ In many buildings the opening is possible, but it depends on the existing struct
 
 <div class="not-prose border-border bg-surface-accent my-8 flex flex-col gap-4 rounded-2xl border p-5 sm:flex-row sm:items-center sm:justify-between">
   <p class="text-text m-0 leading-7 font-medium">Renovation company or contractor? We supply and install steel beams in Barcelona, the Maresme and the Vallès.</p>
-  <a href="/en/contact?tipo=empresa" class="bg-primary hover:bg-primary-hover text-on-primary inline-flex h-11 shrink-0 items-center justify-center rounded-full px-5 text-sm font-semibold no-underline hover:no-underline" data-umami-event="blog-viga-presupuesto">Request a quote</a>
+  <a href="/en/contact/?tipo=empresa" class="bg-primary hover:bg-primary-hover text-on-primary inline-flex h-11 shrink-0 items-center justify-center rounded-full px-5 text-sm font-semibold no-underline hover:no-underline" data-umami-event="blog-viga-presupuesto">Request a quote</a>
 </div>
 
 ## First: are you sure it is a load-bearing wall?
@@ -170,7 +170,7 @@ For our part, as your metalwork subcontractor we offer:
 - **Realistic deadlines**: we only commit to dates we can meet, so the other trades are not thrown off schedule.
 - **Site access documentation** for the company and staff, including civil liability insurance.
 
-On our [page for renovation companies and contractors](/en/business) we explain how we work with you, and from there you can [request a quote as a company](/en/contact?tipo=empresa).
+On our [page for renovation companies and contractors](/en/business/) we explain how we work with you, and from there you can [request a quote as a company](/en/contact/?tipo=empresa).
 
 ## What does the price of installing a steel beam in a load-bearing wall depend on?
 
@@ -240,4 +240,4 @@ We keep our company and staff documentation up to date, including civil liabilit
 
 At Solbot Ferros we supply and install beams, columns and [structural reinforcements](/en/services/structural-steel-reinforcement/) in renovations of homes, commercial premises and industrial buildings. We work across the Maresme, the Barcelonès and the Vallès, for example in Vilassar de Mar, Mataró, Badalona, Barcelona or Sabadell. We **always work to drawings and to the instructions of the technical professional or site management**, we take measurements on site before cutting the pieces and we only commit to deadlines we can meet. You can see an example of our beam work in the [structural reinforcement with steel beams in a house in Cabrils](/en/projects/structural-reinforcement-metal-beams-cabrils/). We also fitted the [steel beams for a full flat renovation in Badalona](/en/projects/steel-beams-full-renovation-badalona/).
 
-[Request a quote for your beam](/en/contact) · [Metalwork for renovation companies and contractors](/en/business) · [Structural reinforcement and beam installation](/en/services/structural-steel-reinforcement/)
+[Request a quote for your beam](/en/contact/) · [Metalwork for renovation companies and contractors](/en/business/) · [Structural reinforcement and beam installation](/en/services/structural-steel-reinforcement/)

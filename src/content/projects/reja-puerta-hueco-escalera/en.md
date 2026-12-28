@@ -46,4 +46,4 @@ The gate sits at the tallest point, so it is easy to walk in and out, and it has
 
 We did the finish ourselves too: first a coat of primer, then black paint to match the staircase railings.
 
-A grille like this works just as well for the space under the stairs in a residential building, a shop or a house. If you need something similar, see our [metalwork in Barcelona](/en/services/metalwork-barcelona/) or our guide to [types of window bars](/en/blog/types-window-bars-materials-styles/). If it is for a school or a company, here is [how we work with businesses](/en/business).
+A grille like this works just as well for the space under the stairs in a residential building, a shop or a house. If you need something similar, see our [metalwork in Barcelona](/en/services/metalwork-barcelona/) or our guide to [types of window bars](/en/blog/types-window-bars-materials-styles/). If it is for a school or a company, here is [how we work with businesses](/en/business/).

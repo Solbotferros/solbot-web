@@ -34,4 +34,4 @@ The door was built in our workshop with a welded steel tube frame, divided into 
 
 It slides along a top track, with no swinging leaves. At the bottom, guides keep the door in place so it cannot come off, and an end stop halts it at the end of its travel. When it opens it moves along the wall, so it takes up no passage space inside or outside the warehouse, which is practical when vehicles and goods are coming and going.
 
-This is the kind of work we do for companies and warehouses: custom doors and enclosures, fabricated in our workshop and installed by our own team. [How we work with businesses](/en/business).
+This is the kind of work we do for companies and warehouses: custom doors and enclosures, fabricated in our workshop and installed by our own team. [How we work with businesses](/en/business/). If your warehouse is nearby, we also build [metal structures in the Maresme](/en/services/metal-structures-maresme/).

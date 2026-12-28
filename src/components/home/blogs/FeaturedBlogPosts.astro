@@ -24,7 +24,7 @@ const featuredPosts = posts
   .slice(0, limit);
 
 const getPostUrl = (post: CollectionEntry<'blog'>) => {
-  return `/${lang}/blog/${getEntrySlug(post)}`;
+  return `/${lang}/blog/${getEntrySlug(post)}/`;
 };
 ---
 

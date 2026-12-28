@@ -34,4 +34,4 @@ Les baranes es van fer en acer, amb pals verticals i passamà. En lloc de barrot
 
 Cada tram es va adaptar al pendent i als girs de les rampes, perquè el passamà i la malla quedin alineats en tot el recorregut. L'acabat en gris fosc s'integra amb la fusteria de l'edifici.
 
-És el tipus de feina que fem per a centres educatius, comunitats i edificis: baranes a mida, fabricades al nostre taller i muntades pel nostre propi equip. [Així treballem amb empreses](/ca/empreses).
+És el tipus de feina que fem per a centres educatius, comunitats i edificis: baranes a mida, fabricades al nostre taller i muntades pel nostre propi equip. [Així treballem amb empreses](/ca/empreses/).

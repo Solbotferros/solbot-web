@@ -46,4 +46,4 @@ La porta és a la part més alta, per entrar i sortir amb comoditat, i porta pan
 
 L'acabat també el vam fer nosaltres: primer una capa d'imprimació i després la pintura en negre, a joc amb les baranes de l'escala.
 
-Una reixa així serveix igual per aprofitar el forat d'una escala en una comunitat de veïns, un local o una casa. Si busques una cosa semblant, mira les nostres feines de [fusteria metàl·lica a Barcelona](/ca/serveis/fusteria-metallica-barcelona/) o la guia de [tipus de reixes](/ca/blog/tipus-reixes-finestres-materials-estils/). Si és per a una escola o una empresa, [així treballem amb empreses](/ca/empreses).
+Una reixa així serveix igual per aprofitar el forat d'una escala en una comunitat de veïns, un local o una casa. Si busques una cosa semblant, mira les nostres feines de [fusteria metàl·lica a Barcelona](/ca/serveis/fusteria-metallica-barcelona/) o la guia de [tipus de reixes](/ca/blog/tipus-reixes-finestres-materials-estils/). Si és per a una escola o una empresa, [així treballem amb empreses](/ca/empreses/).
